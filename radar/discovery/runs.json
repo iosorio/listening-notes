@@ -2525,6 +2525,28 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261130T131049000Z-4c91f70e2d",
+      "started_at": "2026-11-30T13:10:49.000Z",
+      "completed_at": "2026-11-30T13:12:15.395Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source deltas: Jazz House ALFIE, BODY&SOUL, Space M&A, KEYSTONE CLUB TOKYO and current official schedule sources; current listings reiterated previously reviewed December appearances and no newly announced qualifying appearance was established after the prior daily scan",
+        "Greater Tokyo and Kanto dated announcement deltas from Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN; the newest major-venue announcements remained dated November 26 or earlier, and no new material cancellation or lineup change was established",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore primary presenter calendars, including Blues Alley, Keystone Korner Baltimore, Wolf Trap, Strathmore, The Hamilton, Creative Alliance and The Clarice; current-day listings did not constitute new announcements or pass event-specific admission",
+        "Philadelphia and Newark/New Jersey primary presenter calendars, including Philadelphia Clef Club, Penn Live Arts, Ars Nova Workshop and NJPAC; newly indexed pages described established calendars rather than post-cutoff announcements",
+        "New York primary presenter deltas from Blue Note New York, Birdland, Village Vanguard, SMOKE, National Sawdust, Roulette and Jazz at Lincoln Center; no provable post-cutoff announcement requiring admission or material correction was found",
+        "Fresh 395-event main canonical catalog plus active, research and processed inbox duplicate checks; no event passed the separate event-specific admission gate, no priority assignment was needed and no Cultural Discovery backfill was performed"
+      ],
+      "sources_checked": 30,
+      "candidates_reviewed": 14,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
