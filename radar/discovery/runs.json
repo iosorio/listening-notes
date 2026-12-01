@@ -2569,6 +2569,26 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261201T150834000Z-cultural-38dbe1e9",
+      "started_at": "2026-12-01T15:08:34.000Z",
+      "completed_at": "2026-12-01T15:17:17.525Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Tokyo/Kanto: Yokohama Minato Mirai Hall commissions, Tokyo Spring Festival, HAMIDASHI festival and two individual Tokyo Metropolitan Theatre programs; no candidate selected at a registered venue. Broad festival leads without specific performance details were not admitted.",
+        "US corridor: Jazz at Lincoln Center cross-cultural programs, Baltimore Django festival, Ars Nova Workshop and progressive/anniversary rock leads from official ticket listings; event-specific admission rather than general calendar coverage. Broad tours and unregistered venues were not selected.",
+        "Primary event and ticket pages for The World in Swing and Immanuel Wilkins & PRISM Quartet, and verified Apple Music album destinations. Wilkins tickets announced to go on sale December 18; exact ticket link pending, no availability inferred.",
+        "Fresh 395-event canonical catalog, canonical venue registry, curated and processed inbox lists and archived Zelda recovery; two A+ admissions, no S/S+ claims. Validation-only draft PR #22 official dry-run added exactly both without conflicts, semantic conflicts, blocks or normalization; 148 tests passed. Identical validated intake published on main; RADAR ingest completed successfully, both canonical records and identical processed blob verified in 397-event catalog."
+      ],
+      "sources_checked": 25,
+      "candidates_reviewed": 14,
+      "events_admitted": 2,
+      "events_published": 2,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
