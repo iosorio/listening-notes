@@ -2547,6 +2547,28 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261201T131025000Z-b7d2e4a91f",
+      "started_at": "2026-12-01T13:10:25.000Z",
+      "completed_at": "2026-12-01T13:12:24.097Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source deltas: Jazz House ALFIE, BODY&SOUL, Space M&A, KEYSTONE CLUB TOKYO and official schedule sources; current pages reiterated previously reviewed appearances or historical listings, and no qualifying announcement after the November 30 daily cutoff was established",
+        "Greater Tokyo and Kanto dated announcement deltas from Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN; the newly indexed PIT INN pages predated the cutoff, the major-venue announcement feeds showed no newer qualifying delta and no Cultural Discovery backfill was performed",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore primary presenter calendars, including Blues Alley, Keystone Korner Baltimore, Strathmore and The Clarice; current listings were established calendar entries rather than post-cutoff announcements and did not require material correction",
+        "Philadelphia and Newark/New Jersey primary presenter calendars, including Ardmore Music Hall, World Cafe Live, Philadelphia presenters and NJPAC; no post-cutoff primary announcement passed event-specific admission or required a material update",
+        "New York primary presenter deltas from Birdland, Blue Note New York, Village Vanguard, SMOKE and Jazz at Lincoln Center; newly indexed pages described already scheduled engagements, and no provable post-cutoff announcement requiring admission was found",
+        "Fresh 395-event main canonical catalog plus active, research and processed inbox duplicate checks; no candidate passed the separate event-specific admission gate, no priority assignment was needed and no intake or enrichment batch was created"
+      ],
+      "sources_checked": 30,
+      "candidates_reviewed": 14,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
