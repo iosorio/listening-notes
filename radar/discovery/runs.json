@@ -2589,6 +2589,28 @@
       "events_published": 2,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261202T134120000Z-7f4c8e2a1d",
+      "started_at": "2026-12-02T13:41:20.000Z",
+      "completed_at": "2026-12-02T13:48:44.127Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source deltas: Jazz House ALFIE, BODY&SOUL, Space M&A and KEYSTONE CLUB TOKYO plus current official schedule traces; the December 3 ALFIE and December 23 Keystone appearances were already canonical, other listings were established or historical, and no new qualifying Yamamoto announcement was found after the prior daily cutoff",
+        "Greater Tokyo and Kanto dated announcement deltas from Blue Note Tokyo, COTTON CLUB, Billboard Live Yokohama and Tokyo, and Shinjuku PIT INN; Blue Note's December 1 item was a Gary Bartz performance report, Cotton Club showed no newer announcement and PIT INN exposed current calendar entries rather than a new post-cutoff program",
+        "Billboard Live YOKOHAMA's primary December 1 announcement feed and exact event pages: Mari Iijima's solo Live in Japan 2027 ‘Parallel’ and the Hiroko Taniyama × Kaonashi Hasegawa special session on two nonconsecutive dates; exact Apple Music destinations verified and three canonical candidates admitted at A, A and A+ after separate event-specific admission and priority review",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore primary presenter calendars, including The Clarice, Strathmore, Creative Alliance, Blues Alley and Keystone Korner Baltimore; current listings did not establish another post-cutoff announcement requiring admission or material correction",
+        "Philadelphia, Newark/New Jersey and New York primary presenter deltas, including Penn Live Arts, Ars Nova Workshop, World Cafe Live, NJPAC, Birdland, Blue Note New York, SMOKE, Village Vanguard and Jazz at Lincoln Center; current pages were established calendar or holiday-promotion material rather than new qualifying announcements",
+        "Fresh 397-event main canonical catalog, canonical venue registry and active, research and processed inbox duplicate checks; the three-event v2 intake dry-run added exactly three records with no conflicts, semantic conflicts, blocks or normalization, and all 148 repository tests passed"
+      ],
+      "sources_checked": 31,
+      "candidates_reviewed": 17,
+      "events_admitted": 3,
+      "events_published": 3,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }

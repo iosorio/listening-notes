@@ -1,0 +1,363 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "radar-daily-2026-12-02-intake",
+  "published_at": "2026-12-02T13:45:04.218Z",
+  "events": [
+    {
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A",
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      },
+      "id": "hiroko-taniyama-kaonashi-hasegawa-billboard-yokohama-2027-03-04",
+      "discovered_at": "2026-12-02T13:43:18.000Z",
+      "artist": "Hiroko Taniyama × Kaonashi Hasegawa",
+      "subtitle": "Special Session 2027 at Billboard Live",
+      "dates": {
+        "start": "2027-03-04",
+        "end": null
+      },
+      "showtimes": [
+        "17:30",
+        "20:30"
+      ],
+      "venue": {
+        "id": "billboard-live-yokohama",
+        "name": "Billboard Live YOKOHAMA",
+        "city": "Yokohama",
+        "state": "Kanagawa",
+        "country": "JP"
+      },
+      "category": "Intergenerational Japanese art-pop session",
+      "genres": [
+        "Art pop",
+        "Japanese singer-songwriter",
+        "Experimental pop"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "Hiroko Taniyama — vocals, piano",
+        "Kaonashi Hasegawa — vocals, bass, viola and other instruments",
+        "AQ Ishii — synthesizer"
+      ],
+      "factual_description": "Billboard Live YOKOHAMA presents Hiroko Taniyama and Kaonashi Hasegawa on Thursday, March 4, 2027, with stages at 5:30 PM and 8:30 PM. The announced trio is Taniyama on vocals and piano, Hasegawa on vocals, bass, viola and other instruments, and AQ Ishii on synthesizer. The venue traces the pairing to Taniyama's participation in Hasegawa's 2025 album track ‘Fly Day’ and notes their subsequent live collaborations. A second, separately cataloged performance date follows on March 15.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The specific draw is the meeting between Taniyama's piano-led, fantastical songwriting and Hasegawa's multi-instrumental art-pop language, with Ishii supplying a compact electronic frame. Their connection began in the studio and has continued onstage, giving this session a defined musical relationship rather than a generic co-bill.",
+          "trip_verdict": "A worthwhile Yokohama night if March 4 already fits the trip; the second performance on March 15 reduces any need to reorganize travel around this date alone.",
+          "listen_before": "Fly Day — Kaonashi Hasegawa"
+        },
+        "es": {
+          "why_it_matters": "El atractivo concreto está en el cruce entre la escritura fantástica de Taniyama al piano y el lenguaje art-pop multiinstrumental de Hasegawa, con Ishii como marco electrónico compacto. La relación comenzó en estudio y ha continuado en vivo, de modo que la sesión tiene un diálogo musical definido y no es un simple cartel compartido.",
+          "trip_verdict": "Es una buena noche en Yokohama si el 4 de marzo ya encaja en el viaje; la segunda función del 15 de marzo reduce la necesidad de reorganizar el itinerario alrededor de esta fecha por sí sola.",
+          "listen_before": "Fly Day — Kaonashi Hasegawa"
+        }
+      },
+      "links": {
+        "official_event": "https://www.billboard-live.com/yokohama/show?event_id=ev-21859",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 7500,
+          "maximum": 9900,
+          "source_url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21859",
+          "checked_on": "2026-12-02"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21859",
+          "publisher": "Billboard Live YOKOHAMA",
+          "checked_on": "2026-12-02",
+          "note": "Primary event page verifies the March 4 and March 15 dates, both stage times, the three-person lineup, collaboration history and the announced single-seat music-charge range. Public ticket sales have not opened, so no separate checkout URL is recorded."
+        },
+        {
+          "url": "https://www.billboard-live.com/yokohama/whats-new",
+          "publisher": "Billboard Live YOKOHAMA",
+          "checked_on": "2026-12-02",
+          "note": "Primary venue announcement feed dates the new performance announcement to December 1, 2026."
+        },
+        {
+          "url": "https://music.apple.com/us/album/fly-day/1848270889?i=1848270900",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-02",
+          "note": "Exact song destination for Fly Day from Kaonashi Hasegawa's 2025 album Beyond The Mask Lies A Hollow."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Kaonashi Hasegawa",
+          "title": "Fly Day",
+          "kind": "song",
+          "apple_music_url": "https://music.apple.com/us/album/fly-day/1848270889?i=1848270900"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "Billboard Live announces member sales for January 15 and guest-member sales for January 22, 2027; no stable event-specific checkout destination was available at review."
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Stage 1 admission rests on the studio-originated, intergenerational Taniyama-Hasegawa collaboration and the compact voice-piano-bass-viola-synth format. Stage 2 assigns A: the pairing is specific and worth knowing, while two dates and prior live collaborations make A+ unnecessary."
+      }
+    },
+    {
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A",
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      },
+      "id": "hiroko-taniyama-kaonashi-hasegawa-billboard-yokohama-2027-03-15",
+      "discovered_at": "2026-12-02T13:43:18.000Z",
+      "artist": "Hiroko Taniyama × Kaonashi Hasegawa",
+      "subtitle": "Special Session 2027 at Billboard Live",
+      "dates": {
+        "start": "2027-03-15",
+        "end": null
+      },
+      "showtimes": [
+        "17:30",
+        "20:30"
+      ],
+      "venue": {
+        "id": "billboard-live-yokohama",
+        "name": "Billboard Live YOKOHAMA",
+        "city": "Yokohama",
+        "state": "Kanagawa",
+        "country": "JP"
+      },
+      "category": "Intergenerational Japanese art-pop session",
+      "genres": [
+        "Art pop",
+        "Japanese singer-songwriter",
+        "Experimental pop"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "Hiroko Taniyama — vocals, piano",
+        "Kaonashi Hasegawa — vocals, bass, viola and other instruments",
+        "AQ Ishii — synthesizer"
+      ],
+      "factual_description": "Billboard Live YOKOHAMA presents Hiroko Taniyama and Kaonashi Hasegawa on Monday, March 15, 2027, with stages at 5:30 PM and 8:30 PM. The announced trio is Taniyama on vocals and piano, Hasegawa on vocals, bass, viola and other instruments, and AQ Ishii on synthesizer. The venue traces the pairing to Taniyama's participation in Hasegawa's 2025 album track ‘Fly Day’ and notes their subsequent live collaborations. This is the second of two nonconsecutive dates; March 4 is cataloged separately.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The specific draw is the meeting between Taniyama's piano-led, fantastical songwriting and Hasegawa's multi-instrumental art-pop language, with Ishii supplying a compact electronic frame. Their connection began in the studio and has continued onstage, giving this session a defined musical relationship rather than a generic co-bill.",
+          "trip_verdict": "A worthwhile Yokohama night if March 15 already fits the trip; the earlier March 4 performance provides another opportunity without making this date a travel pivot.",
+          "listen_before": "Fly Day — Kaonashi Hasegawa"
+        },
+        "es": {
+          "why_it_matters": "El atractivo concreto está en el cruce entre la escritura fantástica de Taniyama al piano y el lenguaje art-pop multiinstrumental de Hasegawa, con Ishii como marco electrónico compacto. La relación comenzó en estudio y ha continuado en vivo, de modo que la sesión tiene un diálogo musical definido y no es un simple cartel compartido.",
+          "trip_verdict": "Es una buena noche en Yokohama si el 15 de marzo ya encaja en el viaje; la función anterior del 4 de marzo ofrece otra oportunidad sin convertir esta fecha en eje del itinerario.",
+          "listen_before": "Fly Day — Kaonashi Hasegawa"
+        }
+      },
+      "links": {
+        "official_event": "https://www.billboard-live.com/yokohama/show?event_id=ev-21859",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 7500,
+          "maximum": 9900,
+          "source_url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21859",
+          "checked_on": "2026-12-02"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21859",
+          "publisher": "Billboard Live YOKOHAMA",
+          "checked_on": "2026-12-02",
+          "note": "Primary event page verifies the March 4 and March 15 dates, both stage times, the three-person lineup, collaboration history and the announced single-seat music-charge range. Public ticket sales have not opened, so no separate checkout URL is recorded."
+        },
+        {
+          "url": "https://www.billboard-live.com/yokohama/whats-new",
+          "publisher": "Billboard Live YOKOHAMA",
+          "checked_on": "2026-12-02",
+          "note": "Primary venue announcement feed dates the new performance announcement to December 1, 2026."
+        },
+        {
+          "url": "https://music.apple.com/us/album/fly-day/1848270889?i=1848270900",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-02",
+          "note": "Exact song destination for Fly Day from Kaonashi Hasegawa's 2025 album Beyond The Mask Lies A Hollow."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Kaonashi Hasegawa",
+          "title": "Fly Day",
+          "kind": "song",
+          "apple_music_url": "https://music.apple.com/us/album/fly-day/1848270889?i=1848270900"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "Billboard Live announces member sales for January 15 and guest-member sales for January 22, 2027; no stable event-specific checkout destination was available at review."
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Stage 1 admission rests on the studio-originated, intergenerational Taniyama-Hasegawa collaboration and the compact voice-piano-bass-viola-synth format. Stage 2 assigns A: the pairing is specific and worth knowing, while two dates and prior live collaborations make A+ unnecessary."
+      }
+    },
+    {
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A+",
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      },
+      "id": "mari-iijima-parallel-billboard-yokohama-2027-03-21",
+      "discovered_at": "2026-12-02T13:42:31.000Z",
+      "artist": "Mari Iijima",
+      "subtitle": "Live in Japan 2027 ‘Parallel’",
+      "dates": {
+        "start": "2027-03-21",
+        "end": null
+      },
+      "showtimes": [
+        "15:00",
+        "18:30"
+      ],
+      "venue": {
+        "id": "billboard-live-yokohama",
+        "name": "Billboard Live YOKOHAMA",
+        "city": "Yokohama",
+        "state": "Kanagawa",
+        "country": "JP"
+      },
+      "category": "Japanese art pop / city-pop lineage / solo homecoming",
+      "genres": [
+        "J-pop",
+        "City pop",
+        "Singer-songwriter"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Masters"
+      ],
+      "lineup": [
+        "Mari Iijima — vocals, piano"
+      ],
+      "factual_description": "Billboard Live YOKOHAMA presents Mari Iijima's Live in Japan 2027 ‘Parallel’ on Sunday, March 21, 2027, with stages at 3:00 PM and 6:30 PM. The venue announces Iijima alone on vocals and piano and describes the date as her fourth homecoming appearance at Billboard Live Yokohama. Its program note connects her self-written 1983 debut Rose, produced by Ryuichi Sakamoto, to renewed city-pop attention and says a new single is planned before the performance.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "This is not a generic nostalgia booking: Iijima appears alone at piano and voice, linking the Sakamoto-produced Rose lineage to an artist who has spent decades building an independent catalog from Los Angeles. The announced pre-show single also leaves room for the homecoming to address her current writing rather than only the city-pop revival around her debut.",
+          "trip_verdict": "Actively prioritize one of the two sets if a March Tokyo/Kanto itinerary is taking shape; the solo format and infrequent Japan return make Yokohama worth building that day around, without turning it into a standalone transpacific trip.",
+          "listen_before": "Rose — Mari Iijima"
+        },
+        "es": {
+          "why_it_matters": "No es una contratación genérica de nostalgia: Iijima se presenta sola, con piano y voz, conectando el linaje de Rose producido por Sakamoto con una artista que lleva décadas construyendo un catálogo independiente desde Los Ángeles. El sencillo anunciado antes del concierto también abre la posibilidad de que el regreso dialogue con su escritura actual y no sólo con el redescubrimiento city-pop de su debut.",
+          "trip_verdict": "Priorizaría activamente una de las dos funciones si se está armando un itinerario por Tokio/Kanto en marzo; el formato solista y el regreso poco frecuente a Japón hacen que valga organizar ese día alrededor de Yokohama, sin convertirlo en un viaje transpacífico dedicado únicamente a esta fecha.",
+          "listen_before": "Rose — Mari Iijima"
+        }
+      },
+      "links": {
+        "official_event": "https://www.billboard-live.com/yokohama/show?event_id=ev-21875",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 8000,
+          "maximum": 9600,
+          "source_url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21875",
+          "checked_on": "2026-12-02"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21875",
+          "publisher": "Billboard Live YOKOHAMA",
+          "checked_on": "2026-12-02",
+          "note": "Primary event page verifies March 21, both set times, Iijima alone on vocals and piano, the fourth-homecoming framing, the Rose and Ryuichi Sakamoto context, the planned new single and the announced single-seat music-charge range. Public ticket sales have not opened, so no separate checkout URL is recorded."
+        },
+        {
+          "url": "https://www.billboard-live.com/yokohama/whats-new",
+          "publisher": "Billboard Live YOKOHAMA",
+          "checked_on": "2026-12-02",
+          "note": "Primary venue announcement feed dates the new performance announcement to December 1, 2026."
+        },
+        {
+          "url": "https://music.apple.com/us/album/rose/332036758",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-02",
+          "note": "Exact album destination for Rose by Mari Iijima."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Mari Iijima",
+          "title": "Rose",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/rose/332036758"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "Billboard Live announces member sales for December 18 and guest-member sales for December 25, 2026; no stable event-specific checkout destination was available at review."
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Stage 1 admission rests on the solo voice-and-piano homecoming, the Sakamoto-produced Rose lineage and a planned new single, not on name recognition alone. Stage 2 assigns A+ because the infrequent Japan return and exposed solo format merit active prioritization; a fourth Yokohama appearance and two same-day sets do not establish S-level scarcity."
+      }
+    }
+  ]
+}
