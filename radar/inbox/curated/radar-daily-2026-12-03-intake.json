@@ -1,0 +1,127 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "radar-daily-2026-12-03-intake",
+  "published_at": "2026-12-03T13:44:50.142Z",
+  "events": [
+    {
+      "geographic_domain": "us_corridor",
+      "geography": "Trip",
+      "status": "considering",
+      "priority": "A+",
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      },
+      "id": "angel-bat-dawid-henry-box-brown-fringearts-2027-02-11",
+      "discovered_at": "2026-12-03T13:44:50.142Z",
+      "artist": "Angel Bat Dawid",
+      "subtitle": "Henry ‘Box’ Brown: Tales of a Magical Knee-Grow",
+      "dates": {
+        "start": "2027-02-11",
+        "end": "2027-02-12"
+      },
+      "showtimes": [
+        "20:00"
+      ],
+      "venue": {
+        "id": "fringearts-philadelphia",
+        "name": "FringeArts",
+        "city": "Philadelphia",
+        "state": "PA",
+        "country": "US"
+      },
+      "category": "Immersive spiritual-jazz performance installation",
+      "genres": [
+        "Spiritual jazz",
+        "Experimental music",
+        "Interdisciplinary performance"
+      ],
+      "musical_axes": [
+        "Experimental / Metal"
+      ],
+      "lineup": [
+        "Angel Bat Dawid — clarinet, piano, vocals, electronics",
+        "Feven Kidane — trumpet, bass",
+        "Camila Vick — vocals",
+        "Audre Steph — actor",
+        "Additional performers — unannounced"
+      ],
+      "factual_description": "Ars Nova Workshop presents Angel Bat Dawid's Henry ‘Box’ Brown: Tales of a Magical Knee-Grow at FringeArts in Philadelphia on Thursday and Friday, February 11 and 12, 2027, at 8:00 PM. The seated performance installation combines live ritual, projection, sculpture and original composition inspired by Henry ‘Box’ Brown. The announced Professor H. ‘Box’ Brown Cosmic Soul Arkestra personnel are Dawid on clarinet, piano, vocals and electronics; Feven Kidane on trumpet and bass; Camila Vick on vocals; and Audre Steph as actor, with additional performers not yet announced. Ars Nova Workshop lists $30 advance and $35 day-of-show admission, ages 21 and over, with tickets scheduled to go on sale December 18, 2026.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The Philadelphia setting is integral rather than incidental: Dawid turns Henry ‘Box’ Brown's escape and later life as a performer into a live system of clarinet, voice, electronics, ritual, sculpture and projection. The Cosmic Soul Arkestra makes that history audible as a communal, improvising performance instead of a conventional tribute concert.",
+          "trip_verdict": "If Philadelphia is reachable on either night, actively make room for this unusual meeting of spiritual jazz, installation and Black historical memory. Two performances and the work's earlier Vancouver presentation keep it below scarcity-tier urgency.",
+          "listen_before": "The Oracle — Angel Bat Dawid"
+        },
+        "es": {
+          "why_it_matters": "Filadelfia es parte esencial del sentido de la obra: Dawid convierte la fuga de Henry ‘Box’ Brown y su vida posterior como artista en un sistema vivo de clarinete, voz, electrónica, ritual, escultura y proyección. La Cosmic Soul Arkestra vuelve audible esa historia como experiencia comunal e improvisada, no como concierto-homenaje convencional.",
+          "trip_verdict": "Si Filadelfia queda al alcance en cualquiera de las dos noches, vale hacerle espacio de forma activa a este cruce poco común entre jazz espiritual, instalación y memoria histórica negra. Las dos funciones y una presentación previa de la obra en Vancouver la mantienen por debajo de una urgencia de escasez.",
+          "listen_before": "The Oracle — Angel Bat Dawid"
+        }
+      },
+      "links": {
+        "official_event": "https://www.arsnovaworkshop.org/programs/angel-bat-dawid-henry-box-brown-tales-of-a-magical-knee-grow/",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "USD",
+        "official": {
+          "minimum": 30,
+          "maximum": 35,
+          "source_url": "https://www.arsnovaworkshop.org/programs/angel-bat-dawid-henry-box-brown-tales-of-a-magical-knee-grow/",
+          "checked_on": "2026-12-03"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.arsnovaworkshop.org/programs/angel-bat-dawid-henry-box-brown-tales-of-a-magical-knee-grow/",
+          "publisher": "Ars Nova Workshop",
+          "checked_on": "2026-12-03",
+          "note": "Primary presenter page verifies both February dates, 8:00 PM time, FringeArts venue, seated 21+ format, announced personnel, program description, prices and the December 18 ticket-sale date."
+        },
+        {
+          "url": "https://westernfront.ca/events/henry-box-brown-tales-of-a-magical-knee-grow",
+          "publisher": "Western Front",
+          "checked_on": "2026-12-03",
+          "note": "Commissioning partner's primary page documents the work's June 19, 2026 Vancouver presentation, the exact ensemble roles and the installation's musical, ritual and visual construction; it is used for work history and the A+ scarcity challenge, not Philadelphia logistics."
+        },
+        {
+          "url": "https://music.apple.com/us/album/the-oracle/1450212984",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-03",
+          "note": "Exact Apple Music album destination for Angel Bat Dawid's The Oracle."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Angel Bat Dawid",
+          "title": "The Oracle",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/the-oracle/1450212984"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The presenter says tickets go on sale December 18, 2026; no active event-specific checkout destination was available at review."
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Stage 1 admission rests on the Philadelphia-specific Henry ‘Box’ Brown context and the integrated live music, ritual, sculpture and projection. Stage 2 assigns A+: it merits actively making room, while two Philadelphia performances and the documented 2026 Vancouver presentation make S unnecessary."
+      }
+    }
+  ]
+}

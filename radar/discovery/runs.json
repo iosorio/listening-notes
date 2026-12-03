@@ -2611,6 +2611,28 @@
       "events_published": 3,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261203T134027000Z-0746414e14",
+      "started_at": "2026-12-03T13:40:27.000Z",
+      "completed_at": "2026-12-03T13:47:04.118Z",
+      "trigger": "scheduled",
+      "status": "partial",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source deltas across Jazz House ALFIE, BODY&SOUL, Space M&A and KEYSTONE CLUB TOKYO: ALFIE's December 3 page now says Yamamoto withdrew because of illness and Hirota Kaihori replaced him; the canonical Yamamoto event was identified and no duplicate was created",
+        "Greater Tokyo and Kanto dated announcement and calendar deltas across Blue Note Tokyo, COTTON CLUB, Billboard Live and Shinjuku PIT INN: current listings were established announcements or already represented, with no new post-cutoff candidate admitted",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore primary presenter checks across Kennedy Center, Strathmore, Wolf Trap, Blues Alley, Keystone Korner Baltimore, The Clarice and Jammin Java: no new qualifying post-cutoff event or material correction was verified",
+        "Philadelphia primary presenter deltas across Ars Nova Workshop, Solar Myth, World Cafe Live and FringeArts: Angel Bat Dawid's two-night Henry ‘Box’ Brown performance installation was verified from the presenter and commissioning partner, cleared event-specific admission and received A+ after rejecting S because it has two Philadelphia performances and a documented earlier Vancouver presentation",
+        "Newark/New Jersey and New York primary presenter deltas across NJPAC, Clements Place, Carnegie Hall, Jazz at Lincoln Center, National Sawdust, Roulette, Birdland, City Winery, The Jazz Gallery and The Stone: surfaced listings were established, already canonical or did not clear the current delta requirement",
+        "Fresh 400-event canonical catalog, venue registry and active, processed and review inbox duplicate checks; the one-event v2 intake dry-run added exactly one record with no conflicts, semantic conflicts, blocks or normalization, canonical and discovery validation passed, and all 148 repository tests passed"
+      ],
+      "sources_checked": 29,
+      "candidates_reviewed": 18,
+      "events_admitted": 1,
+      "events_published": 1,
+      "material_updates": 1,
+      "error_summary": "ALFIE verified a same-day Tsuyoshi Yamamoto withdrawal and piano substitution due to illness, but the current enrichment contract prohibits lineup or status corrections and the repository defines no approved factual-update batch path. The new-event scan and one-event intake publication completed; the existing canonical record was not edited directly."
     }
   ]
 }
