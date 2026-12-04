@@ -36879,6 +36879,130 @@
       }
     },
     {
+      "discovered_at": "2026-12-04T15:10:15Z",
+      "status": "considering",
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      },
+      "id": "yoichi-hirai-prog-jazz-metal-band-shinjuku-pit-inn-2027-01-15",
+      "artist": "Yoichi Hirai PROG JAZZ METAL BAND",
+      "subtitle": null,
+      "dates": {
+        "start": "2027-01-15",
+        "end": null
+      },
+      "showtimes": [
+        "14:00"
+      ],
+      "venue": {
+        "id": "shinjuku-pit-inn-tokyo",
+        "name": "Shinjuku PIT INN",
+        "city": "Shinjuku, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Local",
+      "priority": "A",
+      "category": "Underground / Fusion",
+      "genres": [
+        "Progressive rock",
+        "Death metal",
+        "Free jazz"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Fusion / Prog",
+        "Experimental / Metal"
+      ],
+      "lineup": [
+        "Yoichi Hirai — guitar",
+        "Masaki Hanawa — alto saxophone",
+        "Reo Matsui — guitar, piano",
+        "Kazushi Tsuchimura — bass tuned in fifths",
+        "Yutaka Kaido — bass",
+        "Takashi Itani — drums"
+      ],
+      "factual_description": "PIT INN lists a January 15 daytime set with two guitarists influenced by Allan Holdsworth, saxophone, two bassists and drums. The venue describes a fusion of progressive music, death metal and free jazz. Doors 13:30, show 14:00. The listed charge is JPY 2,000 plus tax including one drink; no advance reservations.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The unusual two-guitar, two-bass lineup puts Holdsworth-inspired playing next to free jazz and death-metal language. The fifths-tuned bass is another reason to listen closely to the band's interplay.",
+          "trip_verdict": "Worth catching if the afternoon in Shinjuku is free.",
+          "listen_before": null
+        },
+        "es": {
+          "why_it_matters": "Dos guitarras, dos bajos, saxofón y batería: una formación poco común para cruzar el lenguaje de Allan Holdsworth con el free jazz y el death metal. El bajo afinado por quintas añade otro motivo para escuchar cómo se relacionan los instrumentos.",
+          "trip_verdict": "Vale la pena si queda libre la tarde en Shinjuku.",
+          "listen_before": null
+        }
+      },
+      "links": {
+        "official_event": "https://pit-inn.com/artist_live_info/%E5%B9%B3%E4%BA%95%E5%BA%B8%E4%B8%80-prog-jazz-metal-band-9/",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 2000,
+          "maximum": 2000,
+          "source_url": "https://pit-inn.com/artist_live_info/%E5%B9%B3%E4%BA%95%E5%BA%B8%E4%B8%80-prog-jazz-metal-band-9/",
+          "checked_on": "2026-12-04"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pit-inn.com/artist_live_info/%E5%B9%B3%E4%BA%95%E5%BA%B8%E4%B8%80-prog-jazz-metal-band-9/",
+          "publisher": "Shinjuku PIT INN",
+          "checked_on": "2026-12-04",
+          "note": "Specific lineup, musical concept, showtime, base charge plus tax, drink included and walk-in policy."
+        },
+        {
+          "url": "https://pit-inn.com/next-schedule-day/",
+          "publisher": "Shinjuku PIT INN",
+          "checked_on": "2026-12-04",
+          "note": "January daytime calendar confirms the date and time."
+        },
+        {
+          "url": "https://music.apple.com/gb/album/pascoal-project/1740356997",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-04",
+          "note": "Exact UK album destination; earlier project, not this band's repertoire."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Yoichi Hirai",
+          "title": "Pascoal Project",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/gb/album/pascoal-project/1740356997"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "Venue explicitly does not accept reservations; attend in person. No online ticket destination verified."
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "Specific lineup and deliberate three-way genre fusion justify admission at A; no special premiere or rarity claim."
+      },
+      "published_at": "2026-12-04T15:10:53Z",
+      "canonicalized_at": "2026-12-04T15:10:53Z"
+    },
+    {
       "id": "new-york-voices-farewell-cotton-club-tokyo-2027-01-16",
       "discovered_at": "2026-11-04T13:56:03.041Z",
       "artist": "New York Voices",
@@ -42155,6 +42279,121 @@
         "setlist": null,
         "photo_paths": []
       }
+    },
+    {
+      "discovered_at": "2026-12-04T15:10:15Z",
+      "status": "considering",
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      },
+      "id": "anthony-pirog-permanent-phases-rhizome-dc-2027-02-26",
+      "artist": "Anthony Pirog",
+      "subtitle": "Permanent Phases album release",
+      "dates": {
+        "start": "2027-02-26",
+        "end": null
+      },
+      "showtimes": [
+        "19:30"
+      ],
+      "venue": {
+        "id": "rhizome-dc-washington-dc",
+        "name": "Rhizome DC",
+        "city": "Washington, DC",
+        "state": "DC",
+        "country": "US"
+      },
+      "geographic_domain": "us_corridor",
+      "geography": "Local",
+      "priority": "A+",
+      "category": "Experimental guitar",
+      "genres": [
+        "Free improvisation",
+        "Experimental"
+      ],
+      "musical_axes": [
+        "Experimental / Metal",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "Anthony Pirog — guitar"
+      ],
+      "factual_description": "Transparent Productions presents a solo guitar performance celebrating Permanent Phases, a collection of improvisations inspired by Derek Bailey and recorded at Tonal Park Studios in March 2026. Doors at 7 PM, music at 7:30 PM. The venue lists a $20–30 sliding-scale ticket before fees.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The Messthetics guitarist turns away from the band format for a new collection of solo improvisations inspired by Derek Bailey. In an intimate room in his own scene, the focus shifts to the decisions a single guitarist makes about texture, silence and form.",
+          "trip_verdict": "Make room for this local album-release evening.",
+          "listen_before": null
+        },
+        "es": {
+          "why_it_matters": "El guitarrista de The Messthetics deja a un lado el formato de grupo para presentar improvisaciones solistas inspiradas en Derek Bailey. En un espacio íntimo de su propia escena, el interés está en escuchar cómo construye texturas, silencios y formas con una sola guitarra.",
+          "trip_verdict": "Le haría espacio a esta presentación de disco en Washington.",
+          "listen_before": null
+        }
+      },
+      "links": {
+        "official_event": "https://www.rhizomedc.org/new-events/2027/2/26/anthony-pirog",
+        "official_tickets": "https://pools.events/event/SKbdW5Nv/anthony-pirog/"
+      },
+      "tickets": {
+        "currency": "USD",
+        "official": {
+          "minimum": 20,
+          "maximum": 30,
+          "source_url": "https://www.rhizomedc.org/new-events/2027/2/26/anthony-pirog",
+          "checked_on": "2026-12-04"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.rhizomedc.org/new-events/2027/2/26/anthony-pirog",
+          "publisher": "Rhizome DC",
+          "checked_on": "2026-12-04",
+          "note": "Official program, solo format, album, Bailey connection, time and face-value price."
+        },
+        {
+          "url": "https://pools.events/event/SKbdW5Nv/anthony-pirog/",
+          "publisher": "Pools Events / Rhizome DC",
+          "checked_on": "2026-12-04",
+          "note": "Exact checkout; sliding scale before fees. No availability claim."
+        },
+        {
+          "url": "https://music.apple.com/us/album/the-hunger-artist/1746974675",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-04",
+          "note": "Earlier album for background listening, not the new release."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Anthony Pirog",
+          "title": "The Hunger Artist",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/the-hunger-artist/1746974675"
+        }
+      ],
+      "enrichment": {
+        "status": "complete",
+        "missing": [],
+        "note": null
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "Specific solo release program and local improvisation lineage justify admission and A+. No documented scarcity sufficient for S."
+      },
+      "published_at": "2026-12-04T15:10:53Z",
+      "canonicalized_at": "2026-12-04T15:10:53Z"
     },
     {
       "id": "kenichi-tsunoda-big-band-cotton-club-tokyo-2027-02-27",
