@@ -1,0 +1,352 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "radar-daily-2026-12-04-intake",
+  "published_at": "2026-12-04T13:55:54.452Z",
+  "checked_on": "2026-12-04",
+  "reviewed_by": "RADAR automation editorial review",
+  "reviewed_on": "2026-12-04",
+  "notes": "Daily delta-focused concert discovery. Admission and priority were reviewed separately against current main. New events only; the December 8 Yamamoto Trio+1 cancellation is counted as a material research update but is not included because that event was never canonical. No direct canonical edit is authorized by this intake.",
+  "events": [
+    {
+      "id": "bobby-sparks-ii-blue-note-tokyo-2027",
+      "discovered_at": "2026-12-04T13:55:54.452Z",
+      "artist": "Bobby Sparks II",
+      "subtitle": "First Blue Note Tokyo appearance with his own project",
+      "dates": {
+        "start": "2027-01-22",
+        "end": "2027-01-23"
+      },
+      "showtimes": [
+        "18:00",
+        "20:30",
+        "16:30",
+        "19:30"
+      ],
+      "venue": {
+        "id": "blue-note-tokyo-minamiaoyama",
+        "name": "Blue Note Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "priority": "A",
+      "category": "Jazz-funk / organ-led quartet",
+      "genres": [
+        "Jazz-funk",
+        "Gospel",
+        "Soul jazz"
+      ],
+      "musical_axes": [
+        "Japan/Tokyo",
+        "Instrumental identity",
+        "Groove"
+      ],
+      "status": "considering",
+      "lineup": [
+        "Bobby Sparks II — Hammond B-3 organ, keyboards, Fender Rhodes",
+        "Keith Anderson — saxophone",
+        "Jay McK — bass",
+        "Adarian Roberts — drums"
+      ],
+      "factual_description": "Bobby Sparks II brings a self-led quartet to Blue Note Tokyo for two sets on January 22 and two sets on January 23, 2027. The venue identifies this as his first appearance there with his own project. Music charge is JPY 8,800.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The specific draw is Sparks's own bandstand: Hammond B-3, Rhodes and keyboards place his gospel-to-jazz-funk language at the center, with saxophone, bass and drums, rather than presenting him as an all-star sideman.",
+          "trip_verdict": "Worth choosing if you are already in Tokyo and one of the four sets fits conveniently. The self-led venue debut is meaningful, but it is not an itinerary anchor.",
+          "listen_before": "Schizophrenia — The Yang Project"
+        },
+        "es": {
+          "why_it_matters": "El atractivo concreto es escuchar a Sparks al frente de su propio grupo: Hammond B-3, Rhodes y teclados ponen en primer plano su lenguaje entre góspel y jazz-funk, con saxofón, bajo y batería, en vez de relegarlo al papel de acompañante estelar.",
+          "trip_verdict": "Vale elegir una de las cuatro tandas si ya estás en Tokio y encaja con comodidad. El debut en la sala con proyecto propio importa, pero no es un ancla de itinerario.",
+          "listen_before": "Schizophrenia — The Yang Project"
+        }
+      },
+      "links": {
+        "official_event": "https://www.bluenote.co.jp/jp/artists/bobby-sparks/",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 8800,
+          "maximum": 8800,
+          "source_url": "https://www.bluenote.co.jp/jp/artists/bobby-sparks/",
+          "checked_on": "2026-12-04"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.bluenote.co.jp/jp/artists/bobby-sparks/",
+          "publisher": "Blue Note Tokyo",
+          "checked_on": "2026-12-04",
+          "note": "Primary venue page verifies both dates, four set times, lineup, self-led venue debut and music charge."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Bobby Sparks II",
+          "title": "Schizophrenia — The Yang Project",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/schizophrenia-the-yang-project/1551370639"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The primary venue page announces the engagement and its sale schedule, but no stable event-specific ticket destination was available at discovery time."
+      },
+      "provenance": {
+        "status": "verified-primary-venue",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on the self-led Hammond/Rhodes quartet context, not name recognition. A is sufficient because the two-night, four-set engagement is valuable but not scarce enough to demand schedule changes."
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    },
+    {
+      "id": "pete-roth-trio-bill-bruford-tokyo-2027",
+      "discovered_at": "2026-12-04T13:55:54.452Z",
+      "artist": "Pete Roth Trio featuring Bill Bruford",
+      "subtitle": "Pete Roth Trio with Mike Pratt and Bill Bruford",
+      "dates": {
+        "start": "2027-03-23",
+        "end": "2027-03-24"
+      },
+      "showtimes": [
+        "17:30",
+        "20:30"
+      ],
+      "venue": {
+        "id": "billboard-live-tokyo-roppongi",
+        "name": "Billboard Live Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "priority": "A+",
+      "category": "Improvised jazz-rock / guitar trio",
+      "genres": [
+        "Jazz-rock",
+        "Progressive rock",
+        "Improvised music"
+      ],
+      "musical_axes": [
+        "Japan/Tokyo",
+        "Masters",
+        "Fusion / Prog",
+        "Instrumental identity",
+        "Improvised"
+      ],
+      "status": "considering",
+      "lineup": [
+        "Pete Roth — guitar",
+        "Mike Pratt — bass",
+        "Bill Bruford — drums"
+      ],
+      "factual_description": "Pete Roth, Mike Pratt and Bill Bruford return to Billboard Live Tokyo for two sets on March 23 and two sets on March 24, 2027. Billboard describes the trio's earlier visit as Bruford's full live return after his retirement from performance. The trio and Bruford's official sites document an active 2027 European tour; the Japan visit also includes Osaka on March 26.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "Bruford's return after a long live retirement becomes musically specific in this small guitar-bass-drums trio, where open interaction and jazz-rock vocabulary—not a King Crimson nostalgia package—are the point.",
+          "trip_verdict": "Actively make room for one of the four Tokyo sets if your March plans overlap. The ongoing European tour, Osaka date and prior sold-out Tokyo return keep this below a scarcity tier.",
+          "listen_before": "Pete Roth Trio — Group Chat"
+        },
+        "es": {
+          "why_it_matters": "El regreso de Bruford tras un largo retiro de los escenarios adquiere aquí una forma musical concreta: un trío pequeño de guitarra, bajo y batería centrado en la interacción abierta y el vocabulario jazz-rock, no en un paquete nostálgico de King Crimson.",
+          "trip_verdict": "Le haría espacio activamente a una de las cuatro tandas de Tokio si coincide con tus planes de marzo. La gira europea, la fecha de Osaka y el regreso previo ya agotado mantienen esta oportunidad por debajo de un nivel de escasez.",
+          "listen_before": "Pete Roth Trio — Group Chat"
+        }
+      },
+      "links": {
+        "official_event": "https://www.billboard-live.com/tokyo/show?event_id=ev-21864",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": null,
+          "maximum": null,
+          "source_url": null,
+          "checked_on": null
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21864",
+          "publisher": "Billboard Live Tokyo",
+          "checked_on": "2026-12-04",
+          "note": "Primary venue page verifies both Tokyo dates, four set times, trio lineup and the context of Bruford's earlier live return."
+        },
+        {
+          "url": "https://billbruford.com/events/",
+          "publisher": "Bill Bruford official site",
+          "checked_on": "2026-12-04",
+          "note": "Artist-controlled source verifies the trio's active 2027 touring schedule."
+        },
+        {
+          "url": "https://peterothtrio.com/",
+          "publisher": "Pete Roth Trio official site",
+          "checked_on": "2026-12-04",
+          "note": "Artist-controlled source verifies the current trio project and Group Chat release."
+        }
+      ],
+      "recommended_listening": [],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets",
+          "apple_music"
+        ],
+        "note": "No stable event-specific ticket destination, official music charge or exact Apple Music album, song or playlist was verified at discovery time."
+      },
+      "provenance": {
+        "status": "verified-primary-venue-and-artist",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on Bruford's post-retirement work in an interactive trio. A+ is appropriate, but S was challenged and rejected: this is an active touring project with four Tokyo sets, an Osaka date and multiple European dates."
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    },
+    {
+      "id": "bill-evans-vansband-allstars-tokyo-2027",
+      "discovered_at": "2026-12-04T13:55:54.452Z",
+      "artist": "Bill Evans & The Vansband Allstars",
+      "subtitle": "With Robben Ford, Steve Weingart, James Genus and Dave Weckl",
+      "dates": {
+        "start": "2027-04-08",
+        "end": "2027-04-11"
+      },
+      "showtimes": [
+        "18:00",
+        "20:30",
+        "16:30",
+        "19:30"
+      ],
+      "venue": {
+        "id": "blue-note-tokyo-minamiaoyama",
+        "name": "Blue Note Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "priority": "A+",
+      "category": "Jazz-rock / fusion all-star quintet",
+      "genres": [
+        "Jazz-rock",
+        "Fusion",
+        "Blues"
+      ],
+      "musical_axes": [
+        "Japan/Tokyo",
+        "Masters",
+        "Fusion / Prog",
+        "Instrumental identity"
+      ],
+      "status": "considering",
+      "lineup": [
+        "Bill Evans — saxophone",
+        "Robben Ford — guitar, vocals",
+        "Steve Weingart — keyboards",
+        "James Genus — bass",
+        "Dave Weckl — drums"
+      ],
+      "factual_description": "Bill Evans and the Vansband Allstars play two sets daily at Blue Note Tokyo from April 8 through April 11, 2027. The engagement is presented as the Japan premiere of Voices in the Room, a project that incorporates material from previously unreleased 1988 sessions with Robben Ford alongside current work. Music charge is JPY 11,800.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "This is not generic all-star billing: Evans, Ford, Weingart, Genus and Weckl convene for the Japan premiere of a project that links unreleased 1988 sessions to their present jazz-rock and fusion language.",
+          "trip_verdict": "Actively prioritize one set if you are in Tokyo during the run. Four nights and eight sets, plus the recurring Vansband project, make A+ sufficient rather than a scarcity claim.",
+          "listen_before": "Robben Ford & Bill Evans — The Sun Room"
+        },
+        "es": {
+          "why_it_matters": "No es una cartelera de estrellas genérica: Evans, Ford, Weingart, Genus y Weckl se reúnen para el estreno japonés de un proyecto que enlaza sesiones inéditas de 1988 con su lenguaje actual de jazz-rock y fusión.",
+          "trip_verdict": "Daría prioridad activa a una tanda si estás en Tokio durante la residencia. Cuatro noches, ocho tandas y la continuidad del proyecto Vansband hacen que A+ sea suficiente, sin atribuirle escasez extrema.",
+          "listen_before": "Robben Ford & Bill Evans — The Sun Room"
+        }
+      },
+      "links": {
+        "official_event": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 11800,
+          "maximum": 11800,
+          "source_url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+          "checked_on": "2026-12-04"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.bluenote.co.jp/jp/artists/bill-evans/",
+          "publisher": "Blue Note Tokyo",
+          "checked_on": "2026-12-04",
+          "note": "Primary venue page verifies all four dates, eight set times, lineup, Japan-premiere context and music charge."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Robben Ford & Bill Evans",
+          "title": "The Sun Room",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/the-sun-room/1463072287"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The primary venue page announces the engagement and December reservation schedule, but no stable event-specific ticket destination was available at discovery time."
+      },
+      "provenance": {
+        "status": "verified-primary-venue",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on the exact quintet and the Japan premiere linking 1988 archival sessions to current work. A+ is appropriate, but S was challenged and rejected because the engagement offers eight sets across four nights and the ensemble is an active recurring project."
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    }
+  ]
+}

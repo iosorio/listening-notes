@@ -2633,6 +2633,28 @@
       "events_published": 1,
       "material_updates": 1,
       "error_summary": "ALFIE verified a same-day Tsuyoshi Yamamoto withdrawal and piano substitution due to illness, but the current enrichment contract prohibits lineup or status corrections and the repository defines no approved factual-update batch path. The new-event scan and one-event intake publication completed; the existing canonical record was not edited directly."
+    },
+    {
+      "run_id": "radar-20261204T135104000Z-d98d8aa6f7",
+      "started_at": "2026-12-04T13:51:04.000Z",
+      "completed_at": "2026-12-04T13:59:20.041Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source deltas across Jazz House ALFIE, BODY&SOUL, Space M&A and KEYSTONE CLUB TOKYO plus official artist traces: Keystone's exact December 8 Yamamoto Trio+1 page now reports cancellation because a scheduled performer is ill; the event was not canonical, so no duplicate or unsupported correction batch was created",
+        "Greater Tokyo and Kanto dated announcement deltas across Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN: Blue Note's December 3 announcements yielded Bobby Sparks II's self-led venue debut at A and Bill Evans & The Vansband Allstars' Japan-premiere engagement at A+; Makoto Ozone TRiNFiNiTY was reviewed but not admitted as a recurring return",
+        "Billboard Live Tokyo's December 4 announcement and exact event page for Pete Roth Trio featuring Bill Bruford: the post-retirement small-trio context cleared event-specific admission at A+ after S was rejected because the project has four Tokyo sets, an Osaka date and an active European tour",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore primary presenter deltas across Kennedy Center, Strathmore, Blues Alley, Keystone Korner Baltimore, The Clarice and Jammin Java: current listings produced no provable post-cutoff announcement requiring admission or material correction",
+        "Philadelphia, Newark/New Jersey and New York primary presenter deltas across Ars Nova Workshop, World Cafe Live, NJPAC, Clements Place, Carnegie Hall, Jazz at Lincoln Center, National Sawdust, Roulette, Birdland, The Jazz Gallery and SMOKE: surfaced listings were established, already represented or did not clear the current delta requirement",
+        "Fresh 401-event canonical catalog, venue registry and active, processed and review inbox duplicate checks; the three-event v2 intake dry-run added exactly three records with no conflicts, semantic conflicts, blocks or normalization, canonical validation passed, the pre-existing discovery ledger warning was correctly identified as stale before this heartbeat, and all 148 repository tests passed"
+      ],
+      "sources_checked": 31,
+      "candidates_reviewed": 18,
+      "events_admitted": 3,
+      "events_published": 3,
+      "material_updates": 1,
+      "error_summary": null
     }
   ]
 }
