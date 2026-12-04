@@ -2655,6 +2655,26 @@
       "events_published": 3,
       "material_updates": 1,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261204T150856000Z-cultural-b138450a",
+      "started_at": "2026-12-04T15:08:56Z",
+      "completed_at": "2026-12-04T15:15:22Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Tokyo/Kanto: Tokyo Metropolitan Theatre HAMIDASHI festival and Spring Festival's Masanori Oishi program; no verified canonical venue for the latter. MET JAZZ TOKYO's November 30 first announcement: Watanabe with the next generation, Barron/McBride, Blackstar Reunion, Watanabe Celebration and Hiromi/Bollani; exact individual dates/venues pending late December, no intake. Son Lux's standard Japan tour was not admitted. PIT INN January calendar: Moriyama already canonical; Yoichi Hirai's two-guitar, two-bass prog/death-metal/free-jazz afternoon admitted A.",
+        "US corridor: Clarice programs Emmet Cohen and Invoke; no new event-specific admission. Japan Society White Stones, Ars Nova Wilkins/PRISM and Angel Bat Dawid, Roulette Derek Gripper and Nibal Malshi, and National Sawdust Silkroad April program already represented. Mentoring series Gilmore/Takenaga had passed; Brandee Younger residency, Zorn FLATLANDS and DoYeon Kim calendar leads not admitted in this pass. Rhizome DC's Anthony Pirog solo Permanent Phases release with Derek Bailey connection admitted A+.",
+        "26 distinct source pages counted from the editorial review: official HAMIDASHI, Tokyo Spring Festival, MET JAZZ TOKYO, Universal announcement, Clarice season and two event pages, Japan Society season and White Stones, Ars Nova what's on and Wilkins, mentoring and Brandee event pages, Jazz Gallery calendar, WWW X, INDIE ASIA, eplus exact date, PIT INN Moriyama and daytime calendar and Hirai page, Roulette calendar, National Sawdust April event, Rhizome event, Pools checkout and two exact Apple Music album pages. No ticket inventory claimed.",
+        "Fresh 404-event canonical catalog and venue registry, curated/processed/research directory checks and editorial exclusions; recovered Zelda IDs and processed blob verified. Two admissions. Draft PR #23 validation workflow 47362090850 added exactly two IDs, zero conflicts/semantic conflicts/blocks; normalization supplied optional listen_before=null in both languages; 148 tests passed. Transient logs 404 recovered. Identical validated blob ed52563d6335553f3775466a4dc59fd7d0061c7b published on main b138450afa16573857367e9a7006c9c04213b964; RADAR ingest 47362332254 and push validation 47362332166 succeeded. Fresh canonical read found both IDs exactly once in 406-event catalog and identical processed blob."
+      ],
+      "sources_checked": 26,
+      "candidates_reviewed": 22,
+      "events_admitted": 2,
+      "events_published": 2,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
