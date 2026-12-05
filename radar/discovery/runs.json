@@ -2675,6 +2675,28 @@
       "events_published": 2,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261205T135655000Z-84ba51300c",
+      "started_at": "2026-12-05T13:56:55Z",
+      "completed_at": "2026-12-05T14:02:13Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source delta check across ALFIE, BODY&SOUL, Space M&A and Keystone Club Tokyo: the December 8 cancellation remains posted but was already recorded on December 4; the December 23 Yamamoto/Dyna Miki performance remains canonical; no new qualifying announcement after the prior cutoff.",
+        "Tokyo/Kanto dated-announcement delta check across Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN: the newest relevant announcements predate the prior cutoff or were already reviewed; no new concert passed admission.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore delta check across Kennedy Center, Strathmore, Blues Alley, Keystone Korner Baltimore, The Clarice, Wolf Trap and Jammin Java: current official pages yielded no post-cutoff qualifying concert delta.",
+        "Philadelphia delta check across Ars Nova Workshop, Solar Myth, World Cafe Live and FringeArts: current official calendars yielded no new qualifying concert delta.",
+        "Newark/New Jersey and New York City delta check across NJPAC, Clements Place Jazz, Carnegie Hall, Jazz at Lincoln Center, National Sawdust, Roulette, Birdland, The Jazz Gallery and SMOKE: surfaced listings were established or already canonical; Bill Frisell Solo at Roulette on December 12 was confirmed as an exact canonical duplicate.",
+        "Fresh 406-event canonical catalog, venue registry and curated/processed inbox duplicate checks; validate_events and validate_radar_discovery passed, and all 148 directly related repository tests passed after fetching full git history. No intake batch was required."
+      ],
+      "sources_checked": 29,
+      "candidates_reviewed": 15,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
