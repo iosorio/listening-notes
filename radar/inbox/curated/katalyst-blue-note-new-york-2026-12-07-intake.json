@@ -1,0 +1,134 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "katalyst-blue-note-new-york-2026-12-07-intake",
+  "published_at": "2026-12-07T13:53:01.103Z",
+  "checked_on": "2026-12-07",
+  "reviewed_by": "RADAR automation editorial review",
+  "reviewed_on": "2026-12-07",
+  "notes": "Daily Yamamoto-first delta scan under the current main-branch contracts. Fresh checks of ALFIE, BODY&SOUL, Space M&A, Keystone Club Tokyo and current Tsuyoshi Yamamoto schedule traces produced no new verified, unrecorded Yamamoto date. Tokyo/Kanto and the US corridor were then reviewed as calendar deltas rather than as a separate Cultural Discovery pass. Blue Note New York's current Just Announced surface newly lists Katalyst for January 22-24, 2027; the engagement was not present in the prior daily scan, and repository-wide canonical, active and processed searches found no Katalyst match. Stage 1 admits the engagement for its specific ensemble architecture: an Inglewood experimental-contemporary-jazz collective with piano and keyboards, two bass voices, horns, percussion and drums, developed from Sunday jam sessions rather than assembled as a generic club package. Stage 2 assigns A. The three-night, six-set run is worthwhile current intelligence, but its multiple chances, established project and lack of a documented premiere, farewell, reunion or unique program defeat A+ and all scarcity tiers. No S/S+ priority review is required.",
+  "events": [
+    {
+      "id": "katalyst-blue-note-new-york-2027-01-22",
+      "discovered_at": "2026-12-07T13:47:00.000Z",
+      "artist": "Katalyst",
+      "subtitle": "Inglewood experimental-jazz collective",
+      "dates": {
+        "start": "2027-01-22",
+        "end": "2027-01-24"
+      },
+      "showtimes": [
+        "20:00",
+        "22:30"
+      ],
+      "venue": {
+        "id": "blue-note-jazz-club-new-york",
+        "name": "Blue Note Jazz Club",
+        "city": "New York",
+        "state": "NY",
+        "country": "US"
+      },
+      "geographic_domain": "us_corridor",
+      "geography": "Trip",
+      "status": "considering",
+      "priority": "A",
+      "category": "Inglewood collective / Experimental contemporary jazz",
+      "genres": [
+        "Jazz",
+        "Experimental jazz",
+        "Contemporary jazz"
+      ],
+      "musical_axes": [
+        "Instrumental identity",
+        "Groove",
+        "Experimental / Metal",
+        "Cultural context"
+      ],
+      "lineup": [
+        "Brandon Cordoba — piano",
+        "David Otis — saxophone",
+        "Jonah Levine — trombone",
+        "Brian Hargrove — keyboards, piano",
+        "Ahmad Dubose — percussion",
+        "Corbin Jones — bass",
+        "Marlon Spears — bass guitar",
+        "Greg Paul — drums"
+      ],
+      "factual_description": "Blue Note New York presents Katalyst for six performances from January 22 through January 24, 2027, with sets at 8:00 PM and 10:30 PM each night. The venue and the collective's official biography describe Katalyst as an Inglewood, California experimental contemporary-jazz ensemble. The official biography calls the group a nine-piece collective but names eight members: Brandon Cordoba, David Otis, Jonah Levine, Brian Hargrove, Ahmad Dubose, Corbin Jones, Marlon Spears and founder Greg Paul; no unnamed ninth musician is inferred here. The venue states a $20 per-person food-and-beverage minimum, which is not recorded as a ticket price.",
+      "links": {
+        "official_event": "https://www.bluenotejazz.com/jazz-festival-nyc/tm-event/katalyst-8/",
+        "official_tickets": "https://www.bluenotejazz.com/jazz-festival-nyc/tm-event/katalyst-8/"
+      },
+      "tickets": {
+        "currency": "USD",
+        "official": {
+          "minimum": null,
+          "maximum": null,
+          "source_url": "https://www.bluenotejazz.com/jazz-festival-nyc/tm-event/katalyst-8/",
+          "checked_on": "2026-12-07"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "recommended_listening": [
+        {
+          "artist": "Katalyst",
+          "title": "Nine Lives",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/nine-lives/1691811862"
+        }
+      ],
+      "enrichment": {
+        "status": "complete",
+        "missing": []
+      },
+      "sources": [
+        {
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "publisher": "Blue Note New York",
+          "checked_on": "2026-12-07",
+          "note": "Primary venue home page lists Katalyst in the current Just Announced tranche, establishing the calendar delta since the previous daily scan."
+        },
+        {
+          "url": "https://www.bluenotejazz.com/jazz-festival-nyc/tm-event/katalyst-8/",
+          "publisher": "Blue Note New York",
+          "checked_on": "2026-12-07",
+          "note": "Exact primary event page verifies January 22-24, 2027, two nightly set times, the Inglewood experimental contemporary-jazz framing, authorized purchase controls and the $20 food-and-beverage minimum."
+        },
+        {
+          "url": "https://www.katalystcollective.com/bio",
+          "publisher": "Katalyst",
+          "checked_on": "2026-12-07",
+          "note": "Official artist biography verifies the Inglewood collective, experimental contemporary-jazz identity, named personnel and the Sunday-jam origin of Nine Lives. It calls the ensemble nine-piece while naming eight musicians, so no additional performer is inferred."
+        },
+        {
+          "url": "https://music.apple.com/us/album/nine-lives/1691811862",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-07",
+          "note": "Exact Apple Music album destination for Katalyst's 2020 album Nine Lives."
+        }
+      ],
+      "provenance": {
+        "status": "primary-venue-artist-and-catalog-sources-verified-editorial-reviewed",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Blue Note New York supplies the date range, six set times, venue, project framing and authorized purchase controls. Katalyst's official biography verifies the collective's origin, musical identity and eight named musicians; Apple Music verifies the exact preparation album. Repository-wide searches for Katalyst, the exact venue/date pairing, source URL and proposed stable ID found no canonical, active or processed duplicate. Stage 1 rests on this exact large-ensemble architecture and Inglewood jam-session lineage. Stage 2 assigns A because six sets across three nights and an established project make the engagement flexible rather than scarce; A+ would overstate the available evidence. No ticket face value, unnamed ninth musician or event-specific program was invented."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "Katalyst's value is in its ensemble architecture: piano and keyboards, two bass voices, horns, hand percussion and drums turn music born in Inglewood Sunday jam sessions into a dense collective language. This run offers a chance to hear a distinctly Los Angeles experimental-jazz ecosystem work as a band rather than as a list of individual résumés.",
+          "trip_verdict": "If New York is already in play January 22-24, this is a worthwhile choice for an open evening. Six sets offer flexibility, and the evidence does not justify shaping a trip around this engagement.",
+          "listen_before": "Katalyst — Nine Lives"
+        },
+        "es": {
+          "why_it_matters": "El valor de Katalyst está en su arquitectura de ensamble: piano y teclados, dos voces de bajo, metales, percusión de mano y batería convierten música nacida en jam sessions dominicales de Inglewood en un lenguaje colectivo denso. Esta serie permite escuchar a un ecosistema de jazz experimental de Los Ángeles funcionar como banda, no como una lista de currículos individuales.",
+          "trip_verdict": "Si Nueva York ya está en el itinerario del 22 al 24 de enero, es una opción valiosa para una noche libre. Seis sets dan flexibilidad y la evidencia no justifica armar un viaje alrededor de esta fecha.",
+          "listen_before": "Katalyst — Nine Lives"
+        }
+      }
+    }
+  ]
+}

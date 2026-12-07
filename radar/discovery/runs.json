@@ -2719,6 +2719,28 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261207T134349000Z-7089f23b9c",
+      "started_at": "2026-12-07T13:43:49Z",
+      "completed_at": "2026-12-07T13:55:20Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source delta check across Jazz House ALFIE, BODY&SOUL, Space M&A and KEYSTONE CLUB TOKYO, plus current schedule traces: Keystone's December 8 cancellation and December 23 Yamamoto/Dyna Miki engagement remain unchanged and already recorded; no new qualifying Yamamoto announcement appeared after the December 6 scan.",
+        "Greater Tokyo/Kanto delta check across Blue Note Tokyo, COTTON CLUB and Shinjuku PIT INN: current pages showed established programs, dated reports or same-day listings rather than a new post-cutoff concert announcement; no event passed admission.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore checks across primary presenter calendars: no newly announced, event-specific performance cleared the editorial gate after duplicate review.",
+        "Philadelphia and Newark/New Jersey checks across primary presenter calendars: surfaced pages were established, already represented or insufficiently specific; no new intake candidate was created.",
+        "New York City checks across primary venue calendars found one post-cutoff delta in Blue Note New York's Just Announced tranche: Katalyst, January 22-24, 2027. Stage 1 admitted the exact Inglewood experimental-jazz collective architecture; Stage 2 assigned A because six sets and an established project defeat A+ and scarcity-tier claims.",
+        "Fresh 406-event canonical catalog, venue registry and active/processed/review inbox duplicate checks found no Katalyst representation. The new v2 intake passed merge_inbox dry-run with no conflicts or normalization, validate_events and validate_radar_discovery passed, and all 148 repository tests passed."
+      ],
+      "sources_checked": 31,
+      "candidates_reviewed": 17,
+      "events_admitted": 1,
+      "events_published": 1,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
