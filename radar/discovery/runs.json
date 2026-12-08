@@ -2763,6 +2763,26 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261208T151618000Z-cultural-2295b7eb",
+      "started_at": "2026-12-08T15:16:18Z",
+      "completed_at": "2026-12-08T15:25:56.199Z",
+      "trigger": "scheduled",
+      "status": "partial",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Tokyo/Kanto: Hamarikyu Asahi Hall, Tokyo Bunka Kaikan and authorized ticket listings; admitted Toyokawa/nincup with Kobushi and IRCAM Cinema after event-specific review. Shun Ishiwaka percussion recital held because program and other performers remain unannounced; KAMATA JAZZ, Thomas Enhco, Aonotoki and Junko Moriya examined, with unresolved venue identities or insufficient event-specific evidence. MET JAZZ TOKYO phase one remains a festival-level lead without individual show dates.",
+        "US corridor: Rhizome DC, Atlas, Bowerbird, NJPAC and related artist/ticket listings; admitted Tim Berne’s Big Satan in the opening of Transparent Productions’ 30th year. Garland of Hours held for conflicting date metadata; Kahil El’Zabar, John Davis, Amy K Bormet, Zosha Warpeha, NJPAC Coltrane tribute and Cali School anniversary reviewed, with no additional intake from this scan.",
+        "Fresh 407-event canonical catalog and venue registry, curated/processed/review directory checks and prior ledger review. Both Zelda recovery IDs verified in canonical and processed. Three A+ admissions, no scarcity tiers. Thirty-three distinct substantive presenter, calendar, artist, ticket and listening pages counted, excluding duplicate mirrors and search queries; fifteen individual performance candidates reviewed.",
+        "Official draft PR #24 validation run 48092206050: added three, empty conflicts, semantic_conflicts, blocked and normalization; all 148 tests passed. Identical intake blob c7dbe0104fd8f65ada202f519ce3525e08c0370a published on main 2295b7eb11d943ffdab521e3af40f767d0a5ac95; RADAR ingest 48092562144 completed successfully; canonical 410 events and archived blob verified on d2deca4dee4fbff97f707c1b5ede5f8cc3f68105. No automation changes."
+      ],
+      "sources_checked": 33,
+      "candidates_reviewed": 15,
+      "events_admitted": 3,
+      "events_published": 3,
+      "material_updates": 0,
+      "error_summary": "All three candidates published and canonical ingestion succeeded. Provenance timestamp discrepancy: the validated intake's published_at (2026-12-08T15:19:35.471Z, staging time) precedes the actual main publication commit (2026-12-08T15:21:32Z); canonicalized_at also equals the staged timestamp although the canonical commit is 2026-12-08T15:24:48Z. Preserved immutable records and did not alter validators or canonical data; report for reviewed correction."
     }
   ]
 }
