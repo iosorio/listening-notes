@@ -1,0 +1,130 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "radar-daily-delta-2026-12-11-intake",
+  "published_at": "2026-12-11T13:22:55.000Z",
+  "events": [
+    {
+      "id": "terumasa-hino-quintet-takeo-moriyama-blue-note-tokyo-2027-02-24",
+      "discovered_at": "2026-12-11T13:22:55.000Z",
+      "artist": "Terumasa Hino Quintet feat. Takeo Moriyama",
+      "subtitle": "Rare Hino–Moriyama co-appearance",
+      "dates": {
+        "start": "2027-02-24",
+        "end": "2027-02-25"
+      },
+      "showtimes": [
+        "18:00",
+        "20:30"
+      ],
+      "venue": {
+        "id": "blue-note-tokyo-minamiaoyama",
+        "name": "Blue Note Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "priority": "A+",
+      "category": "Japanese jazz / intergenerational trumpet and drums quintet",
+      "genres": [
+        "Jazz",
+        "Post-bop",
+        "Japanese jazz"
+      ],
+      "musical_axes": [
+        "Acoustic Jazz",
+        "Improvised",
+        "Instrumental identity",
+        "Japan / Tokyo"
+      ],
+      "status": "considering",
+      "lineup": [
+        "Terumasa Hino — trumpet",
+        "Tomoaki Baba — tenor saxophone",
+        "Yusei Takahashi — piano",
+        "Marty Holoubek — bass (February 24 only)",
+        "Shimpei Ogawa — bass (February 25 only)",
+        "Takeo Moriyama — drums"
+      ],
+      "factual_description": "Blue Note Tokyo announced four sets by the Terumasa Hino Quintet featuring Takeo Moriyama on February 24-25, 2027. The venue lists 18:00 and 20:30 performances each night and describes Hino and Moriyama, both active since the 1960s, as rare collaborators. Tomoaki Baba and Yusei Takahashi complete the front line and piano chair; Marty Holoubek plays bass on February 24 and Shimpei Ogawa on February 25. General reservations open December 23, 2026. Listed per-person charges range from JPY 10,000 to JPY 15,500 depending on seat category.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The draw is the exact encounter, not two famous names placed side by side: Hino's trumpet and Moriyama's drums bring two distinct lines of postwar Japanese jazz into a quintet that the venue itself identifies as a rare collaboration. Baba, Takahashi and the alternating bass chair keep the music connected to the current Tokyo scene rather than framing it as a retrospective tribute.",
+          "trip_verdict": "If Tokyo is already in play on February 24 or 25, actively make room for one of the four sets. The uncommon Hino–Moriyama pairing earns A+, but two nights and two sets per night make it a strong itinerary option rather than a reason to move an entire trip on its own.",
+          "listen_before": "Beyond the Mirage by Terumasa Hino"
+        },
+        "es": {
+          "why_it_matters": "El atractivo está en el encuentro exacto, no en juntar dos nombres famosos: la trompeta de Hino y la batería de Moriyama cruzan dos líneas distintas del jazz japonés de posguerra en un quinteto que el propio recinto describe como una colaboración poco frecuente. Baba, Takahashi y el bajo alternante mantienen la música ligada a la escena actual de Tokio, en vez de convertirla en un homenaje retrospectivo.",
+          "trip_verdict": "Si Tokio ya entra en el plan del 24 o 25 de febrero, le haría espacio activo a uno de los cuatro sets. La dupla poco común Hino–Moriyama merece A+, pero dos noches con dos funciones cada una la vuelven una opción fuerte del itinerario, no una razón suficiente para mover por sí sola todo el viaje.",
+          "listen_before": "Beyond the Mirage, de Terumasa Hino"
+        }
+      },
+      "links": {
+        "official_event": "https://www.bluenote.co.jp/jp/artists/terumasa-hino/",
+        "official_tickets": "https://www.bluenote.co.jp/jp/artists/terumasa-hino/"
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 10000,
+          "maximum": 15500,
+          "source_url": "https://www.bluenote.co.jp/jp/artists/terumasa-hino/",
+          "checked_on": "2026-12-11"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.bluenote.co.jp/jp/info/2026/12/10/terumasa-hino-quintet-feat-takeo-moriyama.html",
+          "publisher": "Blue Note Tokyo",
+          "checked_on": "2026-12-11",
+          "note": "Dated primary announcement verifies the December 10, 2026 announcement, engagement dates, music charge and reservation-opening dates. The announcement surfaced on the current primary information page after the prior daily cutoff."
+        },
+        {
+          "url": "https://www.bluenote.co.jp/jp/artists/terumasa-hino/",
+          "publisher": "Blue Note Tokyo",
+          "checked_on": "2026-12-11",
+          "note": "Primary event page verifies dates, both daily set times, the date-specific bass assignments, the venue's rare-collaboration context and per-person seat charges."
+        },
+        {
+          "url": "https://music.apple.com/us/album/beyond-the-mirage/1490992415",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-11",
+          "note": "Exact Terumasa Hino album destination for listening preparation; it is not represented as a set list."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Terumasa Hino",
+          "title": "Beyond the Mirage",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/beyond-the-mirage/1490992415"
+        }
+      ],
+      "enrichment": {
+        "status": "complete",
+        "missing": [],
+        "note": null
+      },
+      "provenance": {
+        "status": "primary-venue-verified-editorial-reviewed",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Passed event-specific admission for the venue-documented rare Hino–Moriyama collaboration and the exact intergenerational quintet. Assigned A+ because the pairing and current-scene lineup merit actively protecting a set if Tokyo is in play. S was rejected because the engagement offers four sets across two nights and no farewell, premiere or one-time-only circumstance is documented."
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    }
+  ]
+}
