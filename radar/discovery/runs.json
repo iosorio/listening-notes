@@ -2849,6 +2849,27 @@
       "events_published": 1,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261211T154128151Z-cultural-e28434ce",
+      "started_at": "2026-12-11T15:41:28.151Z",
+      "completed_at": "2026-12-11T15:46:42.634Z",
+      "trigger": "scheduled",
+      "status": "partial",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Brooklyn experimental season: reviewed Leila Bordreuil, L'Rain / Darian Donovan Thomas, Evidence, Butch Morris tribute, Sunken Cheek / Shredded Nerve / Scant / Madeline Stepien, and Living Sound Lab. ISSUE Project Room and the Brooklyn Music School venue lack canonical venue identities; no new intake for these leads. The Butch Morris 80th-birthday Conduction #141 performance is an especially strong lead, but no scarcity tier was assigned.",
+        "Library of Congress: reviewed Alfredo Rodríguez Band with Pedrito Martínez, JACK Quartet, Valerie Coleman, Cuarteto Casals and Argento Ensemble. The Cuban collaboration cleared A+ admission. Other programs were not selected in this focused scan. The direct event-page reopen returned an access error; indexed official event and season announcement supported the date, program and free ticket policy. Exact ticket destination not verified.",
+        "Tokyo/Kanto: revisited Shun Ishiwaka percussion recital (program still unspecified), Kikuchi's KAMATA JAZZ (venue identity not registered), Cabinet of Curiosities, HAMIDASHI and the IRCAM film concert (already canonical). No new Tokyo intake. Older Zelda recovery records verified in canonical and processed inbox.",
+        "Philadelphia: Third Coast Percussion / Glenn Kotche already exists in curated third-coast-percussion-glenn-kotche-jlin-2026-08-23-discovery.json, so no duplicate. Philip Glass Ensemble's Koyaanisqatsi live screening passed A+ admission; exact presenter, ticket and Apple Music links checked.",
+        "Fresh main, 414-event catalog, venue registry, curated and processed inbox, exclusions and prior ledger checked. Two bilingual v2 candidates staged in commit e28434cea97af21f6d4f618f278ea4d967ce1790; draft PR #25 only. Official workflow 48817059672 dry-run reported 2 added, zero conflicts, semantic conflicts, blocked or normalization; 148 tests passed. Main publication deliberately held because the current merge fallback assigns canonicalized_at from batch published_at and the validation-only draft timestamp cannot truthfully represent a later main publication. No PR merge or production event changes."
+      ],
+      "sources_checked": 23,
+      "candidates_reviewed": 18,
+      "events_admitted": 2,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": "Editorial review and official validation completed, but production publication was held to avoid repeating the December 8 provenance discrepancy. Current merge_inbox.py defaults canonicalized_at to batch published_at when no explicit time is supplied; the ingest workflow invokes it without one. The validated draft remains outside main in PR #25. No GitHub write rejection. A transient HTTP 404 BlobNotFound on workflow logs was resolved."
     }
   ]
 }
