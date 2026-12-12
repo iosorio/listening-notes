@@ -2870,6 +2870,28 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": "Editorial review and official validation completed, but production publication was held to avoid repeating the December 8 provenance discrepancy. Current merge_inbox.py defaults canonicalized_at to batch published_at when no explicit time is supplied; the ingest workflow invokes it without one. The validated draft remains outside main in PR #25. No GitHub write rejection. A transient HTTP 404 BlobNotFound on workflow logs was resolved."
+    },
+    {
+      "run_id": "radar-20261212T131922000Z-93f549f087",
+      "started_at": "2026-12-12T13:19:22Z",
+      "completed_at": "2026-12-12T13:22:27Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source delta check across Jazz House ALFIE, BODY&SOUL, Space M&A, KEYSTONE CLUB TOKYO, Otokichi! MEG and current official venue traces. BODY&SOUL remains closed; Keystone still shows the December 8 cancellation and December 23 Yamamoto/Dyna Miki engagement; Otokichi! MEG still lists Yoshiaki Naya as the December 18 substitute while Yamamoto undergoes treatment. No new Yamamoto intake or material change was created.",
+        "Tokyo/Kanto delta check across Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN. Blue Note Tokyo's latest dated announcements remain the three December 10 additions already reviewed and canonical where admitted; COTTON CLUB's latest additions remain dated December 9; current calendars exposed no post-cutoff qualifying announcement.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore checks across current primary presenter calendars and announcement traces, including Strathmore, The Clarice and Keystone Korner Baltimore. Current pages contained established programs and same-week performances rather than newly announced post-cutoff candidates; no event cleared delta review.",
+        "Philadelphia and Newark/New Jersey checks across Ars Nova Workshop, Solar Myth, World Cafe Live, NJPAC and current official calendars. Current listings repeated established programs, including items already canonical or previously reviewed; no additional intake candidate was created.",
+        "New York City checks across Blue Note New York, Jazz at Lincoln Center, National Sawdust, Birdland, SMOKE and The Jazz Gallery/current venue calendars. Current pages reiterated established December engagements and previously announced 2027 programs, with no post-cutoff event or material ticket, date, venue or lineup change that cleared both gates.",
+        "Fresh 414-event canonical catalog, venue registry, active and processed inbox, editorial review queue and append-only ledger were checked for duplicates. No new intake batch was created. validate_events and validate_radar_discovery passed, and all 148 repository tests passed."
+      ],
+      "sources_checked": 30,
+      "candidates_reviewed": 16,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
