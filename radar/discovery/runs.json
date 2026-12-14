@@ -2914,6 +2914,28 @@
       "events_published": 0,
       "material_updates": 1,
       "error_summary": "KEYSTONE CLUB TOKYO's live December 23 page now lists Dinah Miki, Kazuhiko Kondo, Tomoharu Hani and Chikko Soma instead of the canonical Dinah Miki, Tsuyoshi Yamamoto, Hiroshi Kagawa and Chikko Soma lineup. The change is verified, but current repository intake permits only new events or link/listening enrichment and explicitly excludes lineup corrections; no approved factual-update path exists, so canonical data was not edited directly."
+    },
+    {
+      "run_id": "radar-20261214T131221133Z-44e9ac814f",
+      "started_at": "2026-12-14T13:12:21.133Z",
+      "completed_at": "2026-12-14T13:17:27.211Z",
+      "trigger": "scheduled",
+      "status": "partial",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source delta check across Jazz House ALFIE, BODY&SOUL, Space M&A, KEYSTONE CLUB TOKYO, Otokichi! MEG and current official venue traces. Otokichi! MEG still documents Yoshiaki Naya replacing Yamamoto on December 18 while Yamamoto undergoes treatment, and the search-indexed February 5 trio page remains absent from the current calendar and inaccessible as an exact page. KEYSTONE's live December 23 Christmas Special page currently lists Dinah Miki, Kazuhiko Kondo on saxophone, Tomoharu Hani on piano, Hiroshi Kagawa on bass and Chikko Soma on drums. This confirms Yamamoto's removal and the Kondo/Hani additions while also correcting yesterday's heartbeat: Kagawa remains in the lineup and was not replaced.",
+        "Tokyo/Kanto delta check across Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN. Current calendars and dated announcement surfaces exposed established programs, the December 10 Blue Note additions already reviewed and canonical where admitted, and no additional post-cutoff candidate that cleared both event-specific admission and priority classification.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore checks across current primary presenter calendars and announcement traces, including Strathmore, The Clarice, Blues Alley authorized ticketing and Keystone Korner Baltimore. Surfaced programs were already represented, older than the prior cutoff or regular engagements without a distinct qualifying context; no new intake candidate was created.",
+        "Philadelphia and Newark/New Jersey checks across Ars Nova Workshop, Solar Myth, World Cafe Live, NJPAC and current official calendars. Current listings repeated established programs already canonical or previously reviewed; no post-cutoff event cleared delta, admission and duplicate review.",
+        "New York City checks across Blue Note New York, Jazz at Lincoln Center, National Sawdust, Birdland, SMOKE, The Jazz Gallery and Roulette. Current pages repeated established December engagements and previously announced 2027 programs; recent regular club dates did not clear the event-specific admission gate, and no new event cleared both gates.",
+        "Fresh 414-event canonical catalog, venue registry, active and processed inbox, review artifacts and append-only ledger were checked for duplicates. No new creation or enrichment batch was produced. The verified KEYSTONE lineup correction cannot be expressed through the current enrichment contract, which excludes lineup corrections and requires a separate factual/editorial review path that the repository does not currently provide. The prior heartbeat is append-only, so its Kagawa error was not rewritten; this run records the correction explicitly. validate_events and validate_radar_discovery completed, and all 148 repository tests passed."
+      ],
+      "sources_checked": 30,
+      "candidates_reviewed": 18,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 1,
+      "error_summary": "KEYSTONE CLUB TOKYO's live December 23 page currently lists Dinah Miki, Kazuhiko Kondo, Tomoharu Hani, Hiroshi Kagawa and Chikko Soma. Canonical still lists Dinah Miki, Tsuyoshi Yamamoto, Hiroshi Kagawa and Chikko Soma, but the current repository contract has no approved lineup-correction path. The December 13 heartbeat also incorrectly said Kagawa had been replaced; the ledger is append-only, so this run records the correction without rewriting history or editing canonical data directly."
     }
   ]
 }
