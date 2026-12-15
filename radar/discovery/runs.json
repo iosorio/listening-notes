@@ -2936,6 +2936,29 @@
       "events_published": 0,
       "material_updates": 1,
       "error_summary": "KEYSTONE CLUB TOKYO's live December 23 page currently lists Dinah Miki, Kazuhiko Kondo, Tomoharu Hani, Hiroshi Kagawa and Chikko Soma. Canonical still lists Dinah Miki, Tsuyoshi Yamamoto, Hiroshi Kagawa and Chikko Soma, but the current repository contract has no approved lineup-correction path. The December 13 heartbeat also incorrectly said Kagawa had been replaced; the ledger is append-only, so this run records the correction without rewriting history or editing canonical data directly."
+    },
+    {
+      "run_id": "radar-20261215T134417422Z-a6f2307c91",
+      "started_at": "2026-12-15T13:44:17.422Z",
+      "completed_at": "2026-12-15T13:48:40.406Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source delta check across Jazz House ALFIE, BODY&SOUL, Space M&A, KEYSTONE CLUB TOKYO, Otokichi! MEG, Ginza Swing and current official venue traces. Ginza Swing's exact February 22, 2027 page newly surfaced an unrepresented Yamamoto performance with vocalist Kimiko Itoh, bassist Hiroshi Kagawa and drummer Toshio Osumi; doors are 18:00, sets are 19:00 and 20:30, and listed charges are ¥4,500 web advance / ¥5,000 standard. The current KEYSTONE December 23 page remains Dinah Miki, Kazuhiko Kondo, Tomoharu Hani, Hiroshi Kagawa and Chikko Soma, so yesterday's corrected lineup remains stable rather than a new material update. A January 31 Nagoya trio trace was reviewed but not admitted because no current exact primary venue page was verified in this pass and the out-of-domain date did not establish a special-trip case.",
+        "The February 22 Ginza Swing event passed Stage 1 because Itoh is placed in front of Yamamoto's established Kagawa/Osumi trio for two vocal sets, a specific accompanist and phrasing context rather than admission by fame or venue. Stage 2 assigns A: worth knowing about and catching if convenient in Tokyo, with no verified premiere, farewell, rare reunion or scarcity fact to justify A+, S or S+. The intake records official ticketing as pending until the announced January 20 noon general sale rather than inventing a purchase URL.",
+        "Tokyo/Kanto delta check across Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN. Current calendars repeated established programs and previously reviewed 2027 additions. Ayako Ishikawa's newly listed first Cotton Club performance was reviewed but did not clear admission solely from a venue debut and strong lineup; no other post-cutoff candidate cleared both gates.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore checks across current primary presenter calendars and announcement traces, including Strathmore, The Clarice, Blues Alley authorized ticketing and Keystone Korner Baltimore. Current pages exposed established holiday programs and previously announced 2027 engagements; no additional post-cutoff event cleared delta, admission and duplicate review.",
+        "Philadelphia and Newark/New Jersey checks across Ars Nova Workshop, Solar Myth, World Cafe Live, NJPAC and current official calendars. Listings repeated established programs already canonical or previously reviewed, including the Ars Nova January-April additions and NJPAC season events; no new intake candidate was created.",
+        "New York City checks across Blue Note New York, Jazz at Lincoln Center, National Sawdust, Birdland, SMOKE, The Jazz Gallery and Roulette. Current pages repeated active December engagements, Winter Jazzfest programs and previously announced 2027 concerts; no additional event cleared both gates.",
+        "Fresh 414-event canonical catalog, venue registry, active and processed inbox, review artifacts and append-only ledger were checked for duplicates. One new version 2 intake was created. Its targeted merge dry-run added exactly one A event with no conflicts, semantic conflicts, blocked records or normalization; enrichment.missing contains only the permitted official_tickets value and status pending. validate_events and validate_radar_discovery completed, and all 148 repository tests passed."
+      ],
+      "sources_checked": 31,
+      "candidates_reviewed": 20,
+      "events_admitted": 1,
+      "events_published": 1,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
