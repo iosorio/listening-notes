@@ -1,0 +1,376 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "cultural-curated-2026-12-15-intake",
+  "published_at": "2026-12-15T15:13:46Z",
+  "events": [
+    {
+      "id": "pretty-crime-che-ali-rhizome-dc-2027-03-20",
+      "discovered_at": "2026-12-15T15:12:07Z",
+      "artist": "PRETTY CRIME / che ali",
+      "subtitle": "Cheeks Rosy from Slapping; Layers in Sync",
+      "dates": {
+        "start": "2027-03-20",
+        "end": null
+      },
+      "showtimes": [
+        "19:30"
+      ],
+      "venue": {
+        "id": "rhizome-dc-washington-dc",
+        "name": "Rhizome DC",
+        "city": "Washington, DC",
+        "state": "DC",
+        "country": "US"
+      },
+      "geographic_domain": "us_corridor",
+      "geography": "Local",
+      "priority": "A",
+      "category": "Underground",
+      "genres": [
+        "Contemporary chamber music",
+        "Experimental"
+      ],
+      "musical_axes": [
+        "Experimental / Metal"
+      ],
+      "status": "considering",
+      "tickets": {
+        "currency": "USD",
+        "official": {
+          "minimum": 15,
+          "maximum": 30,
+          "source_url": "https://www.rhizomedc.org/new-events/2027/3/20/pretty-crime-kimia-hesabi-amp-tara-khozein-che-ali",
+          "checked_on": "2026-12-15"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      },
+      "lineup": [
+        "Kimia Hesabi — viola",
+        "Tara Khozein — soprano",
+        "che ali (Che Buford)"
+      ],
+      "factual_description": "Rhizome advertises PRETTY CRIME’s Farsi-English theatrical chamber project and a performance of Niloufar Nourbakhsh’s Layers in Sync for viola, voice and electronics, setting a poem by Simin Behbahani. che ali also appears. Doors 19:00, music 19:30. The promoter lists USD 15–30; its linked ticket page displays an inconsistent 2026 date and is not accepted as a verified ticket destination.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The viola and soprano duo brings Iranian poetry and bilingual music theater into a chamber setting where electronics and the grain of the voice are integral to the writing. Nourbakhsh’s setting of Behbahani gives this bill a concrete musical reason to listen.",
+          "trip_verdict": "Worth hearing if the Washington evening is free.",
+          "listen_before": null
+        },
+        "es": {
+          "why_it_matters": "El dúo de viola y soprano lleva la poesía iraní y el teatro musical bilingüe a un formato de cámara en el que la electrónica y los matices de la voz son parte de la escritura. La pieza de Nourbakhsh sobre un poema de Behbahani le da a esta noche un interés musical concreto.",
+          "trip_verdict": "Vale la pena si tienes libre esa noche en Washington.",
+          "listen_before": null
+        }
+      },
+      "links": {
+        "official_event": "https://www.rhizomedc.org/new-events/2027/3/20/pretty-crime-kimia-hesabi-amp-tara-khozein-che-ali",
+        "official_tickets": null
+      },
+      "sources": [
+        {
+          "url": "https://www.rhizomedc.org/new-events/2027/3/20/pretty-crime-kimia-hesabi-amp-tara-khozein-che-ali",
+          "publisher": "Rhizome DC",
+          "checked_on": "2026-12-15",
+          "note": "Primary event page: 2027 date, showtime, program and advertised face values."
+        },
+        {
+          "url": "https://pools.events/event/1a5511371a2af851/pretty-crime-kimia-hesabi-tara-khozein-che-ali/",
+          "publisher": "Pools Events",
+          "checked_on": "2026-12-15",
+          "note": "Linked ticket page displays March 20, 2026 and event ended; excluded as a current ticket destination pending correction."
+        },
+        {
+          "url": "https://music.apple.com/us/album/tombstone-i/1627336970?i=1627336977",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-15",
+          "note": "Verified background listening by Hesabi; not the announced repertoire."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Kimia Hesabi",
+          "title": "Tombstone: I. —",
+          "kind": "track",
+          "apple_music_url": "https://music.apple.com/us/album/tombstone-i/1627336970?i=1627336977"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The linked ticket page says March 20, 2026 and event ended, unlike the presenter’s Saturday March 20, 2027 listing. Do not infer availability; await a corrected ticket destination."
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "The specific bilingual chamber work and Nourbakhsh setting clear event admission; A rather than a scarcity tier. First recorded exact-page verification time retained. Validation-only draft; batch publication timestamp is provisional, not a main publication."
+      }
+    },
+    {
+      "id": "bloom-and-ruin-j-pavone-string-ensemble-rhizome-dc-2027-03-29",
+      "discovered_at": "2026-12-15T15:12:07Z",
+      "artist": "BLOOM AND RUIN / J. Pavone String Ensemble",
+      "subtitle": null,
+      "dates": {
+        "start": "2027-03-29",
+        "end": null
+      },
+      "showtimes": [
+        "19:30"
+      ],
+      "venue": {
+        "id": "rhizome-dc-washington-dc",
+        "name": "Rhizome DC",
+        "city": "Washington, DC",
+        "state": "DC",
+        "country": "US"
+      },
+      "geographic_domain": "us_corridor",
+      "geography": "Local",
+      "priority": "A+",
+      "category": "Underground",
+      "genres": [
+        "Experimental rock",
+        "Free improvisation",
+        "Contemporary chamber music"
+      ],
+      "musical_axes": [
+        "Fusion / Prog",
+        "Experimental / Metal"
+      ],
+      "status": "considering",
+      "tickets": {
+        "currency": "USD",
+        "official": {
+          "minimum": 20,
+          "maximum": 30,
+          "source_url": "https://www.rhizomedc.org/new-events/2027/3/29/efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-j-pavone-string-ensemble",
+          "checked_on": "2026-12-15"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      },
+      "lineup": [
+        "Efrim Manuel Menuck",
+        "Tashi Dorji — guitar",
+        "Jessica Pavone — viola, composition",
+        "Charlotte Munn-Wood — violin",
+        "Mazz Swift — violin"
+      ],
+      "factual_description": "Rhizome presents the guitar collaboration BLOOM AND RUIN and the J. Pavone String Ensemble on the same bill. The duo’s Two Liberations album was released in 2026. The string ensemble works with both fixed and open-ended scores. Doors 19:00, music 19:30; advertised admission USD 20–30 before fees.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "Menuck’s post-rock background meets Dorji’s open-form guitar improvisation, with the Pavone ensemble offering a different way of shaping time through scores and collective listening. The two acts make this more than a routine tour stop: an evening of sustained sound and spontaneous form in a small local room.",
+          "trip_verdict": "Make room for this Washington date.",
+          "listen_before": null
+        },
+        "es": {
+          "why_it_matters": "El bagaje de Menuck en el post-rock se cruza con la improvisación abierta de Dorji en la guitarra. El ensamble de Pavone ofrece otra manera de organizar el tiempo mediante partituras y escucha colectiva. En una sala pequeña, ambas propuestas permiten escuchar cómo se construye la forma musical en el momento.",
+          "trip_verdict": "Le haría espacio a esta noche en Washington.",
+          "listen_before": null
+        }
+      },
+      "links": {
+        "official_event": "https://www.rhizomedc.org/new-events/2027/3/29/efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-j-pavone-string-ensemble",
+        "official_tickets": "https://pools.events/event/lRcVs1Pu/efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-j-pavone-string-ensemble/"
+      },
+      "sources": [
+        {
+          "url": "https://www.rhizomedc.org/new-events/2027/3/29/efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-j-pavone-string-ensemble",
+          "publisher": "Rhizome DC",
+          "checked_on": "2026-12-15",
+          "note": "Primary event listing: date, performance, lineup, showtime and face-value range."
+        },
+        {
+          "url": "https://pools.events/event/lRcVs1Pu/efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-j-pavone-string-ensemble/",
+          "publisher": "Pools Events",
+          "checked_on": "2026-12-15",
+          "note": "Presenter-linked date-specific ticket listing; no availability claim."
+        },
+        {
+          "url": "https://efrimmanuelmenuck.bandcamp.com/album/bloom-and-ruin-two-liberations",
+          "publisher": "Efrim Manuel Menuck / Tashi Dorji",
+          "checked_on": "2026-12-15",
+          "note": "Artist’s album page establishes the collaboration and its musical context."
+        },
+        {
+          "url": "https://music.apple.com/us/album/we-will-be-wherever-the-fires-are-lit/1765012827",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-15",
+          "note": "Verified Dorji album for background listening; not the set list."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Tashi Dorji",
+          "title": "We Will Be Wherever the Fires Are Lit",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/we-will-be-wherever-the-fires-are-lit/1765012827"
+        }
+      ],
+      "enrichment": {
+        "status": "complete",
+        "missing": [],
+        "note": null
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "The distinct guitar and string ensemble methods on a shared bill clear event admission. A+ for artistic complementarity and local context; the duo tours, and no exclusive premiere is asserted. First recorded exact-page verification time retained. Validation-only draft; batch publication timestamp is provisional, not a main publication."
+      }
+    },
+    {
+      "id": "lantskap-logic-palisades-hub-washington-dc-2027-04-14",
+      "discovered_at": "2026-12-15T15:13:46Z",
+      "artist": "Lantskap Logic",
+      "subtitle": "Evelyn Davis / Fred Frith / Phillip Greenlief",
+      "dates": {
+        "start": "2027-04-14",
+        "end": null
+      },
+      "showtimes": [
+        "19:30"
+      ],
+      "venue": {
+        "id": "palisades-hub-washington-dc",
+        "name": "Palisades Hub",
+        "city": "Washington, DC",
+        "state": "DC",
+        "country": "US"
+      },
+      "geographic_domain": "us_corridor",
+      "geography": "Local",
+      "priority": "A+",
+      "category": "Masters / Experimental",
+      "genres": [
+        "Free improvisation",
+        "Experimental"
+      ],
+      "musical_axes": [
+        "Masters",
+        "Experimental / Metal",
+        "Fusion / Prog"
+      ],
+      "status": "considering",
+      "lineup": [
+        "Evelyn Davis — pipe organ",
+        "Fred Frith — guitar",
+        "Phillip Greenlief — reeds"
+      ],
+      "factual_description": "Transparent Productions presents the trio in the Palisades Hub sanctuary, using a pipe organ the promoter describes as similar to the one at Mills College Chapel where the musicians first recorded in 2013 and returned in 2022. Presenter and ticket platform specify doors at 19:00, music at 19:30, USD 30 before fees. Frith's calendar confirms the date and venue but displays a different time; the presenter and its authorized ticket listing are used for showtime.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "A pipe organ is not merely an unusual instrument in this trio: the building itself helps shape its sustained tones. Frith’s guitar and Greenlief’s reeds can inhabit that resonance or cut across it. The sanctuary brings the group close to its original recording conditions, a particularly compelling context for hearing these improvisers together.",
+          "trip_verdict": "Make room for this evening in Washington.",
+          "listen_before": null
+        },
+        "es": {
+          "why_it_matters": "El órgano tubular hace que la propia sala participe en el sonido del trío. La guitarra de Frith y los instrumentos de lengüeta de Greenlief pueden habitar esa resonancia o romperla. Escucharlos en un recinto cercano a las condiciones acústicas de sus primeras grabaciones le da un interés especial a esta noche.",
+          "trip_verdict": "Le haría espacio a esta noche en Washington.",
+          "listen_before": null
+        }
+      },
+      "links": {
+        "official_event": "https://www.rhizomedc.org/new-events/2027/4/14/offsite-lantskap-logic-evelyn-davis-fred-frith-phillip-greenlief",
+        "official_tickets": "https://pools.events/event/K91s6Nwx/offsite-lantskap-logic-evelyn-davis-fred-frith-phillip-greenlief/?i=bNxWNRD3"
+      },
+      "tickets": {
+        "currency": "USD",
+        "official": {
+          "minimum": 30,
+          "maximum": 30,
+          "source_url": "https://www.rhizomedc.org/new-events/2027/4/14/offsite-lantskap-logic-evelyn-davis-fred-frith-phillip-greenlief",
+          "checked_on": "2026-12-15"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.rhizomedc.org/new-events/2027/4/14/offsite-lantskap-logic-evelyn-davis-fred-frith-phillip-greenlief",
+          "publisher": "Rhizome DC / Transparent Productions",
+          "checked_on": "2026-12-15",
+          "note": "Primary promoter: location, lineup, recording history, face value and evening showtime."
+        },
+        {
+          "url": "https://pools.events/event/K91s6Nwx/offsite-lantskap-logic-evelyn-davis-fred-frith-phillip-greenlief/?i=bNxWNRD3",
+          "publisher": "Pools Events",
+          "checked_on": "2026-12-15",
+          "note": "Presenter-linked exact ticket listing, corroborates evening time and location."
+        },
+        {
+          "url": "https://www.fredfrith.com/live/lantskap-logic",
+          "publisher": "Fred Frith",
+          "checked_on": "2026-12-15",
+          "note": "Confirms date and location; calendar displays 11:00 AM, unlike presenter and ticket listing."
+        },
+        {
+          "url": "https://www.fredfrith.com/live/lantskap-logic-ff-evelyn-davis-pipe-organ-phillip-greenlief-saxes-clarinet",
+          "publisher": "Fred Frith",
+          "checked_on": "2026-12-15",
+          "note": "Another scheduled trio appearance on April 10, 2027: no unique-tour scarcity claim."
+        },
+        {
+          "url": "https://music.apple.com/us/album/lantskap-logic-feat-evelyn-davis-fred-frith-phillip/1443615135",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-15",
+          "note": "Exact album featuring this trio under its former name Drone Trio."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Drone Trio (Evelyn Davis, Fred Frith & Phillip Greenlief)",
+          "title": "Lantskap Logic",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/lantskap-logic-feat-evelyn-davis-fred-frith-phillip/1443615135"
+        }
+      ],
+      "enrichment": {
+        "status": "complete",
+        "missing": [],
+        "note": null
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "Specific sanctuary organ and long-standing trio justify admission and A+. Another April 2027 tour date is verified; no S or S+ rarity claim. The first recorded exact-page verification time is retained. Validation-only draft timestamp is not production publication."
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    }
+  ]
+}
