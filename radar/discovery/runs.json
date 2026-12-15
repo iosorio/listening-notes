@@ -2959,6 +2959,27 @@
       "events_published": 1,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261215T151110000Z-cultural-be7ad5e9",
+      "started_at": "2026-12-15T15:11:10Z",
+      "completed_at": "2026-12-15T15:15:45Z",
+      "trigger": "scheduled",
+      "status": "partial",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Read current main editorial, domain, data, operations and recovery documents and enabled state. Fresh 415-event canonical catalog, canonical venue identities, curated/processed/review directories, exclusions and discovery ledger checked. Both Zelda recovery records and processed blob verified. No duplication of the daily Yamamoto executor.",
+        "Washington: reviewed Garland of Hours (previously identified, no new discovery timestamp invented), David Grubbs bill, PRETTY CRIME / che ali, BLOOM AND RUIN / J. Pavone String Ensemble and Lantskap Logic. Admitted PRETTY CRIME at A on specific bilingual chamber repertoire, BLOOM AND RUIN at A+ for guitar improvisation and string ensemble methods on one bill, Lantskap Logic at A+ for a pipe-organ sanctuary context. Another Frith trio tour date is confirmed; no scarcity tier. PRETTY CRIME ticket page shows 2026 and ended; ticket link remains null. Lantskap presenter and ticket platform agree on 19:30; artist calendar differs, disclosed in sources.",
+        "New York and Philadelphia: revisited Roulette Derek Bailey tribute, William Parker birthday and Spirits of Coltrane (canonical), ISSUE Project Room Butch Morris, L’Rain and Evidence (venue absent), Bowerbird Hologram and Zosha Warpeha (venues absent), Ars Nova Wilkins/PRISM and Angel Bat Dawid (canonical). Newark: NJPAC Sacred Visions already canonical, Cassandra Wilson tribute and Marsalis/Reeves tour date not selected in this focused review. Tokyo: reviewed Junko Moriya and Big Band Scope (exact halls unregistered), Shun Ishiwaka recital (no new program detail), Dolphin Hyperspace (canonical) and MET JAZZ TOKYO (festival-level lineup, individual dates still pending).",
+        "Counted 39 distinct substantive public calendar, presenter, artist, authorized ticket and listening sources used in review; 22 individual performance candidates reviewed, excluding the undated MET festival leads. No ticket inventory claim.",
+        "Draft PR #26, branch review/cultural-discovery-2026-12-15, final commit be7ad5e96e339e2f232189ae982fe9d5062d97cf, intake blob 067c15dc06a982a320d297937114eeb5b16a676a. Preliminary content, venue and duplicate checks performed. Official workflow 49573222099 dry-run step completed successfully; tests still running at last check, logs request returned HTTP 404 BlobNotFound, so exact added/conflicts/semantic_conflicts/blocked arrays and final test result not verified. Production deliberately held because merge_inbox.py still derives canonicalized_at from published_at when actual canonicalization time is absent, and the draft timestamp is not a production publication. All three candidates remain outside main, canonical matches zero. Auxiliary workflow-list request returned HTTP 400 unsupported endpoint; no attempt to bypass. No PR merge, automation, workflow or validator changes."
+      ],
+      "sources_checked": 39,
+      "candidates_reviewed": 22,
+      "events_admitted": 3,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": "Production publication withheld: current ingestion fallback uses batch published_at as canonicalized_at; no actual canonicalization timestamp is supplied by RADAR ingest. Final draft validation run 49573222099 remained in progress at the recorded cutoff; job logs returned HTTP 404 BlobNotFound, preventing inspection of the exact dry-run arrays. PRETTY CRIME ticket page also contains a conflicting year. Three candidates retained only in draft PR #26."
     }
   ]
 }
