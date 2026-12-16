@@ -2980,6 +2980,29 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": "Production publication withheld: current ingestion fallback uses batch published_at as canonicalized_at; no actual canonicalization timestamp is supplied by RADAR ingest. Final draft validation run 49573222099 remained in progress at the recorded cutoff; job logs returned HTTP 404 BlobNotFound, preventing inspection of the exact dry-run arrays. PRETTY CRIME ticket page also contains a conflicting year. Three candidates retained only in draft PR #26."
+    },
+    {
+      "run_id": "radar-20261216T134218138Z-7c8df7e99c",
+      "started_at": "2026-12-16T13:42:18.138Z",
+      "completed_at": "2026-12-16T13:48:08.209Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source delta check across Jazz House ALFIE, BODY&SOUL, Space M&A, KEYSTONE CLUB TOKYO, Otokichi! MEG, Ginza Swing, YOKOHAMA JAZZ FIRST and current official venue traces. The December 23 KEYSTONE page remains Dinah Miki, Kazuhiko Kondo, Tomoharu Hani, Hiroshi Kagawa and Chikko Soma, so the previously documented Yamamoto removal is stable rather than a new material update. YOKOHAMA JAZZ FIRST now identifies Hirota Kaihori as the substitute for Yamamoto on the unrepresented December 16 trio date; January 21 and February 21 Yamamoto trio pages were already published before the daily cutoff and are recurring trio dates, not new deltas. No new Yamamoto intake or canonical material update was created.",
+        "Tokyo/Kanto delta check across Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN. COTTON CLUB published two dated December 16 announcements. Ekep Nkwelle's March 22–23 debut-album engagement cleared Stage 1 because the DC-raised vocalist brings Caged Bird into a specific acoustic quartet with Tyler Bullock, Russell Hall and David Hawkins, a concrete Washington-to-Tokyo musical bridge rather than admission by fame or venue debut. Toko Furuuchi with Piano Trio did not clear Stage 1 solely from a one-night venue presentation and strong supporting trio.",
+        "Stage 2 assigns the Ekep Nkwelle event A: worth knowing about and catching if convenient during a Tokyo stay. Four sets across two nights, an active album cycle and no verified premiere, farewell, rare reunion or singular collaboration make A sufficient and reject A+, S and S+. The exact event page verifies the dates, four set times, complete lineup, per-person ¥8,800–¥11,500 charges and future reservation openings; official_tickets remains pending until a stable event-specific authorized destination is exposed.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore delta checks covered current primary presenter and authorized ticket surfaces including Strathmore, The Clarice, Blues Alley and Keystone Korner Baltimore. Pages contained established holiday programs, already announced 2027 dates or regular engagements without a distinct post-cutoff context; no additional candidate cleared delta, admission and duplicate review.",
+        "Philadelphia and Newark/New Jersey delta checks covered Ars Nova Workshop, Solar Myth, World Cafe Live, NJPAC and current official calendars. Current listings repeated established programs or same-week performances rather than a newly announced event-specific context; no additional candidate cleared both gates.",
+        "New York City delta checks covered Blue Note New York, Jazz at Lincoln Center, National Sawdust, Birdland, SMOKE, The Jazz Gallery and Roulette. Current calendars reiterated active December engagements and previously announced 2027 programs, including National Sawdust events already canonical where admitted; no additional post-cutoff event cleared delta, admission and duplicate review.",
+        "Fresh 415-event canonical catalog, canonical venue registry, active and processed inbox, review artifacts and append-only ledger were checked for duplicates. One new version 2 intake was created. Its targeted merge dry-run added exactly one A event with no conflicts, semantic conflicts, blocked records or normalization; enrichment.missing contains only the permitted official_tickets value and status pending. validate_events and validate_radar_discovery passed, and all 148 repository tests passed."
+      ],
+      "sources_checked": 30,
+      "candidates_reviewed": 18,
+      "events_admitted": 1,
+      "events_published": 1,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
