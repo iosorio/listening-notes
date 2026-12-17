@@ -3003,6 +3003,29 @@
       "events_published": 1,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261217T132643612Z-02fb2d069a",
+      "started_at": "2026-12-17T13:26:43.612Z",
+      "completed_at": "2026-12-17T13:29:55.348Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto primary-source delta check across Jazz House ALFIE, BODY&SOUL, Space M&A, KEYSTONE CLUB TOKYO, Otokichi! MEG, Ginza Swing, YOKOHAMA JAZZ FIRST and current official venue traces. YOKOHAMA JAZZ FIRST documents Hirota Kaihori as the December 16 substitute because Yamamoto was ill, while the January 21 Yamamoto trio date remains scheduled with its previously published 18:30 doors, 19:30 start and ¥4,000 advance / ¥4,500 door terms. January 31 Nagoya and February 22 Ginza traces were already known before the daily cutoff, the latter is canonical, and no new Yamamoto event or material canonical change was found.",
+        "Tokyo/Kanto delta check across Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo and Shinjuku PIT INN. Current calendars and announcement surfaces repeated established programs, including yesterday's now-canonical Ekep Nkwelle March 22–23 engagement; no post-cutoff event-specific announcement cleared the delta and admission gates.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore delta checks covered Strathmore, The Clarice, Blues Alley authorized ticketing, Keystone Korner Baltimore and current presenter traces. Yoko Miwa, Obasi Akoto and other surfaced dates predated the cutoff or were regular engagements without a new specific editorial context; no candidate cleared both gates.",
+        "Philadelphia and Newark/New Jersey delta checks covered Ars Nova Workshop, Solar Myth, World Cafe Live, NJPAC and current official calendars. Ars Nova's January–April listings, including Tim Berne, Angel Bat Dawid, Immanuel Wilkins with PRISM and other programs, were already represented in prior review or canonical data where admitted. Current NJPAC pages exposed established December and season programs rather than a new post-cutoff announcement; no event cleared both gates.",
+        "New York City delta checks covered Blue Note New York, Jazz at Lincoln Center, National Sawdust, Birdland, SMOKE, The Jazz Gallery and Roulette. Pages checked on December 17 repeated current holiday engagements, the December 4 Unity Jazz Festival announcement, Winter Jazzfest programs and previously published 2027 calendars. No event-specific announcement after the December 16 cutoff cleared delta, admission and duplicate review.",
+        "Fresh 416-event canonical catalog, canonical venue registry, active and processed inbox, review artifacts and append-only ledger were checked for duplicates. No new intake or enrichment batch was produced. validate_events and validate_radar_discovery passed, and all 148 repository tests passed. RADAR automation editorial review found no justified admission or material update.",
+        "Stage 1 and Stage 2 were applied separately to the reviewed candidates. No candidate supplied a new performance-specific context sufficient for admission, so no tier was assigned and no A, A+, S or S+ language was inflated."
+      ],
+      "sources_checked": 31,
+      "candidates_reviewed": 18,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
