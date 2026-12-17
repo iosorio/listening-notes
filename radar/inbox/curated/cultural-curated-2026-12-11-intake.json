@@ -1,0 +1,243 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "cultural-curated-2026-12-11-intake",
+  "published_at": "2026-12-11T15:44:41.937Z",
+  "checked_on": "2026-12-11",
+  "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+  "reviewed_on": "2026-12-11",
+  "notes": "Validation-only draft. Envelope timestamp is the actual draft preparation time, not main publication. Do not publish as-is until truthful publication and canonicalization provenance can be ensured. No scarcity grades.",
+  "events": [
+    {
+      "id": "alfredo-rodriguez-pedrito-martinez-library-of-congress-2027-02-11",
+      "discovered_at": "2026-12-11T15:42:10.082Z",
+      "artist": "Alfredo Rodríguez Band featuring Pedrito Martínez",
+      "subtitle": "Live! At the Library",
+      "dates": {
+        "start": "2027-02-11",
+        "end": null
+      },
+      "showtimes": [
+        "20:00"
+      ],
+      "venue": {
+        "id": "library-of-congress-coolidge-auditorium-washington-dc",
+        "name": "Library of Congress — Coolidge Auditorium",
+        "city": "Washington, DC",
+        "state": "DC",
+        "country": "US"
+      },
+      "geographic_domain": "us_corridor",
+      "geography": "Local",
+      "priority": "A+",
+      "category": "Afro-Cuban jazz / Latin",
+      "genres": [
+        "Afro-Cuban jazz",
+        "Latin jazz"
+      ],
+      "musical_axes": [
+        "Latin / Groove",
+        "Instrumental identity",
+        "Cross-genre"
+      ],
+      "status": "considering",
+      "lineup": [
+        "Alfredo Rodríguez — piano",
+        "Pedrito Martínez — percussion"
+      ],
+      "factual_description": "The Library of Congress announces the Alfredo Rodríguez Band with Pedrito Martínez at 20:00 on February 11. Admission is free with tickets required; the announced ticket release is January 6 at 10:00. Other band personnel and the exact program are not specified.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "Rodríguez and Martínez bring distinct Cuban musical traditions into a shared conversation: the rhythmic possibilities of the piano and the melodic and improvisational possibilities of Afro-Cuban percussion. Their existing recorded partnership makes this particular local encounter more than a generic Latin jazz booking.",
+          "trip_verdict": "Make room for this evening in Washington.",
+          "listen_before": null
+        },
+        "es": {
+          "why_it_matters": "Rodríguez y Martínez ponen en diálogo dos tradiciones musicales cubanas: las posibilidades rítmicas del piano y la capacidad melódica e improvisadora de la percusión afrocubana. La colaboración que ya han desarrollado en disco le da un interés particular a este encuentro en Washington.",
+          "trip_verdict": "Le haría espacio a esta noche en Washington.",
+          "listen_before": null
+        }
+      },
+      "links": {
+        "official_event": "https://www.loc.gov/item/event-421689/live-at-the-library-alfredo-rodriguez-band-featuring-pedrito-martinez/2027-02-11/",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "USD",
+        "official": {
+          "minimum": 0,
+          "maximum": 0,
+          "source_url": "https://www.loc.gov/item/event-421689/live-at-the-library-alfredo-rodriguez-band-featuring-pedrito-martinez/2027-02-11/",
+          "checked_on": "2026-12-11"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.loc.gov/item/event-421689/live-at-the-library-alfredo-rodriguez-band-featuring-pedrito-martinez/2027-02-11/",
+          "publisher": "Library of Congress",
+          "checked_on": "2026-12-11",
+          "note": "Official event listing indexed December 9; direct re-open returned an access error. Date, venue, free ticket policy and release date also supported by official season announcement."
+        },
+        {
+          "url": "https://newsroom.loc.gov/news/library-of-congress-announces-2026-27-concert-season/s/19a74626-69f8-4da4-9506-8727b6183bb2",
+          "publisher": "Library of Congress",
+          "checked_on": "2026-12-11",
+          "note": "Official season announcement; corroborates program and ticket policy."
+        },
+        {
+          "url": "https://music.apple.com/us/song/1850747405",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-11",
+          "note": "Exact track from the artists' recorded partnership; not an announced set list."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Alfredo Rodríguez & Pedrito Martínez",
+          "title": "Duologue",
+          "kind": "track",
+          "apple_music_url": "https://music.apple.com/us/song/1850747405"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "Exact event-specific booking destination not verified; the official event listing announces release January 6."
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "A+ for this specific partnership in a local listening room; neither a premiere nor a demonstrably unrepeatable collaboration. Prior October Tokyo appearance was a different engagement."
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    },
+    {
+      "id": "philip-glass-ensemble-koyaanisqatsi-penn-live-arts-2027-04-25",
+      "discovered_at": "2026-12-11T15:43:28.152Z",
+      "artist": "Philip Glass Ensemble",
+      "subtitle": "Koyaanisqatsi: Live with Film",
+      "dates": {
+        "start": "2027-04-25",
+        "end": null
+      },
+      "showtimes": [
+        "19:00"
+      ],
+      "venue": {
+        "id": "zellerbach-theatre-annenberg-center-philadelphia",
+        "name": "Zellerbach Theatre at the Annenberg Center",
+        "city": "Philadelphia",
+        "state": "PA",
+        "country": "US"
+      },
+      "geographic_domain": "us_corridor",
+      "geography": "Trip",
+      "priority": "A+",
+      "category": "Experimental / Film music",
+      "genres": [
+        "Minimalism",
+        "Film music",
+        "Contemporary classical"
+      ],
+      "musical_axes": [
+        "Cross-genre",
+        "Cultural context"
+      ],
+      "status": "considering",
+      "lineup": [
+        "Philip Glass Ensemble"
+      ],
+      "factual_description": "Penn Live Arts presents the Philip Glass Ensemble performing the score to Godfrey Reggio's Koyaanisqatsi live with the film at 19:00. Individual musicians and ticket prices were not verified.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The original ensemble's live performance lets the repeated patterns of Glass's score unfold in real time against Reggio's images of technological and environmental change. The musical and visual architecture, not the celebrity of the composer, is the reason to seek out this screening.",
+          "trip_verdict": "Make room for this evening if planning a Philadelphia visit.",
+          "listen_before": null
+        },
+        "es": {
+          "why_it_matters": "Escuchar al ensamble de Glass interpretar la partitura en vivo permite seguir cómo se transforman sus patrones repetitivos al compás de las imágenes de Reggio sobre el cambio tecnológico y ambiental. La relación entre sonido e imagen, más que la fama del compositor, es lo que hace especial esta función.",
+          "trip_verdict": "Le haría espacio a esta noche durante una visita a Filadelfia.",
+          "listen_before": null
+        }
+      },
+      "links": {
+        "official_event": "https://pennlivearts.org/event/PGE2027",
+        "official_tickets": "https://tickets.pennlivearts.org/0/106001"
+      },
+      "tickets": {
+        "currency": "USD",
+        "official": {
+          "minimum": null,
+          "maximum": null,
+          "source_url": null,
+          "checked_on": null
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://pennlivearts.org/event/PGE2027",
+          "publisher": "Penn Live Arts",
+          "checked_on": "2026-12-11",
+          "note": "Official presenter; date, program, venue and performance time."
+        },
+        {
+          "url": "https://tickets.pennlivearts.org/0/106001",
+          "publisher": "Penn Live Arts box office",
+          "checked_on": "2026-12-11",
+          "note": "Event-specific booking destination; prices and availability not verified."
+        },
+        {
+          "url": "https://music.apple.com/us/album/koyaanisqatsi-complete-original-soundtrack/314215935",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-11",
+          "note": "Complete soundtrack for background listening."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Philip Glass",
+          "title": "Koyaanisqatsi (Complete Original Soundtrack)",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/koyaanisqatsi-complete-original-soundtrack/314215935"
+        }
+      ],
+      "enrichment": {
+        "status": "complete",
+        "missing": [],
+        "note": null
+      },
+      "provenance": {
+        "status": "primary-presenter-verified-editorial-reviewed",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "A+ for live score with film and specific ensemble; the format has been performed before and the composer is not announced as a performer."
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    }
+  ]
+}
