@@ -3049,6 +3049,28 @@
       "events_published": 1,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261218T151021000Z-cultural-237df74e",
+      "started_at": "2026-12-18T15:10:21Z",
+      "completed_at": "2026-12-18T15:15:54Z",
+      "trigger": "scheduled",
+      "status": "partial",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Read current main editorial, priorities, domains, data model, agent guide, inbox contract, operations, recovery documentation, desired state, ledger, canonical catalog (417 events), venue registry, inbox tree and open validation PRs #25/#26. Desired state enabled; recovered Zelda IDs present in canonical and original processed intake. Latest daily run and its candidates are distinct; no duplicate event proposed.",
+        "Tokyo/Kanto: reviewed JAZZ NOT ONLY JAZZ III, Ron Carter Foursight, Yoichi Murata/Ivan Lins, Hino/Moriyama, Electronic DESCARGA, Thomas Enhco, Ogawa/Saito, Masanori Oishi. JNOJ Tokyo admitted A+ for Ishiwaka septet, Hino and Hiatus Kaiyote with Aina and UA; Kobe has different guests and is outside this candidate. MET JAZZ TOKYO remains festival-level without individual dates, excluded from candidate count. eplus redirects to coming soon; exact live ticket destination missing.",
+        "US corridor: reviewed Butch Morris tribute (venue identity unresolved), Ashcan/Ivana Dama, Shabaka, Philadelphia Guitar Choir, Alex Da Corte, Ghosted, Brooklyn Guitar Choir, Fay Victor, Anna Webber, Ursula Oppens/Hemphill, inspirations//exhalations, Anthony Pirog, Lantskap Logic, yuniya edi kwon, Derek Gripper, Tango Night, Charm City Django, Carrington, Marsalis/Strathmore, Calvin Jones Big Band festival and NEA Jazz Masters tribute. Existing canonical or draft entries excluded; other leads not admitted in this focused review. Inspirations admitted A+ for the four distinct sets and lineage of vocal innovation; separate sets and announced livestream temper a scarcity rating. No S/S+ assigned.",
+        "Counted 41 distinct substantive public sources consulted through search or direct reading, excluding alternate URLs duplicating content and the empty AudienceView response; 29 dated performance candidates assessed. Both candidates have bilingual editorial, verified venue identities and primary sources. No inventory claims. Discovery observations recorded at the actual verification checkpoints in this scan, not inferred from filenames.",
+        "PR #27 draft only; initial CI 50323998250 rejected festival homepage as official_event with exit 2; corrected solely intake to the exact WOWOW Plus event page and clarified English phrasing. Final commit 237df74e631f984378fc8e77da1fef0383fb4f54, blob c339e48ae1c9a79b27abb549f2becfc74b081e56. Final workflow 50324192707 completed success; official dry-run explicitly added both IDs, conflicts=[], semantic_conflicts=[], blocked=[], normalization=[]; 148 tests passed. Transient HTTP 404 BlobNotFound while logs pending was resolved. Fresh main confirmed zero canonical matches for both. No Mac Pro execution or workflow/validator modification.",
+        "Production held because current merge_inbox.py still sets normalization_time = (canonicalized_at or published_at) if published_at else None and RADAR ingest provides no actual canonicalization time. The draft published_at is a validation preparation timestamp, not production publication. No PR merge, no changes to schedules or automations."
+      ],
+      "sources_checked": 41,
+      "candidates_reviewed": 29,
+      "events_admitted": 2,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": "Production publication withheld: the existing ingestion path still derives canonicalized_at from batch published_at when no actual canonicalization timestamp is supplied. The two candidates are retained only in fully validated draft PR #27. JNOJ official ticket destination remains pending."
     }
   ]
 }
