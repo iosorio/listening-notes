@@ -3071,6 +3071,30 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": "Production publication withheld: the existing ingestion path still derives canonicalized_at from batch published_at when no actual canonicalization timestamp is supplied. The two candidates are retained only in fully validated draft PR #27. JNOJ official ticket destination remains pending."
+    },
+    {
+      "run_id": "radar-20261219T131652000Z-b16aef2f5a",
+      "started_at": "2026-12-19T13:16:52.000Z",
+      "completed_at": "2026-12-19T13:25:07.320Z",
+      "trigger": "scheduled",
+      "status": "partial",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto first: ALFIE, the closed BODY&SOUL surface, Space M&A, Keystone Club Tokyo, Otokichi! MEG and current Yamamoto schedule traces; no newly announced, primary-source Yamamoto date since the previous run.",
+        "Tokyo/Kanto official calendars: Blue Note Tokyo, Cotton Club, Billboard Live Tokyo and Shinjuku PIT INN; the December 17 Ron Carter announcement was already admitted yesterday and no later qualifying delta was found.",
+        "Washington, Arlington, Alexandria and Bethesda: current Kennedy Center, Strathmore, Clarice and Blues Alley/authorized ticketing surfaces; reviewed current programs without a new two-gate admission.",
+        "Baltimore: Keystone Korner and authorized InstantSeats now place Terri Lyne Carrington + Social Science on February 19-20, 2027 with Debo Ray, while The Baylor Project occupies December 18-19, 2026. Exact event URLs and all four Carrington purchase surfaces were verified.",
+        "Philadelphia and New Jersey/Newark: Ars Nova Workshop, World Cafe Live, Solar Myth, NJPAC and WBGO current surfaces; no qualifying post-cutoff addition.",
+        "New York: Blue Note New York, Jazz at Lincoln Center, Roulette, National Sawdust, Birdland, SMOKE and Jazz Gallery current schedules; current performances and previously announced programs produced no new admission.",
+        "Repository duplicate and contract review: the existing S-tier Carrington canonical record still carries December 18-19 dates and its stored InstantSeats identifier has been reused for February 19. New-event intake would misrepresent a factual correction and collide with the existing identity, so no creation batch was prepared.",
+        "Validation: material-update research passed validate_research_enrichment; RADAR automation editorial review promotion dry-run showed an additive evidence-only patch and was deliberately not promoted because enrichment cannot correct dates, showtimes, lineup or editorial fields. Event validation and all 148 tests passed; current validator scripts matched main by Git blob SHA."
+      ],
+      "sources_checked": 30,
+      "candidates_reviewed": 21,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 1,
+      "error_summary": "Primary venue and authorized ticketing sources show that the canonical Terri Lyne Carrington + Social Science engagement moved from December 18-19, 2026 to February 19-20, 2027 and now features Debo Ray, but the current enrichment contract has no approved path for date, showtime, lineup, priority or editorial corrections. Validated research evidence was prepared without mutating the stale canonical event."
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "batch_version": 1,
+  "kind": "research_event_enrichment_patches",
+  "batch_id": "terri-lyne-carrington-keystone-korner-reschedule-material-update-2026-12-19-001",
+  "created_on": "2026-12-19",
+  "notes": "Material factual-update research for the existing December 18-19, 2026 Terri Lyne Carrington + Social Science RADAR record at Keystone Korner Baltimore. Keystone Korner's current official calendar and its authorized InstantSeats artist schedule now place the engagement on February 19-20, 2027 at 6:00 PM and 8:30 PM, with Debo Ray as special guest vocalist. The December 18-19 slots are currently occupied by The Baylor Project, and the event-specific InstantSeats identifier stored in the canonical Carrington record has been reused for the February 19, 2027 6:00 PM performance. The current existing-event enrichment contract does not permit changing event dates, showtimes, lineup, status, priority, or editorial copy, so this handoff preserves exact primary-source and provenance evidence without silently altering radar/events.json. A separate factual/editorial correction is required.",
+  "events": [
+    {
+      "id": "terri-lyne-carrington-social-science-keystone-korner-baltimore-2026-12-18",
+      "enrichment": {
+        "status": "complete",
+        "missing": []
+      },
+      "sources": [
+        {
+          "url": "https://www.instantseats.com/index.cfm?eventID=8C78BA9C-05AB-E715-273F097C8AD90613&fuseaction=home.event",
+          "publisher": "Keystone Korner Baltimore authorized ticketing / InstantSeats",
+          "checked_on": "2026-12-19",
+          "note": "The exact authorized event page places The Baylor Project in the December 18, 2026 8:30 PM slot formerly represented in RADAR as part of the Carrington engagement; the authorized venue schedule shows The Baylor Project across all four December 18-19 slots."
+        },
+        {
+          "url": "https://www.instantseats.com/index.cfm?eventID=6C0BA42E-F41F-43CF-52F0B53FD6D81928&fuseaction=buy.event",
+          "publisher": "Keystone Korner Baltimore authorized ticketing / InstantSeats",
+          "checked_on": "2026-12-19",
+          "note": "The exact event identifier already stored in the canonical December record now resolves to the active February 19, 2027 6:00 PM Carrington performance and purchase surface."
+        },
+        {
+          "url": "https://www.instantseats.com/index.cfm?eventID=6C0BA555-FC62-27AD-7ABC34C14EAB2E9C&fuseaction=buy.event",
+          "publisher": "Keystone Korner Baltimore authorized ticketing / InstantSeats",
+          "checked_on": "2026-12-19",
+          "note": "Exact authorized purchase page for Terri Lyne Carrington + Social Science on Friday, February 19, 2027 at 8:30 PM. The corresponding event page identifies Debo Ray as special guest vocalist and lists a $45-$55 face-value range."
+        },
+        {
+          "url": "https://www.instantseats.com/index.cfm?eventID=6C0BA614-99A9-299E-964E647FECCF2BDC&fuseaction=buy.event",
+          "publisher": "Keystone Korner Baltimore authorized ticketing / InstantSeats",
+          "checked_on": "2026-12-19",
+          "note": "Exact authorized purchase page for Terri Lyne Carrington + Social Science on Saturday, February 20, 2027 at 6:00 PM."
+        },
+        {
+          "url": "https://www.instantseats.com/index.cfm?eventID=6C0BA6CC-0EAE-1DCB-75610F47E9FE845F&fuseaction=buy.event",
+          "publisher": "Keystone Korner Baltimore authorized ticketing / InstantSeats",
+          "checked_on": "2026-12-19",
+          "note": "Exact authorized purchase page for Terri Lyne Carrington + Social Science on Saturday, February 20, 2027 at 8:30 PM."
+        }
+      ],
+      "provenance": {
+        "status": "material-factual-change-detected",
+        "note": "Primary venue and authorized ticketing sources establish that the current Carrington engagement is February 19-20, 2027 rather than December 18-19, 2026, and identify Debo Ray as special guest vocalist. The old December dates are now occupied by The Baylor Project. No canonical date, showtime, lineup, status, priority or editorial field is modified because those fields are outside the current existing-event enrichment workflow; separate factual/editorial review is required.",
+        "recorded_on": "2026-12-19"
+      }
+    }
+  ]
+}
