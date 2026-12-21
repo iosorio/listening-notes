@@ -3118,6 +3118,30 @@
       "events_published": 0,
       "material_updates": 0,
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261221T131911000Z-54c2b47f1b",
+      "started_at": "2026-12-21T13:19:11.000Z",
+      "completed_at": "2026-12-21T13:30:06.682Z",
+      "trigger": "scheduled",
+      "status": "success",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Tsuyoshi Yamamoto first: current primary and official-source delta checks across Jazz House ALFIE, the closed BODY&SOUL surface, Space M&A, KEYSTONE CLUB TOKYO, Otokichi! MEG, A-TRAIN and current Yamamoto schedule traces. KEYSTONE still documents the December 8 cancellation, Otokichi! MEG still documents substitute performances during Yamamoto's treatment, and no new in-domain primary-source engagement appeared after the December 20 cutoff. Secondary January A-TRAIN traces without an exact official event page were not admitted.",
+        "Tokyo/Kanto delta check found two Blue Note/JAZZ NOT ONLY JAZZ announcements published December 21. Nai Palm's March 16 Blue Note Tokyo solo engagement was verified as two voice-and-guitar sets and admitted S for the first solo engagement in nine years; A+ understates the exposed solo context, while S+ is unwarranted because two sets and later full-band Tokyo appearances reduce singularity.",
+        "Hiatus Kaiyote's March 18 Toyosu PIT standalone concert was verified through the dated Blue Note announcement, JNOJ primary surface and current official quartet credits. It was admitted A+ for a full-quartet club-to-hall program worth active prioritization; S was rejected because the same band appears at JNOJ III the following night.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore delta checks covered current Kennedy Center, Strathmore, The Clarice, Blues Alley authorized ticketing and Keystone Korner Baltimore surfaces. Current programs repeated established season listings or previously reviewed dates; no post-cutoff candidate cleared both admission and tier gates.",
+        "Philadelphia and Newark/New Jersey delta checks covered Ars Nova Workshop, Solar Myth, World Cafe Live, Philadelphia Clef Club, NJPAC and WBGO. Current calendars exposed previously announced programs and no new post-cutoff performance cleared both gates.",
+        "New York City delta checks covered Blue Note New York, Jazz at Lincoln Center, Roulette, National Sawdust and current jazz/creative-music calendars. Listings repeated current or previously announced programs; no additional post-cutoff event cleared delta, admission and duplicate review.",
+        "Repository review covered the 417-event canonical catalog, venue registry, curated and processed inbox layers, append-only ledger and open draft intake context. Neither new event exists in canonical or inbox; the March 19 JNOJ III draft festival event is a distinct performance and PR #3 was not touched.",
+        "A version 2 intake with bilingual editorial and explicit RADAR automation editorial review was validated. Targeted merge dry-run added exactly one S and one A+ event with no conflicts, semantic conflicts, blocks or normalization; enrichment.status is pending and enrichment.missing contains only the permitted official_tickets value. validate_events, validate_radar_discovery and git diff --check passed, and all 148 tests passed."
+      ],
+      "sources_checked": 36,
+      "candidates_reviewed": 25,
+      "events_admitted": 2,
+      "events_published": 2,
+      "material_updates": 0,
+      "error_summary": null
     }
   ]
 }
