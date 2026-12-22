@@ -1,0 +1,29 @@
+{
+  "batch_version": 1,
+  "kind": "research_event_enrichment_patches",
+  "batch_id": "dinah-miki-keystone-lineup-material-update-2026-12-22-001",
+  "created_on": "2026-12-22",
+  "notes": "Material factual-update research for the existing December 23, 2026 Dinah Miki with Tsuyoshi Yamamoto RADAR record at KEYSTONE CLUB TOKYO. The venue's current official event page preserves the date, time and price but no longer lists Tsuyoshi Yamamoto. It now identifies Kazuhiko Kondo on saxophone and Tomoharu Hani on piano, with Hiroshi Kagawa on bass and Chikko Soma on drums. The canonical artist, lineup, event category, recommended listening and editorial copy are therefore stale. The current existing-event enrichment contract does not permit changing those fields, so this handoff preserves exact primary-source and provenance evidence without silently altering radar/events.json. A separate factual/editorial correction is required.",
+  "events": [
+    {
+      "id": "dinah-miki-tsuyoshi-yamamoto-keystone-club-tokyo-2026-12-23",
+      "enrichment": {
+        "status": "complete",
+        "missing": []
+      },
+      "sources": [
+        {
+          "url": "https://keystoneclubtokyo.com/html/schedule/the-jazz-vocal-live-%EF%BD%9E-christmas-special-%EF%BD%9E/",
+          "publisher": "KEYSTONE CLUB TOKYO",
+          "checked_on": "2026-12-22",
+          "note": "The current official event page lists Dinah Miki (vocals), Kazuhiko Kondo (saxophone), Tomoharu Hani (piano), Hiroshi Kagawa (bass) and Chikko Soma (drums) for December 23, 2026 at 7:30 PM. Tsuyoshi Yamamoto is not listed. The page retains a 6:30 PM opening time and a 4,500 yen music charge plus table charge."
+        }
+      ],
+      "provenance": {
+        "status": "material-factual-change-detected",
+        "note": "The primary venue source establishes that Tsuyoshi Yamamoto is absent from the current lineup and that Tomoharu Hani is the pianist, with Kazuhiko Kondo added on saxophone. No canonical artist, lineup, category, recommended-listening, priority or editorial field is modified because those fields are outside the current existing-event enrichment workflow; separate factual/editorial review is required.",
+        "recorded_on": "2026-12-22"
+      }
+    }
+  ]
+}
