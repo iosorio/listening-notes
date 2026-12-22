@@ -3166,6 +3166,27 @@
       "material_updates": 1,
       "status": "partial",
       "error_summary": "The current official KEYSTONE CLUB TOKYO page for December 23 removes Tsuyoshi Yamamoto and lists Tomoharu Hani on piano with Kazuhiko Kondo on saxophone. The canonical event's artist, lineup, category, recommended listening and editorial copy are therefore stale, but the current enrichment contract forbids correcting those fields and no approved factual/editorial mutation path exists. Validated evidence was recorded without altering canonical data."
+    },
+    {
+      "run_id": "radar-20261222T160004076Z-cultural-4ef80f58",
+      "started_at": "2026-12-22T16:00:04.076Z",
+      "completed_at": "2026-12-22T16:06:18.824Z",
+      "trigger": "scheduled",
+      "status": "partial",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Tokyo/Kanto: MET JAZZ TOKYO official and partner announcements still defer individual dates; Sadao Watanabe quartet, Ivan Lins, Min-On tango and JAZZ NOT ONLY JAZZ III reviewed. No additional Tokyo intake candidate admitted; JNOJ is already in an earlier draft.",
+        "US corridor: Rhizome DC, Library of Congress, Pan American Symphony, Ars Nova Workshop/Solar Myth, Roulette and World Music Institute. Reviewed cross-genre repertoire, Japanese/Korean and Latin connections, experimental improvisation, living masters and historical programs. Two exact event-specific A+ admissions: yuniya edi kwon at Roulette on March 10 and SHABAKA with Austin Williamson at Solar Myth on April 8. Artist lineup, official links, pricing and album links checked; ticket inventory not verified.",
+        "Rejected stale archive hits for Roscoe Mitchell/Tyshawn Sorey and New Masada Quartet after confirming they belong to the 2025 Ars Nova anniversary season; Flatlands already appeared as a non-admitted lead in the December 4 ledger and was not given a new discovery timestamp. Current Guitar Choir, Grubbs, Allison Miller and other programs considered without adding them.",
+        "Canonical dataset, venue identities, curated and processed inbox listings, earlier draft PR patches and ledger reviewed. Both Zelda recovery IDs present in canonical, recovered intake in processed. Daily December 22 heartbeat retained separately. Two new candidates confirmed and timestamped at 16:01:35.826 UTC. Preliminary ID, venue, editorial and source checks passed.",
+        "Draft PR #28, commit 4ef80f58a11ef1c456568150016bd33649523fcf, workflow 51104107147: official dry-run added exactly two A+ IDs with empty conflicts, semantic_conflicts, blocked and normalization arrays; 148 tests passed. Draft only, not published to main. Initial branch creation returned HTTP 422 Reference already exists; an auxiliary branch lookup returned HTTP 400 invalid repository path; separate isolated branch succeeded. Log retrieval returned transient HTTP 404 BlobNotFound twice before full logs were available."
+      ],
+      "sources_checked": 37,
+      "candidates_reviewed": 21,
+      "events_admitted": 2,
+      "events_published": 0,
+      "material_updates": 0,
+      "error_summary": "Publication retained outside main: current merge_inbox.py still sets normalization_time = (canonicalized_at or published_at) if published_at else None, and the current ingest workflow does not supply an explicit canonicalization timestamp. Publishing this validated draft unchanged would misstate effective production timestamps. Draft PR #28 passed the official dry-run and all 148 tests; no intake or canonical event was published by this scan."
     }
   ]
 }
