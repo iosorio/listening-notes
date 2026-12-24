@@ -1,0 +1,27 @@
+{
+  "batch_version": 1,
+  "kind": "research_event_enrichment_patches",
+  "batch_id": "nai-palm-blue-note-tokyo-member-presale-2026-12-24-001",
+  "created_on": "2026-12-24",
+  "notes": "The authorized March 16 performance is linked from the venue's March calendar to a member-only event-specific reservation screen; public reservations are announced for December 26 at noon JST. No inventory was observed; evidence only pending the explicit enrichment review gate.",
+  "events": [
+    {
+      "id": "nai-palm-blue-note-tokyo-2027-03-16",
+      "links": {
+        "official_tickets": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4054"
+      },
+      "enrichment": {
+        "status": "complete",
+        "missing": []
+      },
+      "sources": [
+        {
+          "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4054",
+          "publisher": "Blue Note Tokyo authorized reservation system",
+          "checked_on": "2026-12-24",
+          "note": "Reached via Nai Palm on the official March 2027 calendar. The event-specific member login page states the December 24 member opening and December 26 public opening at noon JST; no seat inventory or sale completion was verified."
+        }
+      ]
+    }
+  ]
+}

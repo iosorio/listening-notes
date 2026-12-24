@@ -3211,6 +3211,27 @@
       "material_updates": 0,
       "status": "success",
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261224T130801000Z-efbd6f5574",
+      "started_at": "2026-12-24T13:08:01.000Z",
+      "completed_at": "2026-12-24T13:14:53.821Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto: ALFIE, BODY&SOUL closure, Space M&A and KEYSTONE schedules; known Otokichi date and A-TRAIN January leads rechecked. No new verified Yamamoto engagement.",
+        "Tokyo/Kanto: Blue Note Tokyo’s dated December 24 announcements, COTTON CLUB, Billboard Tokyo/Yokohama and PIT INN. Kento Tsubosaka Trio (A+) and WONK (A) cleared separate admission and tier checks; canonical and curated/processed inbox checked. Exact lineup, showtimes, pricing and future sale windows verified.",
+        "DMV through NYC: Kennedy Center, Strathmore, Blues Alley, Birchmere, Jammin’ Java, Keystone Korner Baltimore, Ars Nova, World Cafe Live, NJPAC/WBGO, Roulette, The Jazz Gallery, Blue Note NYC, National Sawdust and Jazz at Lincoln Center. No qualifying attributable delta confirmed.",
+        "Nai Palm: identified the event-specific member-presale endpoint from the official March calendar; inventory is behind login. Research validator, promotion simulation and enrichment merge dry-run passed; explicit interactive review still required before promotion.",
+        "New-event dry-run against current main added exactly two IDs without conflicts, blocks or normalization; canonical, discovery and 53 targeted tests passed. Draft preserved on radar/draft-2026-12-24-blue-note-tokyo (2b16139a4256ddcf183f808655f3c920ccb39a43); no curated intake on main."
+      ],
+      "sources_checked": 39,
+      "candidates_reviewed": 6,
+      "events_admitted": 2,
+      "events_published": 0,
+      "material_updates": 1,
+      "status": "partial",
+      "error_summary": "The current production ingest invocation does not pass a canonicalization timestamp; merge_inbox defaults canonicalized_at to published_at, contrary to the data-model distinction. The reviewed intake remains on a draft branch rather than entering main with incorrect provenance. Nai Palm ticket evidence is research-only pending the required explicit review; no canonical changes."
     }
   ]
 }
