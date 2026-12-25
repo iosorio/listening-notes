@@ -3252,6 +3252,26 @@
       "material_updates": 0,
       "status": "partial",
       "error_summary": "Production ingest still uses the intake publication time as the canonicalization timestamp instead of recording the actual canonical write time. The validated three-event batch was held on a draft branch; no new intake or canonical event was published."
+    },
+    {
+      "run_id": "radar-20261225T153642000Z-cultural-25dec11",
+      "started_at": "2026-12-25T15:36:42.000Z",
+      "completed_at": "2026-12-25T15:39:38.000Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Tokyo/Kanto: MET JAZZ TOKYO official site and promoter announcement still lack individual performance dates; BIG BAND SCOPE, Sadao Watanabe quartet, Thomas Enhco, Hino/Moriyama and Goro Ito/Morelenbaum reviewed. Hino and Ito already canonical; Sadao quartet does not establish a distinctive program; previously reviewed Enhco and BIG BAND SCOPE still lack registered venue identities.",
+        "US corridor: Roulette, Rhizome, Jazz at Lincoln Center, Penn Live Arts, Ars Nova Workshop, Wolf Trap, Japan Society and The Town Hall; counted individual review of Ghosted, Coltrane tribute at JALC, Lantskap Logic, DoYeon Kim commission, Anna Webber, Angel Bat Dawid, Yasuaki Shimizu, Threadgill workshop, Marsalis/Reeves, Gripper/Khan, Varijashree Venugopal, Japan Society dance and Buena Vista Orchestra. Existing canonical and earlier draft records not duplicated; workshop is not billed as a concert, and dance program not a music-led admission.",
+        "DoYeon Kim May 11 confirmed by the presenter event and awarded-artists pages; exact linked ticket URL and Apple Music Wellspring verified. December 4 ledger already mentions the calendar lead, but its exact initial discovery instant could not be recovered; no new event created. Yasuaki Shimizu March 23 confirmed by artist, venue and authorized ticketing, but Town Hall has no canonical venue identity. Both leads retained for review, not formal admission.",
+        "Checked main canonical catalog (419 events), venue registry, relevant indexed inbox files, open Cultural Discovery draft PR descriptions and Zelda processed intake (both IDs canonical). Current merge_inbox fallback and production ingest invocation still conflate canonicalization and publication times. No new intake, dry-run or production publication attempted; coverage was limited to selected sources rather than exhaustive review of all inbox paths and regional calendars."
+      ],
+      "sources_checked": 25,
+      "candidates_reviewed": 18,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "partial",
+      "error_summary": "Two promising leads remain unresolved: exact earliest discovery timestamp for the previously noted DoYeon Kim commission and canonical venue identity for Yasuaki Shimizu at The Town Hall. Inbox duplicate review was indexed rather than exhaustive; the production canonicalization timestamp defect remains unchanged. No new intake was staged or published."
     }
   ]
 }
