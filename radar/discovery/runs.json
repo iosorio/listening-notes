@@ -3232,6 +3232,26 @@
       "material_updates": 1,
       "status": "partial",
       "error_summary": "The current production ingest invocation does not pass a canonicalization timestamp; merge_inbox defaults canonicalized_at to published_at, contrary to the data-model distinction. The reviewed intake remains on a draft branch rather than entering main with incorrect provenance. Nai Palm ticket evidence is research-only pending the required explicit review; no canonical changes."
+    },
+    {
+      "run_id": "radar-20261225T133914000Z-d2c9305ade",
+      "started_at": "2026-12-25T13:39:14.000Z",
+      "completed_at": "2026-12-25T13:43:57.462Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto first: ALFIE, BODY&SOUL, Space M&A and KEYSTONE calendars or notices, plus known A-TRAIN, Otokichi, Ginza Swing and Yokohama Jazz First leads. No newly confirmed announcement. ALFIE direct schedule text was not available in the web reader; primary front page and indexed schedule cross-checked.",
+        "Tokyo and Kantō: Blue Note Tokyo, Cotton Club, PIT INN and Billboard Live news and calendars. Two Answer to Remember stops and the Wesing-focused Matsuoka tribute cleared admission and separate A+ ranking. Kinashi and an extra Eric Johnson tour date did not establish enough performance-specific value. Distinct venue/date checks against canonical and inbox; no newly verified canonical change.",
+        "Washington, Arlington, Alexandria, Bethesda, Baltimore, Philadelphia, Newark and New York: checked promoter and venue calendars, including Washington Performing Arts, Arlington Arts, Birchmere, Bethesda Urban Partnership, Blues Alley, Keystone Korner Baltimore, Ars Nova, NJPAC/WBGO, Roulette, The Jazz Gallery, Blue Note New York, National Sawdust and Jazz at Lincoln Center. No attributable qualifying delta surfaced.",
+        "Current 419-event dataset and discovery ledger passed validation. Intake v2 dry-run produced precisely three additions with no conflicts, blocks or normalization. 53 targeted tests passed. Draft preserved at 421d9db19579e90df0160de076df973ea1bccdec; no intake was published to main."
+      ],
+      "sources_checked": 42,
+      "candidates_reviewed": 10,
+      "events_admitted": 3,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "partial",
+      "error_summary": "Production ingest still uses the intake publication time as the canonicalization timestamp instead of recording the actual canonical write time. The validated three-event batch was held on a draft branch; no new intake or canonical event was published."
     }
   ]
 }
