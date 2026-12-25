@@ -1,0 +1,391 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "billboard-live-kanto-2026-12-25-intake",
+  "published_at": "2026-12-25T13:42:49.141Z",
+  "notes": "Validation draft only. The envelope timestamp is a preflight value; use actual intake publication time before publishing to main and preserve discovered_at.",
+  "events": [
+    {
+      "id": "answer-to-remember-billboard-live-yokohama-2027-03-05",
+      "discovered_at": "2026-12-25T13:40:38.641Z",
+      "artist": "Answer to Remember",
+      "subtitle": "Billboard Live Tour 2027, with ermhoi and Jua",
+      "dates": {
+        "start": "2027-03-05",
+        "end": "2027-03-05"
+      },
+      "showtimes": [
+        "2027-03-05 18:00",
+        "2027-03-05 21:00"
+      ],
+      "venue": {
+        "id": "billboard-live-yokohama",
+        "name": "Billboard Live YOKOHAMA",
+        "city": "Yokohama",
+        "state": "Kanagawa",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A+",
+      "category": "Expanded jazz and hip-hop ensemble",
+      "genres": [
+        "Jazz",
+        "Hip-hop",
+        "Fusion"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Fusion / Prog",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "Shun Ishiwaka — drums",
+        "MELRAW — alto saxophone, guitar",
+        "Yusuke Sase — trumpet",
+        "Akiha Nakashima — alto saxophone",
+        "Tomoaki Baba — tenor saxophone",
+        "James Macaulay — trombone",
+        "Kota Kaihori — keyboards",
+        "Yuya Wakai — piano",
+        "Marty Holoubek — bass",
+        "Taikimen — percussion",
+        "ermhoi — guest vocals",
+        "Jua — guest MC"
+      ],
+      "factual_description": "Billboard Live bills two sets by Shun Ishiwaka's ten-player Answer to Remember ensemble with guest vocalist ermhoi and MC Jua. This is one stop of a three-city tour. The authorized eplus lottery lists both sets and a January 5, 2027, 23:59 JST deadline. No seat inventory or guaranteed purchase has been verified.",
+      "links": {
+        "official_event": "https://www.billboard-live.com/yokohama/show?event_id=ev-21935",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 6200,
+          "maximum": 8350,
+          "source_url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21935",
+          "checked_on": "2026-12-25"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "recommended_listening": [
+        {
+          "artist": "Answer to Remember",
+          "title": "Answer to Remember",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/answer-to-remember/1538272235"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The authorized lottery covers multiple cities and sets. The date-specific checkout destination was not independently opened; availability is unverified."
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21935",
+          "publisher": "Billboard Live",
+          "checked_on": "2026-12-25",
+          "note": "Exact lineup and set times; prices are per person, with any pair category divided by two."
+        },
+        {
+          "url": "https://www.universal-music.co.jp/answer-to-remember/news/2026-12-24/",
+          "publisher": "Universal Music Japan",
+          "checked_on": "2026-12-25",
+          "note": "Label confirms both Kantō dates, the two guests and the authorized lottery. Label and seller disagree on the opening hour; the closing time agrees."
+        },
+        {
+          "url": "https://eplus.jp/answer-to-remember-bbl/",
+          "publisher": "eplus",
+          "checked_on": "2026-12-25",
+          "note": "Authorized lottery lists both tour dates and both sets, closing January 5 at 23:59 JST. No inventory verified."
+        },
+        {
+          "url": "https://music.apple.com/us/album/answer-to-remember/1538272235",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-25",
+          "note": "Exact album by the billed project, offered as listening context only."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-venue-and-promoter-sources",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on the expanded horn and percussion lineup working with the specifically billed singer and MC. A+ is warranted for this edition of the group, but the same bill has two Kantō dates and a third stop; no scarcity tier or unannounced repertoire claim."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "Ishiwaka’s ensemble has four horns alongside a busy rhythm section; adding ermhoi’s voice and Jua’s MC work gives them two different ways to cut through it. That specific lineup is the draw, not the promise of new material.",
+          "trip_verdict": "Make room for whichever Kantō date fits better. It’s the same bill in Yokohama and Tokyo; there’s no reason to chase both.",
+          "listen_before": "Answer to Remember"
+        },
+        "es": {
+          "why_it_matters": "La banda de Ishiwaka junta cuatro metales y saxos con una sección rítmica inquieta. La voz de ermhoi y el fraseo de Jua le dan dos maneras distintas de responder a esa masa sonora. Eso es lo que vale escuchar, más que la promesa de material nuevo.",
+          "trip_verdict": "Hazle espacio a la fecha que mejor te quede. El cartel es el mismo en Yokohama y Tokio; no hace falta ir a las dos.",
+          "listen_before": "Answer to Remember"
+        }
+      }
+    },
+    {
+      "id": "answer-to-remember-billboard-live-tokyo-2027-03-10",
+      "discovered_at": "2026-12-25T13:40:38.641Z",
+      "artist": "Answer to Remember",
+      "subtitle": "Billboard Live Tour 2027, with ermhoi and Jua",
+      "dates": {
+        "start": "2027-03-10",
+        "end": "2027-03-10"
+      },
+      "showtimes": [
+        "2027-03-10 18:00",
+        "2027-03-10 21:00"
+      ],
+      "venue": {
+        "id": "billboard-live-tokyo-roppongi",
+        "name": "Billboard Live Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A+",
+      "category": "Expanded jazz and hip-hop ensemble",
+      "genres": [
+        "Jazz",
+        "Hip-hop",
+        "Fusion"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Fusion / Prog",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "Shun Ishiwaka — drums",
+        "MELRAW — alto saxophone, guitar",
+        "Yusuke Sase — trumpet",
+        "Akiha Nakashima — alto saxophone",
+        "Tomoaki Baba — tenor saxophone",
+        "James Macaulay — trombone",
+        "Kota Kaihori — keyboards",
+        "Yuya Wakai — piano",
+        "Marty Holoubek — bass",
+        "Taikimen — percussion",
+        "ermhoi — guest vocals",
+        "Jua — guest MC"
+      ],
+      "factual_description": "Billboard Live bills two sets by Shun Ishiwaka's ten-player Answer to Remember ensemble with guest vocalist ermhoi and MC Jua. This is one stop of a three-city tour. The authorized eplus lottery lists both sets and a January 5, 2027, 23:59 JST deadline. No seat inventory or guaranteed purchase has been verified.",
+      "links": {
+        "official_event": "https://www.billboard-live.com/tokyo/show?event_id=ev-21936",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 6200,
+          "maximum": 8900,
+          "source_url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21936",
+          "checked_on": "2026-12-25"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "recommended_listening": [
+        {
+          "artist": "Answer to Remember",
+          "title": "Answer to Remember",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/answer-to-remember/1538272235"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The authorized lottery covers multiple cities and sets. The date-specific checkout destination was not independently opened; availability is unverified."
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21936",
+          "publisher": "Billboard Live",
+          "checked_on": "2026-12-25",
+          "note": "Exact lineup and set times; prices are per person, with any pair category divided by two."
+        },
+        {
+          "url": "https://www.universal-music.co.jp/answer-to-remember/news/2026-12-24/",
+          "publisher": "Universal Music Japan",
+          "checked_on": "2026-12-25",
+          "note": "Label confirms both Kantō dates, the two guests and the authorized lottery. Label and seller disagree on the opening hour; the closing time agrees."
+        },
+        {
+          "url": "https://eplus.jp/answer-to-remember-bbl/",
+          "publisher": "eplus",
+          "checked_on": "2026-12-25",
+          "note": "Authorized lottery lists both tour dates and both sets, closing January 5 at 23:59 JST. No inventory verified."
+        },
+        {
+          "url": "https://music.apple.com/us/album/answer-to-remember/1538272235",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-25",
+          "note": "Exact album by the billed project, offered as listening context only."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-venue-and-promoter-sources",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on the expanded horn and percussion lineup working with the specifically billed singer and MC. A+ is warranted for this edition of the group, but the same bill has two Kantō dates and a third stop; no scarcity tier or unannounced repertoire claim."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "Ishiwaka’s ensemble has four horns alongside a busy rhythm section; adding ermhoi’s voice and Jua’s MC work gives them two different ways to cut through it. That specific lineup is the draw, not the promise of new material.",
+          "trip_verdict": "Make room for whichever Kantō date fits better. It’s the same bill in Yokohama and Tokyo; there’s no reason to chase both.",
+          "listen_before": "Answer to Remember"
+        },
+        "es": {
+          "why_it_matters": "La banda de Ishiwaka junta cuatro metales y saxos con una sección rítmica inquieta. La voz de ermhoi y el fraseo de Jua le dan dos maneras distintas de responder a esa masa sonora. Eso es lo que vale escuchar, más que la promesa de material nuevo.",
+          "trip_verdict": "Hazle espacio a la fecha que mejor te quede. El cartel es el mismo en Yokohama y Tokio; no hace falta ir a las dos.",
+          "listen_before": "Answer to Remember"
+        }
+      }
+    },
+    {
+      "id": "naoya-matsuoka-wesing-90th-billboard-live-tokyo-2027-04-28",
+      "discovered_at": "2026-12-25T13:40:38.641Z",
+      "artist": "The Music of Naoya Matsuoka & Wesing",
+      "subtitle": "Forever in Our Hearts — 90th birth anniversary",
+      "dates": {
+        "start": "2027-04-28",
+        "end": "2027-04-28"
+      },
+      "showtimes": [
+        "2027-04-28 17:30",
+        "2027-04-28 20:30"
+      ],
+      "venue": {
+        "id": "billboard-live-tokyo-roppongi",
+        "name": "Billboard Live Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A+",
+      "category": "Japanese Latin fusion / Wesing repertoire",
+      "genres": [
+        "Latin jazz",
+        "Jazz fusion"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Latin",
+        "Fusion / Prog"
+      ],
+      "lineup": [
+        "Getao Takahashi — bass",
+        "Carlos Kanno — percussion",
+        "Gen Ogimi — percussion",
+        "Tappi Iwase — drums",
+        "Toru Nakajima — piano",
+        "Jun Kajiwara — guitar",
+        "Osamu Koike — saxophone",
+        "Masato Honda — saxophone",
+        "Akira Okumura — trumpet",
+        "Hiroyuki Matsushima — trumpet",
+        "Mitsuhiro Wada — trombone"
+      ],
+      "factual_description": "An eleven-player band performs the music of Naoya Matsuoka & Wesing at Billboard Live Tokyo on April 28, the scheduled release date of the remastered vinyl edition of Wesing's debut The Wind Whispers. The venue does not announce a complete album performance. General sales open January 14 at noon JST.",
+      "links": {
+        "official_event": "https://www.billboard-live.com/en/tokyo/show?event_id=ev-21932",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 8000,
+          "maximum": 10700,
+          "source_url": "https://www.billboard-live.com/en/tokyo/show?event_id=ev-21932",
+          "checked_on": "2026-12-25"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "recommended_listening": [
+        {
+          "artist": "Naoya Matsuoka",
+          "title": "Naoya Matsuoka Essentials",
+          "kind": "playlist",
+          "apple_music_url": "https://music.apple.com/jp/playlist/naoya-matsuoka-essentials/pl.0eb762dc2f374f108a78f3557b3ca807?l=en-US"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "General sales announced for January 14, 2027 at noon JST; no event-specific purchase destination or inventory verified."
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/en/tokyo/show?event_id=ev-21932",
+          "publisher": "Billboard Live Tokyo",
+          "checked_on": "2026-12-25",
+          "note": "Exact program, date, lineup and sets. Prices use per-person figures; duo seats are sold as pairs."
+        },
+        {
+          "url": "https://ant-inc.com/naoyamatsuoka/information/",
+          "publisher": "Official Naoya Matsuoka project site",
+          "checked_on": "2026-12-25",
+          "note": "Confirms the Wesing focus, reissue, prices and January 7 member and January 14 public windows."
+        },
+        {
+          "url": "https://www.billboard-live.com/en/tokyo/show?event_id=ev-21184",
+          "publisher": "Billboard Live Tokyo",
+          "checked_on": "2026-12-25",
+          "note": "Documents a 2026 Matsuoka memorial in the same room, relevant to the scarcity check."
+        },
+        {
+          "url": "https://music.apple.com/jp/playlist/naoya-matsuoka-essentials/pl.0eb762dc2f374f108a78f3557b3ca807?l=en-US",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-25",
+          "note": "Exact Matsuoka editorial playlist for listening context; it is not the announced setlist."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-venue-and-promoter-sources",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on the Wesing-specific repertoire, eleven-player arrangement and same-day reissue, not the anniversary alone. A+ rather than S: the previous memorial had overlapping personnel and the source does not promise a reunion of the original lineup, a one-time score, or a complete album performance."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "This is a chance to hear what makes Wesing distinctive: layered Latin percussion under tight horn writing, with eleven players onstage and the debut record coming back into print that day. The program is about the band’s repertoire, not simply an anniversary.",
+          "trip_verdict": "Make room for a set if you’re in Tokyo and want to hear Japanese Latin fusion at full scale. It’s worth prioritizing locally, not rearranging a trip around.",
+          "listen_before": "Naoya Matsuoka Essentials"
+        },
+        "es": {
+          "why_it_matters": "La razón para ir es oír lo que distinguía a Wesing: percusión latina en capas y arreglos de metales bien amarrados, con once músicos en escena y la reedición del debut ese mismo día. El programa tiene un foco musical, no nada más una efeméride.",
+          "trip_verdict": "Si estás en Tokio, hazle espacio a uno de los sets para escuchar esta fusión latina japonesa a toda escala. Le daría prioridad estando ahí, sin mover el viaje.",
+          "listen_before": "Naoya Matsuoka Essentials"
+        }
+      }
+    }
+  ]
+}
