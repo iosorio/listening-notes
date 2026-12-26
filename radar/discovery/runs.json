@@ -3272,6 +3272,26 @@
       "material_updates": 0,
       "status": "partial",
       "error_summary": "Two promising leads remain unresolved: exact earliest discovery timestamp for the previously noted DoYeon Kim commission and canonical venue identity for Yasuaki Shimizu at The Town Hall. Inbox duplicate review was indexed rather than exhaustive; the production canonicalization timestamp defect remains unchanged. No new intake was staged or published."
+    },
+    {
+      "run_id": "radar-20261226T132008000Z-ec60719bcb",
+      "started_at": "2026-12-26T13:20:08.000Z",
+      "completed_at": "2026-12-26T13:22:50.715Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto first: ALFIE official homepage and indexed calendar (direct schedule did not render), BODY&SOUL, Space M&A, KEYSTONE Tokyo, Otokichi and Yokohama Jazz First. Exact venue listing reconfirmed January 21 as a previously known date, not a new delta.",
+        "Tokyo/Kantō: Blue Note, Cotton Club, PIT INN, Billboard Tokyo and Yokohama. New June 20 Emi Noda listing did not establish a distinctive performance beyond birthday billing; December 25 Billboard discoveries already tracked in yesterday’s draft. No admission.",
+        "Previously reported Nai Palm public on-sale date is still listed by the venue; exact calendar link leads to a session error in this reader, not proof of a sellout or verified inventory. No new evidence supporting a canonical change.",
+        "Washington, Arlington, Alexandria, Bethesda, Baltimore, Philadelphia, Newark/NJ and NYC: checked venue or presenter calendars including Washington Performing Arts, Arlington Arts, Birchmere, BUP, Blues Alley, Keystone, Ars Nova, NJPAC, Prudential Center, Roulette, Jazz Gallery and Blue Note New York. No qualifying new delta; Newark holiday show had been announced months earlier. Checked canonical and inbox for relevant duplicates."
+      ],
+      "sources_checked": 32,
+      "candidates_reviewed": 5,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "success",
+      "error_summary": null
     }
   ]
 }
