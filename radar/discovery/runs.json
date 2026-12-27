@@ -3292,6 +3292,25 @@
       "material_updates": 0,
       "status": "success",
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261227T131450000Z-37e9aa2e17",
+      "started_at": "2026-12-27T13:14:50.000Z",
+      "completed_at": "2026-12-27T13:17:32.249Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto: ALFIE homepage and indexed coverage (live schedule did not render), BODY&SOUL, Space M&A, KEYSTONE Tokyo, Otokichi, Ginza Swing and Yokohama JAZZ FIRST. Reconfirmed known appearances; no new primary-source announcement.",
+        "Tokyo/Kantō: Blue Note, Cotton Club, Billboard Live Tokyo and Yokohama, PIT INN and Blues Alley Japan. SatoJun artist/billing and ticket notices predate the prior scan, as does the Taddy event page; no qualifying delta.",
+        "US corridor: Washington Performing Arts, Arlington Arts, Birchmere, Bethesda Urban Partnership, Blues Alley, Keystone Baltimore, Ars Nova and Chris’ Jazz Cafe in Philadelphia, NJPAC, Roulette, Jazz Gallery, Blue Note New York and National Sawdust. Checked relevant canonical/inbox matches; Philadelphia candidate was already publicly listed before the cutoff."
+      ],
+      "sources_checked": 30,
+      "candidates_reviewed": 6,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "success",
+      "error_summary": null
     }
   ]
 }
