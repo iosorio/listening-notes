@@ -3311,6 +3311,26 @@
       "material_updates": 0,
       "status": "success",
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261228T130340000Z-1fb9fd5288",
+      "started_at": "2026-12-28T13:03:40.000Z",
+      "completed_at": "2026-12-28T13:06:06.425Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto first: ALFIE homepage and search cross-check (direct schedule still did not render), BODY&SOUL, Space M&A, KEYSTONE, Yokohama JAZZ FIRST and Otokichi. January 21 and February 18 are previously known; no new verified announcement.",
+        "Tokyo/Kantō: Blue Note Tokyo, Cotton Club, Billboard Tokyo and Yokohama and PIT INN; no attributable post-cutoff addition. No republishing earlier draft candidates.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore: Washington Performing Arts, Arlington Arts, Birchmere, BUP, Blues Alley, Keystone Korner and Mid-Atlantic Jazz Festival. Snidero, Muncy and the festival lineup had pre-cutoff public evidence. No qualifying new delta.",
+        "Philadelphia, Newark/NJ and NYC: Ars Nova, NJPAC, Roulette, Jazz Gallery, Blue Note New York and National Sawdust. Canonical and relevant inbox matches checked. No new candidate or material update confirmed."
+      ],
+      "sources_checked": 30,
+      "candidates_reviewed": 5,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "success",
+      "error_summary": null
     }
   ]
 }
