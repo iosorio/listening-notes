@@ -3351,6 +3351,26 @@
       "material_updates": 0,
       "status": "partial",
       "error_summary": "The current production ingest invocation does not pass the actual canonicalization timestamp; merge_inbox falls back to the distinct intake publication time. Held the validated two-event draft off main to avoid invalid timestamp provenance."
+    },
+    {
+      "run_id": "radar-20261229T152012000Z-cultural-7056d860",
+      "started_at": "2026-12-29T15:20:12.000Z",
+      "completed_at": "2026-12-29T15:26:30.900Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Current main required guidance, desired enabled state, telemetry, 419-event canonical catalog, venue identities, recursive inbox tree and indexed Merzbow/DARK MATTER content, and open draft PR descriptions checked. Both recovered Zelda IDs remain canonical and original processed blob confirmed. Daily run remains separate. Indexed content review is not an exhaustive read of every inbox blob or draft.",
+        "Tokyo/Kanto: MET JAZZ TOKYO organizer now explicitly defers program and tickets to mid-January 2027, replacing the original late-December target. BIG BAND SCOPE, Thomas Enhco, JAZZ NOT ONLY JAZZ III and Miyazawa/JABATIDA reviewed; no new intake from these. VMO with MERZBOW at Spotify O-EAST January 14 is a new A+ admission for the world premiere of the immersive noise/electronic/metal project. Primary venue, artist and authorized eplus listing and two exact Apple Music albums verified; adult price left unknown because venue labels are early-bird and general-sale ticket page did not confirm amounts. No inventory claim. Actual verification checkpoint recorded at 15:22:27.224 UTC.",
+        "US corridor: Rhizome DC, Ars Nova Workshop, Roulette, Jazz at Lincoln Center, Japan Society and NJPAC sources examined. SHABAKA and Guitar Choir are previously reviewed; Henry Fraser and Chuck Roth residency listings lack sufficiently distinctive performance specifics for this scan; JALC Coltrane and NJPAC Coltrane programs previously announced, the latter repeats the already canonical Philadelphia project; Yoroboshi not admitted as a music-led event. 27 distinct selected substantive sources counted (excluding mirror/duplicate pages and search snippets not relied upon); 12 individual dated candidates assessed.",
+        "Preliminary ID, canonical venue, date, source and bilingual checks passed. Draft-only PR #29, commit 7056d86088a0f6ec24d4d3fcc3b2194ee5342a4e; batch blob 7afbf672e8a1377994e5311d23031da88a3b54fc. Existing Validate static site data run 52551783083 completed success: official dry-run added exactly one intended ID, conflicts=[], semantic_conflicts=[], blocked=[], normalization=[]; 148 tests passed. Two transient HTTP 404 BlobNotFound log requests resolved. No Mac Pro execution claimed. Fresh main confirmed candidate absent. No workflows, validators, schedules or other automations changed; no PR merge."
+      ],
+      "sources_checked": 27,
+      "candidates_reviewed": 12,
+      "events_admitted": 1,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "partial",
+      "error_summary": "Validated draft retained outside main because current merge_inbox.py still falls back from canonicalized_at to published_at and production RADAR ingest does not pass the actual canonicalization time. Publication would conflate distinct provenance timestamps. No production intake or canonical event published; inbox content search was indexed rather than exhaustive."
     }
   ]
 }
