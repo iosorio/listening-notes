@@ -3331,6 +3331,26 @@
       "material_updates": 0,
       "status": "success",
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20261229T130605000Z-6c248a4fb5",
+      "started_at": "2026-12-29T13:06:05.000Z",
+      "completed_at": "2026-12-29T13:10:55.775Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto first: ALFIE homepage and indexed coverage (direct schedule did not render), BODY&SOUL, Space M&A, KEYSTONE and known JAZZ FIRST/Otokichi leads. No newly confirmed in-domain date.",
+        "Tokyo/Kantō: Blue Note Tokyo, Cotton Club, PIT INN and Billboard Tokyo/Yokohama. Exact event pages and dated notices for Fukuhara and Asai checked for lineup, dates, sets and ticket terms; both passed the separate admission and A-tier gates. Canonical and inbox checks found no duplicates.",
+        "Washington, Arlington, Alexandria, Bethesda, Baltimore, Philadelphia, Newark/NJ, and NYC: Washington Performing Arts, Arlington Arts, Birchmere, BUP, Blues Alley, Keystone Baltimore, Union Stage, Ars Nova, NJPAC, Roulette, Jazz Gallery, Blue Note NYC and National Sawdust. No qualifying new delta; Trey’s official listing predated the cutoff.",
+        "419-event snapshot, discovery, v2 dry-run and 53 relevant tests passed; two additions simulated without conflicts or normalization. Validated draft retained at 9c3f5a10651b80268df4a96082efaf5f6310435c. No main intake or canonical write."
+      ],
+      "sources_checked": 28,
+      "candidates_reviewed": 4,
+      "events_admitted": 2,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "partial",
+      "error_summary": "The current production ingest invocation does not pass the actual canonicalization timestamp; merge_inbox falls back to the distinct intake publication time. Held the validated two-event draft off main to avoid invalid timestamp provenance."
     }
   ]
 }
