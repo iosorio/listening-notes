@@ -1,0 +1,241 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "billboard-live-tokyo-yokohama-2026-12-29-intake",
+  "published_at": "2026-12-29T13:10:05.754Z",
+  "notes": "Draft only. Test envelope timestamp is not a publication to main; set the true publication timestamp at release and preserve discovered_at.",
+  "events": [
+    {
+      "id": "miho-fukuhara-premium-acoustic-billboard-live-tokyo-2027-03-08",
+      "discovered_at": "2026-12-29T13:08:59.844Z",
+      "artist": "Miho Fukuhara",
+      "subtitle": "The Premium Acoustic Set — 20th Anniversary",
+      "dates": {
+        "start": "2027-03-08",
+        "end": "2027-03-08"
+      },
+      "showtimes": [
+        "2027-03-08 17:30",
+        "2027-03-08 20:30"
+      ],
+      "venue": {
+        "id": "billboard-live-tokyo-roppongi",
+        "name": "Billboard Live Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A",
+      "category": "Acoustic soul with vocal harmonies",
+      "genres": [
+        "Soul",
+        "R&B",
+        "Acoustic"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "Miho Fukuhara — vocals",
+        "Toshiyuki Mori (森俊之) — piano",
+        "オオニシユウスケ — guitar",
+        "Lyn Inaizumi — backing vocals",
+        "結城賢吾 — backing vocals"
+      ],
+      "factual_description": "Billboard Live Tokyo presents Miho Fukuhara with piano, guitar and two backing vocalists in a two-set acoustic engagement. Billboard Live lists a second stop in Osaka. Published seat categories start at ¥7,100; no live ticket inventory was verified.",
+      "links": {
+        "official_event": "https://www.billboard-live.com/tokyo/show?event_id=ev-21942",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 7100,
+          "maximum": 9800,
+          "source_url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21942",
+          "checked_on": "2026-12-29"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "recommended_listening": [
+        {
+          "artist": "Miho Fukuhara",
+          "title": "Music Is My Life - EP",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/music-is-my-life-ep/378255227"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "Sales are not yet independently verified at an exact authorized checkout destination; no inventory confirmed."
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21942",
+          "publisher": "Billboard Live",
+          "checked_on": "2026-12-29",
+          "note": "Exact listing confirms the lineup, venue, set times and seating categories."
+        },
+        {
+          "url": "https://www.billboard-live.com/tokyo/whats-new",
+          "publisher": "Billboard Live",
+          "checked_on": "2026-12-29",
+          "note": "December 29 announcement establishes the new engagement."
+        },
+        {
+          "url": "https://music.apple.com/us/album/music-is-my-life-ep/378255227",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-29",
+          "note": "Exact recording by the billed artist; not a setlist or a recording of this concert."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-venue-sources-ticketing-pending",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission: the specifically billed drumless arrangement places two harmony singers around Fukuhara rather than simply celebrating a career anniversary. A: musically defined, but this is a two-city program with no confirmed singular repertoire."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "With piano and guitar instead of a full rhythm section, and two singers beside her, Fukuhara has room to lean into the harmonies and the phrasing.",
+          "trip_verdict": "Worth a set if you’re already in Tokyo and the timing suits you.",
+          "listen_before": "Music Is My Life - EP"
+        },
+        "es": {
+          "why_it_matters": "Con piano y guitarra en lugar de una sección rítmica completa, y dos voces de apoyo, Fukuhara tiene espacio para jugar con las armonías y el fraseo.",
+          "trip_verdict": "Vale la pena si ya estás en Tokio y te cuadra uno de los sets.",
+          "listen_before": "Music Is My Life - EP"
+        }
+      }
+    },
+    {
+      "id": "kenichi-asai-sea-side-duck-billboard-live-yokohama-2027-03-06",
+      "discovered_at": "2026-12-29T13:08:59.844Z",
+      "artist": "Kenichi Asai",
+      "subtitle": "ACOUSTIC & ELECTRIC — SEA SIDE DUCK (additional date)",
+      "dates": {
+        "start": "2027-03-06",
+        "end": "2027-03-06"
+      },
+      "showtimes": [
+        "2027-03-06 15:30",
+        "2027-03-06 18:30"
+      ],
+      "venue": {
+        "id": "billboard-live-yokohama",
+        "name": "Billboard Live YOKOHAMA",
+        "city": "Yokohama",
+        "state": "Kanagawa",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A",
+      "category": "Japanese rock in an acoustic/electric trio",
+      "genres": [
+        "Rock",
+        "Alternative rock"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Rock lineage",
+        "Instrumental identity"
+      ],
+      "lineup": [
+        "Kenichi Asai — vocals, guitar",
+        "宇野剛史 — bass",
+        "小久保里沙 — drums"
+      ],
+      "factual_description": "Billboard Live added two Yokohama sets for Kenichi Asai's ACOUSTIC & ELECTRIC tour. The artist label lists general sales for February 4 at noon JST. The ¥22,900 duo category is sold as a pair; the maximum is shown per person.",
+      "links": {
+        "official_event": "https://www.billboard-live.com/yokohama/show?event_id=ev-21941",
+        "official_tickets": null
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 9300,
+          "maximum": 11450,
+          "source_url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21941",
+          "checked_on": "2026-12-29"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "recommended_listening": [
+        {
+          "artist": "Kenichi Asai",
+          "title": "Caramel Guerrilla",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/caramel-guerrilla/1558076489"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "Sales are not yet independently verified at an exact authorized checkout destination; no inventory confirmed."
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21941",
+          "publisher": "Billboard Live",
+          "checked_on": "2026-12-29",
+          "note": "Exact listing confirms the lineup, venue, set times and seating categories."
+        },
+        {
+          "url": "https://www.billboard-live.com/yokohama/whats-new",
+          "publisher": "Billboard Live",
+          "checked_on": "2026-12-29",
+          "note": "December 29 announcement establishes the new engagement."
+        },
+        {
+          "url": "https://sexystones.com/news/",
+          "publisher": "Sexy Stones Records",
+          "checked_on": "2026-12-29",
+          "note": "Artist label confirms the extra Yokohama date, price categories and general sale on February 4 at noon JST."
+        },
+        {
+          "url": "https://music.apple.com/us/album/caramel-guerrilla/1558076489",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-29",
+          "note": "Exact recording by the billed artist; not a setlist or a recording of this concert."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-venue-sources-ticketing-pending",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission: the advertised acoustic and electric arrangement puts the guitarist in a three-piece with named bass and drums. A: the extra date gives another way to hear the same touring program, not a reunion or one-off."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "A three-piece gives Asai’s guitar and voice nowhere to hide. The acoustic and electric billing makes the change in texture part of the show, not an incidental detail.",
+          "trip_verdict": "Worth a look if Yokohama fits your plans; it’s an extra stop with the same touring setup.",
+          "listen_before": "Caramel Guerrilla"
+        },
+        "es": {
+          "why_it_matters": "En trío, la guitarra y la voz de Asai quedan al frente. El contraste entre lo acústico y lo eléctrico es parte del formato, no un detalle de la gira.",
+          "trip_verdict": "Buen plan si Yokohama te queda a mano; es una fecha extra del mismo montaje.",
+          "listen_before": "Caramel Guerrilla"
+        }
+      }
+    }
+  ]
+}
