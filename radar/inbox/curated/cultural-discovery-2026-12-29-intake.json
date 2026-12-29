@@ -1,0 +1,143 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "cultural-discovery-2026-12-29-intake",
+  "published_at": "2026-12-29T15:23:54.261Z",
+  "checked_on": "2026-12-29",
+  "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+  "reviewed_on": "2026-12-29",
+  "notes": "Validation-only timestamp; not a production publication. Do not merge draft PR. Hold production pending truthful canonicalization timestamps.",
+  "events": [
+    {
+      "id": "vmo-merzbow-dark-matter-spotify-o-east-2027-01-14",
+      "discovered_at": "2026-12-29T15:22:27.224Z",
+      "artist": "Violent Magic Orchestra (VMO) with MERZBOW",
+      "subtitle": "DARK MATTER — world premiere",
+      "dates": {
+        "start": "2027-01-14",
+        "end": null
+      },
+      "showtimes": [
+        "19:30"
+      ],
+      "venue": {
+        "id": "spotify-o-east-tokyo",
+        "name": "Spotify O-EAST",
+        "city": "Shibuya, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A+",
+      "category": "Japanese noise / audiovisual experimental performance",
+      "genres": [
+        "Noise",
+        "Experimental electronic",
+        "Extreme metal"
+      ],
+      "musical_axes": [
+        "Japan/Tokyo",
+        "Masters",
+        "Experimental / Metal",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "VMO with MERZBOW — music",
+        "Kezzardrix — visuals",
+        "MES — lasers",
+        "Michinari Marui — lighting",
+        "runurunu — sculpture"
+      ],
+      "factual_description": "Spotify O-EAST announces the January 14 world premiere of DARK MATTER, an audiovisual project centered on VMO and MERZBOW with collaborators in video, laser, lighting and sculpture. The two acts first shared a stage at BENTEN 2 in October 2025. Doors 18:30; performance 19:30. The authorized eplus listing gives the general-sale window as December 8 through January 13; inventory is not independently confirmed. Venue price labels refer to early-bird tiers, so current adult price is not stored.",
+      "editorial": {
+        "en": {
+          "why_it_matters": "The premise is not simply a double bill: Merzbow's physical approach to noise meets VMO's hybrid of extreme metal and electronic music in a piece conceived around sound, sculptural space and light. A world premiere makes this a concrete opportunity to hear how those languages interact.",
+          "trip_verdict": "Make room for this January evening in Shibuya if you are curious about extreme sound and immersive art. The previous collaboration and the absence of evidence that the new work will never return argue against a scarcity claim.",
+          "listen_before": "Violent Magic Orchestra — Death Rave; Merzbow — Pulse Demon"
+        },
+        "es": {
+          "why_it_matters": "No es un cartel doble convencional: el ruido físico de Merzbow se encuentra con el metal extremo y la electrónica de VMO en una obra concebida a partir del sonido, el espacio escultórico y la luz. El estreno permite escuchar cómo dialogan esos lenguajes.",
+          "trip_verdict": "Le haría espacio a esta noche de enero en Shibuya si te interesa el sonido extremo y el arte inmersivo. Ya hubo una colaboración previa y no hay evidencia de que esta nueva obra no vuelva a presentarse.",
+          "listen_before": "Violent Magic Orchestra — Death Rave; Merzbow — Pulse Demon"
+        }
+      },
+      "links": {
+        "official_event": "https://shibuya-o.com/east/schedule/vmo-with-merzbow-presents-dark-matter/",
+        "official_tickets": "https://eplus.jp/sf/detail/4638420001"
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": null,
+          "maximum": null,
+          "source_url": null,
+          "checked_on": null
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://shibuya-o.com/east/schedule/vmo-with-merzbow-presents-dark-matter/",
+          "publisher": "Spotify O-EAST",
+          "checked_on": "2026-12-29",
+          "note": "Primary venue verifies world premiere, date, time, creative collaborators, previous BENTEN 2 appearance, and price labels."
+        },
+        {
+          "url": "https://eplus.jp/sf/detail/4638420001",
+          "publisher": "eplus",
+          "checked_on": "2026-12-29",
+          "note": "Authorized event-specific ticket listing verifies date, time, venue and general sale window; current inventory not established."
+        },
+        {
+          "url": "https://merzbow.net/show/",
+          "publisher": "Merzbow official site",
+          "checked_on": "2026-12-29",
+          "note": "Artist schedule independently confirms this collaboration and other distinct live dates."
+        },
+        {
+          "url": "https://music.apple.com/us/album/death-rave/1719834051",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-29",
+          "note": "Exact VMO album reference."
+        },
+        {
+          "url": "https://music.apple.com/us/album/pulse-demon/281914115",
+          "publisher": "Apple Music",
+          "checked_on": "2026-12-29",
+          "note": "Exact Merzbow album reference."
+        }
+      ],
+      "recommended_listening": [
+        {
+          "artist": "Violent Magic Orchestra",
+          "title": "Death Rave",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/death-rave/1719834051"
+        },
+        {
+          "artist": "Merzbow",
+          "title": "Pulse Demon",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/pulse-demon/281914115"
+        }
+      ],
+      "enrichment": {
+        "status": "complete",
+        "missing": [],
+        "note": null
+      },
+      "provenance": {
+        "status": "verified-primary-venue-and-artist",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "Separate editorial admission for the specific interdisciplinary world premiere, not simply fame. A+ after critical review: earlier joint performance and no verified evidence this project will never recur. No independent reviewer claimed."
+      }
+    }
+  ]
+}
