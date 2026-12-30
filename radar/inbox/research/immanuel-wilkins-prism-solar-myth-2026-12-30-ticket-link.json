@@ -1,0 +1,32 @@
+{
+  "batch_version": 1,
+  "kind": "research_event_enrichment_patches",
+  "batch_id": "immanuel-wilkins-prism-solar-myth-2026-12-30-ticket-link",
+  "created_on": "2026-12-30",
+  "events": [
+    {
+      "id": "immanuel-wilkins-prism-quartet-solar-myth-2027-02-21",
+      "links": {
+        "official_tickets": "https://app.opendate.io/e/immanuel-wilkins-prism-quartet-february-21-2027-815103"
+      },
+      "enrichment": {
+        "status": "complete",
+        "missing": []
+      },
+      "sources": [
+        {
+          "publisher": "Ars Nova Workshop",
+          "url": "https://www.arsnovaworkshop.org/programs/immanuel-wilkins/",
+          "checked_on": "2026-12-30",
+          "note": "The presenting organization's exact performance page links to its Opendate ticket listing. The presenter lists the event as 21+, while the ticket platform labels it all ages; confirm with the organizer. No age or inventory change is proposed."
+        },
+        {
+          "publisher": "Opendate — Ars Nova Workshop",
+          "url": "https://app.opendate.io/e/immanuel-wilkins-prism-quartet-february-21-2027-815103",
+          "checked_on": "2026-12-30",
+          "note": "Event-specific ticket destination reached via the official presenter. February 21 at 8 PM, Solar Myth, Philadelphia. Inventory was not verified, and first publication of this ticket URL is undated."
+        }
+      ]
+    }
+  ]
+}

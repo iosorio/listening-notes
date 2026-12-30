@@ -3371,6 +3371,27 @@
       "material_updates": 0,
       "status": "partial",
       "error_summary": "Validated draft retained outside main because current merge_inbox.py still falls back from canonicalized_at to published_at and production RADAR ingest does not pass the actual canonicalization time. Publication would conflate distinct provenance timestamps. No production intake or canonical event published; inbox content search was indexed rather than exhaustive."
+    },
+    {
+      "run_id": "radar-20261230T130515000Z-63c0d0621e",
+      "started_at": "2026-12-30T13:05:15.000Z",
+      "completed_at": "2026-12-30T13:11:38.395Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto first: ALFIE homepage and indexed venue cross-check, official BODY&SOUL closure, Space M&A, KEYSTONE CLUB TOKYO, Yokohama JAZZ FIRST, Otokichi! MEG, and musician/date indexes. ALFIE's direct schedule did not render. Yokohama February 21 and March 19 traces predate the daily cutoff; the February date was already reviewed December 16. No new verified engagement.",
+        "Tokyo/Kanto: Blue Note Tokyo, COTTON CLUB, Billboard Tokyo and Yokohama, and PIT INN. The Dec 29 Billboard events remain earlier drafts; WONK was already reviewed December 24. Blue Note lists December 30 noon JST for Ron Carter Foursight general reservations, but the event-specific reservation route redirected to a session error, so no stable checkout or inventory was established.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore: Washington Performing Arts, Arlington County Arts, Birchmere, Blues Alley authorized ticketing, Keystone Korner Baltimore, Union Stage and Bethesda Theater. No qualifying new delta.",
+        "Philadelphia, Newark/NJ and New York City: Ars Nova Workshop, NJPAC, Roulette, The Jazz Gallery, Blue Note NYC and National Sawdust. Castlevania in Newark was announced earlier. Ars Nova's exact February 21 Wilkins/PRISM page links to an authorized Opendate destination missing from canonical; first-live date is unconfirmed. Presenter 21+ and ticket-page all-ages labels disagree. Documented one verified link as uncurated enrichment research only; no age or inventory change proposed.",
+        "Canonical catalog (419 events) and relevant inbox, draft and ledger history checked. Exact research validator and isolated enrichment merge dry-run passed, with only the proposed ticket link, source and enrichment changes; 31 relevant tests passed on matching local scripts. No independent review, promotion, creation intake or canonical change."
+      ],
+      "sources_checked": 35,
+      "candidates_reviewed": 6,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 1,
+      "status": "partial",
+      "error_summary": "ALFIE's direct calendar was unreadable; Blue Note's event-specific reservation endpoint returned a session error. The verified Philadelphia ticket link remains uncurated research pending independent review; conflicting age labels were left unchanged."
     }
   ]
 }
