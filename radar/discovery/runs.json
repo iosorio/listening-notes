@@ -3392,6 +3392,26 @@
       "material_updates": 1,
       "status": "partial",
       "error_summary": "ALFIE's direct calendar was unreadable; Blue Note's event-specific reservation endpoint returned a session error. The verified Philadelphia ticket link remains uncurated research pending independent review; conflicting age labels were left unchanged."
+    },
+    {
+      "run_id": "radar-20261231T134644000Z-0b9b5efb73",
+      "started_at": "2026-12-31T13:46:44.000Z",
+      "completed_at": "2026-12-31T13:50:52.432Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto first: restored direct access to ALFIE's official monthly listings. January and February show no Yamamoto billing; March is not posted. December 3 substitution by Hirota Kaihori was already documented in the December 3 run; Takuya Kuroda's January 16 date predates the cutoff. BODY&SOUL closure notice, Space M&A, KEYSTONE CLUB TOKYO, Otokichi! MEG, Yokohama JAZZ FIRST and musician index checked. No newly confirmed Yamamoto date.",
+        "Tokyo/Kanto: Blue Note Tokyo, COTTON CLUB, Billboard Tokyo and Yokohama, and PIT INN checked for post-cutoff announcements. Prior draft dates were not repeated. Ron Carter Foursight, February 21–22: entering through the official monthly calendar now reached the correct date-selection form; all four sets were disabled at verification. No sellout reason or permanence asserted. The final form was session-specific; the entry URL was not verified to work independently. One actionable booking-status observation, recorded here without changing canonical or staging enrichment.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore: Washington Performing Arts, Arlington County Arts, Birchmere, Bethesda Theater, Keystone Korner Baltimore, Blues Alley authorized ticketing and Union Stage. Exact listings for Charlie Hunter/Ella Feingold, Joscho Stephan, and Monty Alexander/Caterina Zapponi had public evidence predating the cutoff.",
+        "Philadelphia, Newark/NJ and NYC: Ars Nova, Philadelphia Clef Club, NJPAC, Roulette, The Jazz Gallery, Blue Note NYC and National Sawdust. Clef Club's general celebration did not establish a distinctive new program or post-cutoff announcement; NJPAC's Cassandra Wilson tribute had already been reviewed. No other qualifying delta. Current canonical catalog and relevant inbox paths compared. No new batch, no tier changes, and no canonical writes."
+      ],
+      "sources_checked": 36,
+      "candidates_reviewed": 8,
+      "events_admitted": 0,
+      "events_published": 0,
+      "material_updates": 1,
+      "status": "success",
+      "error_summary": null
     }
   ]
 }
