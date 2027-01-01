@@ -1,0 +1,118 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "cultural-2027-01-01-rhythm-echo-noise-intake",
+  "published_at": "2027-01-01T10:12:27-05:00",
+  "events": [
+    {
+      "id": "maya-ongaku-henry-solomon-www-x-tokyo-2027-03-14",
+      "discovered_at": "2027-01-01T10:12:27-05:00",
+      "artist": "maya ongaku / Henry Solomon",
+      "subtitle": "rhythm echo noise",
+      "dates": {
+        "start": "2027-03-14",
+        "end": null
+      },
+      "showtimes": [
+        "18:00"
+      ],
+      "venue": {
+        "id": "www-x-shibuya-tokyo",
+        "name": "WWW X",
+        "city": "Shibuya, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A",
+      "category": "Underground",
+      "genres": [
+        "Psychedelic rock",
+        "Experimental",
+        "Jazz",
+        "Ambient"
+      ],
+      "musical_axes": [
+        "Japan/Tokyo",
+        "Experimental / Metal",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "maya ongaku",
+        "Henry Solomon"
+      ],
+      "factual_description": "BAYON PRODUCTION and WWW present rhythm echo noise, featuring Enoshima trio maya ongaku and Los Angeles saxophonist, composer and producer Henry Solomon. Doors 17:00; show 18:00. Standing admission ¥5,500 advance or ¥6,500 at the door, tax included, drink charge separate. The bill does not promise a joint set.",
+      "links": {
+        "official_event": "https://www-shibuya.jp/sp/schedule/020314.php",
+        "official_tickets": "https://eplus.jp/rhythmechonoise2027/"
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 5500,
+          "maximum": 6500,
+          "source_url": "https://www-shibuya.jp/sp/schedule/020314.php",
+          "checked_on": "2027-01-01"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "recommended_listening": [
+        {
+          "artist": "maya ongaku",
+          "title": "Approach to Anima",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/approach-to-anima/1680784024"
+        }
+      ],
+      "enrichment": {
+        "status": "complete",
+        "missing": [],
+        "note": "Exact presenter, authorized eplus date and Apple Music album verified. eplus displayed general-sale reception open, but warns that status may not reflect real-time inventory. ZAIKO link could not be reopened; not relied on."
+      },
+      "sources": [
+        {
+          "url": "https://www-shibuya.jp/sp/schedule/020314.php",
+          "publisher": "Shibuya WWW / BAYON PRODUCTION",
+          "checked_on": "2027-01-01",
+          "note": "Primary event listing confirms date, lineup, series context, doors, start and price."
+        },
+        {
+          "url": "https://eplus.jp/rhythmechonoise2027/",
+          "publisher": "eplus",
+          "checked_on": "2027-01-01",
+          "note": "Authorized listing confirms March 14 and 18:00 start, general sale December 26–March 13; no inventory guarantee."
+        },
+        {
+          "url": "https://music.apple.com/us/album/approach-to-anima/1680784024",
+          "publisher": "Apple Music",
+          "checked_on": "2027-01-01",
+          "note": "Verified exact artist and album."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-promoter",
+        "reviewed_by": "ChatGPT automation — RADAR Cultural Discovery",
+        "note": "Editorial admission based on a specific artist-curated exchange between Japanese psychedelia and Los Angeles experimental jazz. A is sufficient: the series recurs and no joint performance or premiere is promised. Candidate identification checkpoint recorded at 10:12:27 EST; indexed inbox and prior ledger/PR checks did not identify this performance. Draft publication timestamp is a validation placeholder, not production publication."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "Enoshima's maya ongaku invite a saxophonist from the Los Angeles scene into their own exchange series. Their earthy psychedelia and Solomon's work across jazz and ambient music make the bill an intriguing way into two independent music communities, without assuming they will play together.",
+          "trip_verdict": "Worth catching if you are in Shibuya that evening.",
+          "listen_before": "maya ongaku — Approach to Anima"
+        },
+        "es": {
+          "why_it_matters": "El trío de Enoshima invita a un saxofonista de la escena angelina a su propio ciclo de encuentros musicales. La psicodelia orgánica de maya ongaku y las exploraciones de Solomon entre jazz y ambient permiten asomarse a dos comunidades musicales independientes, sin dar por hecho que tocarán juntos.",
+          "trip_verdict": "Vale la pena acercarse si andas por Shibuya esa noche.",
+          "listen_before": "maya ongaku — Approach to Anima"
+        }
+      }
+    }
+  ]
+}
