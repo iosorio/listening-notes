@@ -1,0 +1,389 @@
+{
+  "batch_version": 2,
+  "kind": "curated_event_candidates",
+  "batch_id": "h-zettrio-speed-music-2027-2027-01-01-intake",
+  "published_at": "2027-01-01T13:19:37.100Z",
+  "checked_on": "2027-01-01",
+  "reviewed_by": "RADAR automation editorial review",
+  "notes": "Draft only. Envelope published_at is a preflight placeholder and must be set at actual main intake publication. Separate date records preserve the three nonconsecutive dates without implying a continuous engagement. Two Tokyo dates use the same primary page that explicitly lists both. February 28 was announced earlier and is not included.",
+  "events": [
+    {
+      "id": "h-zettrio-speed-music-billboard-live-tokyo-roppongi-2027-06-19",
+      "discovered_at": "2027-01-01T13:18:35.269Z",
+      "artist": "H ZETTRIO",
+      "subtitle": "Speed Music Night with H ZETTRIO 2027",
+      "dates": {
+        "start": "2027-06-19",
+        "end": null
+      },
+      "showtimes": [
+        "15:30",
+        "18:30"
+      ],
+      "venue": {
+        "id": "billboard-live-tokyo-roppongi",
+        "name": "Billboard Live Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A",
+      "category": "Japanese piano trio / reimagined songbook",
+      "genres": [
+        "Jazz",
+        "Instrumental jazz",
+        "Japanese popular-song reinterpretation"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Instrumental identity",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "H ZETT M — piano",
+        "H ZETT NIRE — bass",
+        "H ZETT KOU — drums"
+      ],
+      "factual_description": "Billboard Live Tokyo presents the summer installment of Speed Music Night on 2027-06-19. Doors open at 14:30 and 17:30 for 15:30 and 18:30 sets. The TV Kanagawa/YouTube project builds instrumental piano-trio arrangements of Japanese songs requested by viewers. No set list is announced. The artist lists tax-inclusive Casual seats from ¥7,500 with one drink and Service seats from ¥8,000. No sale date or ticket inventory was confirmed.",
+      "links": {
+        "official_event": "https://www.billboard-live.com/tokyo/show?event_id=ev-21926",
+        "official_tickets": null
+      },
+      "recommended_listening": [
+        {
+          "artist": "H ZETTRIO",
+          "title": "SPEED MUSIC ソクドノオンガク vol. 7 (Instrument ver.)",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/speed-music-%E3%82%BD%E3%82%AF%E3%83%89%E3%83%8E%E3%82%AA%E3%83%B3%E3%82%AC%E3%82%AF-vol-7-instrument-ver/1663442866"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The venue event listing and artist price floors are verified. No separate stable, event-specific purchase destination or sale date was verified; inventory is not asserted."
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 7500,
+          "maximum": null,
+          "source_url": "https://worldapart.co.jp/hzettrio/live/2027-billboard/",
+          "checked_on": "2027-01-01"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21926",
+          "publisher": "Billboard Live Tokyo",
+          "checked_on": "2027-01-01",
+          "note": "Official concert page confirms this date, both set times, named trio, viewer-requested arrangements and the seasonal series."
+        },
+        {
+          "url": "https://www.billboard-live.com/tokyo/whats-new",
+          "publisher": "Billboard Live Tokyo",
+          "checked_on": "2027-01-01",
+          "note": "Presenter's January 1 notice dates the announcement of this installment. The already public February 28 date is excluded."
+        },
+        {
+          "url": "https://worldapart.co.jp/hzettrio/live/2027-billboard/",
+          "publisher": "H ZETTRIO / World apart",
+          "checked_on": "2027-01-01",
+          "note": "Artist listing confirms date, location, two sets and the service/casual price floors. The original page was published for the spring date and later expanded."
+        },
+        {
+          "url": "https://music.apple.com/us/album/speed-music-%E3%82%BD%E3%82%AF%E3%83%89%E3%83%8E%E3%82%AA%E3%83%B3%E3%82%AC%E3%82%AF-vol-7-instrument-ver/1663442866",
+          "publisher": "Apple Music",
+          "checked_on": "2027-01-01",
+          "note": "Exact instrumental album from the same Speed Music project; useful background, not an announced set list."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-source",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on a program specifically built around request-driven Japanese-song arrangements for piano, bass and drums. A because the format repeats across multiple dates and sets and no unique repertoire, lineup, premiere or farewell was verified."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "The trio takes Japanese songs suggested by viewers and rebuilds them for piano, bass and drums. The draw is hearing familiar melodies take on a different rhythmic shape, as the studio project makes the jump to a live room.",
+          "trip_verdict": "If June 19 falls during a Tokyo stay, either set is worth considering; the September date offers another chance to hear the project.",
+          "listen_before": "Vol. 7 is a good way into the trio's approach, not a preview of the set list."
+        },
+        "es": {
+          "why_it_matters": "El trío toma canciones japonesas que pide el público y las vuelve a armar para piano, bajo y batería. Lo interesante es escuchar cómo una melodía familiar cambia de pulso cuando el arreglo pasa del estudio al escenario.",
+          "trip_verdict": "Si el 19 de junio ya estás en Tokio, vale la pena considerar uno de los dos sets. En septiembre habrá otra oportunidad de escuchar el proyecto.",
+          "listen_before": "El volumen 7 da una idea de cómo trabaja el trío; no adelanta el repertorio de la fecha."
+        }
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    },
+    {
+      "id": "h-zettrio-speed-music-billboard-live-tokyo-roppongi-2027-09-05",
+      "discovered_at": "2027-01-01T13:18:35.269Z",
+      "artist": "H ZETTRIO",
+      "subtitle": "Speed Music Night with H ZETTRIO 2027",
+      "dates": {
+        "start": "2027-09-05",
+        "end": null
+      },
+      "showtimes": [
+        "15:30",
+        "18:30"
+      ],
+      "venue": {
+        "id": "billboard-live-tokyo-roppongi",
+        "name": "Billboard Live Tokyo",
+        "city": "Minato, Tokyo",
+        "state": "Tokyo",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Tokyo",
+      "status": "considering",
+      "priority": "A",
+      "category": "Japanese piano trio / reimagined songbook",
+      "genres": [
+        "Jazz",
+        "Instrumental jazz",
+        "Japanese popular-song reinterpretation"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Instrumental identity",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "H ZETT M — piano",
+        "H ZETT NIRE — bass",
+        "H ZETT KOU — drums"
+      ],
+      "factual_description": "Billboard Live Tokyo presents the autumn installment of Speed Music Night on 2027-09-05. Doors open at 14:30 and 17:30 for 15:30 and 18:30 sets. The TV Kanagawa/YouTube project builds instrumental piano-trio arrangements of Japanese songs requested by viewers. No set list is announced. The artist lists tax-inclusive Casual seats from ¥7,500 with one drink and Service seats from ¥8,000. No sale date or ticket inventory was confirmed.",
+      "links": {
+        "official_event": "https://www.billboard-live.com/tokyo/show?event_id=ev-21926",
+        "official_tickets": null
+      },
+      "recommended_listening": [
+        {
+          "artist": "H ZETTRIO",
+          "title": "SPEED MUSIC ソクドノオンガク vol. 7 (Instrument ver.)",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/speed-music-%E3%82%BD%E3%82%AF%E3%83%89%E3%83%8E%E3%82%AA%E3%83%B3%E3%82%AC%E3%82%AF-vol-7-instrument-ver/1663442866"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The venue event listing and artist price floors are verified. No separate stable, event-specific purchase destination or sale date was verified; inventory is not asserted."
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 7500,
+          "maximum": null,
+          "source_url": "https://worldapart.co.jp/hzettrio/live/2027-billboard/",
+          "checked_on": "2027-01-01"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21926",
+          "publisher": "Billboard Live Tokyo",
+          "checked_on": "2027-01-01",
+          "note": "Official concert page confirms this date, both set times, named trio, viewer-requested arrangements and the seasonal series."
+        },
+        {
+          "url": "https://www.billboard-live.com/tokyo/whats-new",
+          "publisher": "Billboard Live Tokyo",
+          "checked_on": "2027-01-01",
+          "note": "Presenter's January 1 notice dates the announcement of this installment. The already public February 28 date is excluded."
+        },
+        {
+          "url": "https://worldapart.co.jp/hzettrio/live/2027-billboard/",
+          "publisher": "H ZETTRIO / World apart",
+          "checked_on": "2027-01-01",
+          "note": "Artist listing confirms date, location, two sets and the service/casual price floors. The original page was published for the spring date and later expanded."
+        },
+        {
+          "url": "https://music.apple.com/us/album/speed-music-%E3%82%BD%E3%82%AF%E3%83%89%E3%83%8E%E3%82%AA%E3%83%B3%E3%82%AC%E3%82%AF-vol-7-instrument-ver/1663442866",
+          "publisher": "Apple Music",
+          "checked_on": "2027-01-01",
+          "note": "Exact instrumental album from the same Speed Music project; useful background, not an announced set list."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-source",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on a program specifically built around request-driven Japanese-song arrangements for piano, bass and drums. A because the format repeats across multiple dates and sets and no unique repertoire, lineup, premiere or farewell was verified."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "The trio takes Japanese songs suggested by viewers and rebuilds them for piano, bass and drums. The draw is hearing familiar melodies take on a different rhythmic shape, as the studio project makes the jump to a live room.",
+          "trip_verdict": "A good option if you are in Tokyo on September 5 and want a club set built around familiar songs made strange again.",
+          "listen_before": "Vol. 7 is a good way into the trio's approach, not a preview of the set list."
+        },
+        "es": {
+          "why_it_matters": "El trío toma canciones japonesas que pide el público y las vuelve a armar para piano, bajo y batería. Lo interesante es escuchar cómo una melodía familiar cambia de pulso cuando el arreglo pasa del estudio al escenario.",
+          "trip_verdict": "Buena opción si el 5 de septiembre ya estás en Tokio y te antoja oír canciones conocidas con arreglos que las vuelven a hacer nuevas.",
+          "listen_before": "El volumen 7 da una idea de cómo trabaja el trío; no adelanta el repertorio de la fecha."
+        }
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    },
+    {
+      "id": "h-zettrio-speed-music-billboard-live-yokohama-2027-12-26",
+      "discovered_at": "2027-01-01T13:18:35.269Z",
+      "artist": "H ZETTRIO",
+      "subtitle": "Speed Music Night with H ZETTRIO 2027",
+      "dates": {
+        "start": "2027-12-26",
+        "end": null
+      },
+      "showtimes": [
+        "15:30",
+        "18:30"
+      ],
+      "venue": {
+        "id": "billboard-live-yokohama",
+        "name": "Billboard Live YOKOHAMA",
+        "city": "Yokohama",
+        "state": "Kanagawa",
+        "country": "JP"
+      },
+      "geographic_domain": "tokyo_kanto",
+      "geography": "Yokohama",
+      "status": "considering",
+      "priority": "A",
+      "category": "Japanese piano trio / reimagined songbook",
+      "genres": [
+        "Jazz",
+        "Instrumental jazz",
+        "Japanese popular-song reinterpretation"
+      ],
+      "musical_axes": [
+        "Japan / Tokyo",
+        "Instrumental identity",
+        "Cross-genre"
+      ],
+      "lineup": [
+        "H ZETT M — piano",
+        "H ZETT NIRE — bass",
+        "H ZETT KOU — drums"
+      ],
+      "factual_description": "Billboard Live YOKOHAMA presents the winter installment of Speed Music Night on 2027-12-26. Doors open at 14:30 and 17:30 for 15:30 and 18:30 sets. The TV Kanagawa/YouTube project builds instrumental piano-trio arrangements of Japanese songs requested by viewers. No set list is announced. The artist lists tax-inclusive Casual seats from ¥7,500 with one drink and Service seats from ¥8,000. No sale date or ticket inventory was confirmed.",
+      "links": {
+        "official_event": "https://www.billboard-live.com/yokohama/show?event_id=ev-21928",
+        "official_tickets": null
+      },
+      "recommended_listening": [
+        {
+          "artist": "H ZETTRIO",
+          "title": "SPEED MUSIC ソクドノオンガク vol. 7 (Instrument ver.)",
+          "kind": "album",
+          "apple_music_url": "https://music.apple.com/us/album/speed-music-%E3%82%BD%E3%82%AF%E3%83%89%E3%83%8E%E3%82%AA%E3%83%B3%E3%82%AC%E3%82%AF-vol-7-instrument-ver/1663442866"
+        }
+      ],
+      "enrichment": {
+        "status": "pending",
+        "missing": [
+          "official_tickets"
+        ],
+        "note": "The venue event listing and artist price floors are verified. No separate stable, event-specific purchase destination or sale date was verified; inventory is not asserted."
+      },
+      "tickets": {
+        "currency": "JPY",
+        "official": {
+          "minimum": 7500,
+          "maximum": null,
+          "source_url": "https://worldapart.co.jp/hzettrio/live/2027-billboard/",
+          "checked_on": "2027-01-01"
+        },
+        "resale": {
+          "minimum": null,
+          "maximum": null,
+          "url": null,
+          "checked_on": null
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21928",
+          "publisher": "Billboard Live YOKOHAMA",
+          "checked_on": "2027-01-01",
+          "note": "Official concert page confirms this date, both set times, named trio, viewer-requested arrangements and the seasonal series."
+        },
+        {
+          "url": "https://www.billboard-live.com/yokohama/whats-new",
+          "publisher": "Billboard Live YOKOHAMA",
+          "checked_on": "2027-01-01",
+          "note": "Presenter's January 1 notice dates the announcement of this installment. The already public February 28 date is excluded."
+        },
+        {
+          "url": "https://worldapart.co.jp/hzettrio/live/2027-billboard/",
+          "publisher": "H ZETTRIO / World apart",
+          "checked_on": "2027-01-01",
+          "note": "Artist listing confirms date, location, two sets and the service/casual price floors. The original page was published for the spring date and later expanded."
+        },
+        {
+          "url": "https://music.apple.com/us/album/speed-music-%E3%82%BD%E3%82%AF%E3%83%89%E3%83%8E%E3%82%AA%E3%83%B3%E3%82%AC%E3%82%AF-vol-7-instrument-ver/1663442866",
+          "publisher": "Apple Music",
+          "checked_on": "2027-01-01",
+          "note": "Exact instrumental album from the same Speed Music project; useful background, not an announced set list."
+        }
+      ],
+      "provenance": {
+        "status": "verified-primary-source",
+        "reviewed_by": "RADAR automation editorial review",
+        "note": "Admission rests on a program specifically built around request-driven Japanese-song arrangements for piano, bass and drums. A because the format repeats across multiple dates and sets and no unique repertoire, lineup, premiere or farewell was verified."
+      },
+      "editorial": {
+        "en": {
+          "why_it_matters": "The trio takes Japanese songs suggested by viewers and rebuilds them for piano, bass and drums. The draw is hearing familiar melodies take on a different rhythmic shape, as the studio project makes the jump to a live room.",
+          "trip_verdict": "Consider a set if you will already be in Yokohama or nearby over the holidays; there is no need to plan the trip around it.",
+          "listen_before": "Vol. 7 is a good way into the trio's approach, not a preview of the set list."
+        },
+        "es": {
+          "why_it_matters": "El trío toma canciones japonesas que pide el público y las vuelve a armar para piano, bajo y batería. Lo interesante es escuchar cómo una melodía familiar cambia de pulso cuando el arreglo pasa del estudio al escenario.",
+          "trip_verdict": "Si ya vas a estar en Yokohama o cerca para las fiestas, vale la pena considerar un set. No hace falta armar el viaje alrededor del concierto.",
+          "listen_before": "El volumen 7 da una idea de cómo trabaja el trío; no adelanta el repertorio de la fecha."
+        }
+      },
+      "attendance": {
+        "status": null,
+        "evidence": [],
+        "notes": null,
+        "setlist": null,
+        "photo_paths": []
+      }
+    }
+  ]
+}
