@@ -3433,6 +3433,26 @@
       "material_updates": 0,
       "status": "partial",
       "error_summary": "Production ingest does not pass the canonicalization timestamp and merge_inbox falls back to the earlier intake publication timestamp. Held the validated batch off main to avoid recording incorrect provenance; no canonical changes."
+    },
+    {
+      "run_id": "radar-20270101T151048000Z-cultural-984fe2b5",
+      "started_at": "2027-01-01T15:10:48Z",
+      "completed_at": "2027-01-01T15:16:21Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — RADAR Cultural Discovery",
+      "threads_checked": [
+        "Read current main required guides, enabled=true, 419 canonical events, venue registry, run ledger, both Zelda IDs and exact recovered processed blob, current ingestion and validation scripts/workflows. Indexed inbox searches and open draft PR descriptions checked for the new candidate; not exhaustive across all blobs/branches. Daily executor's January 1 scan was not substituted.",
+        "Tokyo/Kanto: MET JAZZ TOKYO program still due mid-January; screened Cabinet of Curiosities' three programs (already reviewed; venue unregistered), Peter Cat Recording Co., Millennial Jazz Tokyo, maya ongaku / Henry Solomon, and moreru / Asunojokei. Admitted only the specific rhythm echo noise bill at A: recurring artist-curated exchange, Japanese psychedelia and LA jazz/ambient, no joint set promised. Primary venue, eplus and Apple Music verified; ZAIKO destination inaccessible. Recorded actual candidate checkpoint at 10:12:27 EST. No live inventory guarantee.",
+        "US corridor: screened Nabate Isles, SHABAKA, David Grubbs, Ilya Lushtak, NEA Jazz Masters, five ISSUE winter bills, Longleash, Branford Marsalis/Dianne Reeves, Gryphon Trio, Kayhan Kalhor/Brooklyn Rider, Cuarteto Casals, Tango Night, Flushing D'Rivera tribute, Loisaida bombazo, Nelson González, Marsalis in Movement, Maneco Ruiz, César Orozco, and the JALC Corea tribute. Prior candidates not duplicated; recurring community events and artist-absent tribute not compelling enough for a new intake. Silent City is a substantive local lead; exact event destination not verified because LOC direct opens failed. Gryphon's direct page reopen also failed. Source count 25 distinct substantive pages selected (MET, Clef program and calendar, Ars Nova, Rhizome, Cabinet, Metropolis, NEA, EdoJazz, WWW Maya, eplus, Apple Maya, ISSUE archive, LOC general listing, LOC season listing and release, Gryphon event, Apple Silent City, Lincoln Center Silent City archive, WWW moreru, Flushing Town Hall, Loisaida, Lincoln Center calendar, Eventbrite SonAhead, JALC season). 30 individual dated candidates screened (7 Tokyo, 23 US); MET undated individual sets excluded.",
+        "Preliminary identity/date/venue/bilingual checks passed. Draft PR #30 only. First workflow 53157094253 failed exit code 2 because complete enrichment had a non-null note; moved note into provenance without changing validators. Corrected commit 984fe2b58e7320b3a1e5f721f8accb0bb6a28daa, blob 59f12dbff321f5f3d9dcbd40e5acdb1e36e014d3. Workflow 53157196890 succeeded: official dry-run added exactly intended ID, conflicts=[], semantic_conflicts=[], blocked=[], normalization=[]; 148 tests passed. Two transient 404 BlobNotFound log requests resolved. Fresh main confirmed candidate absent from canonical. No Mac Pro execution claimed; no PR merge, workflow, permissions, validators, automation or schedule changes."
+      ],
+      "sources_checked": 25,
+      "candidates_reviewed": 30,
+      "events_admitted": 1,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "partial",
+      "error_summary": "Validated draft retained outside main: current merge_inbox.py falls back to published_at when canonicalized_at is absent and RADAR ingest supplies no actual canonicalization timestamp. Publication would conflate distinct provenance timestamps. No production intake or canonical event published. LOC event-page access and ZAIKO access incomplete; inbox search indexed rather than exhaustive."
     }
   ]
 }
