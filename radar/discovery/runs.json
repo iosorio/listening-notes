@@ -3412,6 +3412,27 @@
       "material_updates": 1,
       "status": "success",
       "error_summary": null
+    },
+    {
+      "run_id": "radar-20270101T131524000Z-6a74b36295",
+      "started_at": "2027-01-01T13:15:24.000Z",
+      "completed_at": "2027-01-01T13:20:32.780Z",
+      "trigger": "scheduled",
+      "executor": "ChatGPT automation — Yamamoto + Listening Notes RADAR",
+      "threads_checked": [
+        "Yamamoto first: verified current January and February ALFIE calendars directly; checked official BODY&SOUL closure, Space M&A, KEYSTONE CLUB TOKYO, Otokichi! MEG, Yokohama JAZZ FIRST and musician/date indexes. No new primary-source Yamamoto engagement; Jan 21, Feb 21 and Mar 19 Yokohama leads already predate the comparison window.",
+        "Tokyo/Kanto: Blue Note Tokyo, COTTON CLUB, Billboard Live Tokyo/Yokohama and PIT INN. Jan 1 presenter announcements supplied three discrete H ZETTRIO Speed Music Night dates (June 19 and September 5 Tokyo; December 26 Yokohama); the February installment had been announced earlier. Separate admission and priority review: viewer-requested Japanese-song arrangements for piano, bass and drums justify admission; repeat showcases and two sets per date without a unique program warrant A. Primary lineup, dates, sets and artist price floors verified; no stable ticket URL or sale date verified. Kintoki's acoustic anniversary listing lacks an announced ensemble or sufficiently specific repertoire context. Bill Evans' announcement predates the cutoff.",
+        "Washington, Arlington, Alexandria, Bethesda and Baltimore: Washington Performing Arts, Arlington County Arts, Birchmere, Bethesda Theater, Keystone Korner Baltimore, Blues Alley authorized ticketing and Union Stage. No attributable post-cutoff candidate.",
+        "Philadelphia, Newark/NJ and NYC: Ars Nova Workshop, NJPAC, Roulette, The Jazz Gallery, Blue Note New York, National Sawdust and The Pocket. The Pocket's Dezron Douglas listing predates cutoff. No qualifying new US delta or factual catalog update.",
+        "Checked matching canonical snapshot and relevant inbox records, including the older 2026 H ZETTRIO artifact. Targeted v2 CLI dry-run and 419-event current snapshot preflight added exactly three A IDs without conflicts, blocks or normalization; validate_events, discovery validation and 53 targeted tests passed. Draft-only handoff bb918b65f5ee85aadacf2f71c3a5c30e13d82dad; publication timestamp in draft is for simulation. No curated intake in main, no claim of Actions ingestion."
+      ],
+      "sources_checked": 36,
+      "candidates_reviewed": 9,
+      "events_admitted": 3,
+      "events_published": 0,
+      "material_updates": 0,
+      "status": "partial",
+      "error_summary": "Production ingest does not pass the canonicalization timestamp and merge_inbox falls back to the earlier intake publication timestamp. Held the validated batch off main to avoid recording incorrect provenance; no canonical changes."
     }
   ]
 }
